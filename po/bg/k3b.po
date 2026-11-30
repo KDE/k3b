@@ -9,14 +9,14 @@ msgstr ""
 "Project-Id-Version: k3b\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:12+0000\n"
-"PO-Revision-Date: 2026-05-28 21:26+0200\n"
+"PO-Revision-Date: 2026-11-29 12:11+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -1350,7 +1350,7 @@ msgstr "Отваряне на последно използвания файл"
 #: k3b.cpp:295
 #, kde-format
 msgid "Saves the current project"
-msgstr "Запис на текущия проект"
+msgstr "Запазване на текущия проект"
 
 #: k3b.cpp:299
 #, kde-format
@@ -1360,12 +1360,12 @@ msgstr "Записва текущия проект на нов адрес"
 #: k3b.cpp:302
 #, kde-format
 msgid "Save All"
-msgstr "Запис на всички"
+msgstr "Запазване на всички"
 
 #: k3b.cpp:303
 #, kde-format
 msgid "Saves all open projects"
-msgstr "Запис на всички отворени проекти"
+msgstr "Запазване на всички отворени проекти"
 
 #: k3b.cpp:309
 #, kde-format
@@ -1647,7 +1647,7 @@ msgstr "Запис на файла с ново име…"
 #: k3b.cpp:988
 #, kde-format
 msgid "Save As"
-msgstr "Запис като"
+msgstr "Запазване като"
 
 #: k3b.cpp:1022
 #, kde-format
@@ -1910,7 +1910,7 @@ msgstr "Информация за откриване на грешки"
 #: k3bdebuggingoutputdialog.cpp:46
 #, kde-format
 msgid "Save to file"
-msgstr "Запис във файл"
+msgstr "Запазване във файл"
 
 #: k3bdebuggingoutputdialog.cpp:50
 #, kde-format
@@ -2435,7 +2435,7 @@ msgstr "Зареждане на потребителските или настр
 #: k3binteractiondialog.cpp:190
 #, kde-format
 msgid "Save current settings to reuse them later"
-msgstr "Запис на текущите настройки за друг път"
+msgstr "Запазване на текущите настройки за друг път"
 
 #: k3binteractiondialog.cpp:194
 #, kde-format
@@ -7925,7 +7925,7 @@ msgstr "Потребителски"
 #: projects/k3bfillstatusdisplay.cpp:454
 #, kde-format
 msgid "Save User Defaults"
-msgstr "Запис на потребителски "
+msgstr "Запазване на потребителски "
 
 #: projects/k3bfillstatusdisplay.cpp:458
 #, kde-format
@@ -8199,7 +8199,7 @@ msgstr "Използвайте подпрозореца \"Образ\", за д�
 #: projects/k3bprojectburndialog.cpp:63
 #, kde-format
 msgid "Save Settings and close"
-msgstr "Запис на настройките и затваряне"
+msgstr "Запазване на настройките и затваряне"
 
 #: projects/k3bprojectburndialog.cpp:64
 #, kde-format
