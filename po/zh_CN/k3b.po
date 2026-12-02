@@ -2347,7 +2347,7 @@ msgstr "音频文件"
 #: k3bfileview.cpp:77
 #, kde-format
 msgid "Wave Sound Files"
-msgstr ""
+msgstr "波形声音文件"
 
 #: k3bfileview.cpp:78
 #, kde-format
@@ -2431,7 +2431,7 @@ msgstr "总进度："
 #, kde-format
 msgctxt "@action:button to stop the operation"
 msgid "Stop"
-msgstr ""
+msgstr "停止"
 
 #: k3bjobprogressdialog.cpp:231
 #, kde-format
@@ -2478,7 +2478,7 @@ msgstr "有错误完成。"
 #: k3bjobprogressdialog.cpp:486
 #, kde-format
 msgid "Do you really want to stop the current operation in progress?"
-msgstr ""
+msgstr "您真的想停止当前正在进行的操作吗？"
 
 #: k3bjobprogressdialog.cpp:487
 #, kde-format
@@ -8154,6 +8154,19 @@ msgid ""
 "should be kept under 174300 bytes/sec (except for single still picture "
 "items) in order to accommodate single speed drives.</b>"
 msgstr ""
+"<p>大约在视频 CD 1.1 规范发布两年后，1995 年发布了改进版<b>的视频 CD 2.0</b> "
+"标准。该标准在<p>视频 CD 1.1 规范中已有的功能基础上增加了以下内容：<ul><li>新"
+"增了对 MPEG 分段播放项（“<b>SPI”）</b>的支持，包括静态图片、电影和/或仅音频"
+"流。</li><li>注意分段项目：：.</li><li>新增了对交互式播放控制（“<b>PBC”）</b>"
+"的支持。</li><li>通过提供扫描点索引文件，支持播放相关访问。（“<b>/EXT/"
+"SCANDATA”。DAT“）</b></li><li>支持隐藏字幕。</li><li>支持混合 NTSC 和 PAL 内"
+"容。</li></ul><p>通过在视频 CD 1.1 规范中加入 PAL 支持，以下分辨率得以提供："
+"<ul><li>352 x 240 @ 29.97 Hz（NTSC SIF）。</li><li>352 x 240 @ 23.976 Hz（胶"
+"片 SIF）。</li><li>352 x 288 @ 25 Hz（PAL SIF）。</li></ul><p>对于分段播放项"
+"目，以下音频编码开始可用：联合<ul><li>立体声、立体声或双声道音频流，比特率为 "
+"128、192、224 或 384 kbit/sec。</li><li>单声道音频流，比特率为 64、96 或 192 "
+"kbit/sec。</li></ul><p>同时还提供了仅音频流和静态画面的可能性。多<p><b>路复用"
+"流的比特率应控制在174300字节/秒以下（单帧静态画面除外），以适应单速硬盘。</b>"
 
 #: projects/k3bvcdburndialog.cpp:154
 #, kde-format
@@ -8176,6 +8189,17 @@ msgid ""
 "480 @ 29.97 Hz (NTSC 2/3 D-2).</li><li>480 x 576 @ 25 Hz (PAL 2/3 D-2).</"
 "li></ul>"
 msgstr ""
+"<p>随着DVD-V媒体的到来，为了跟上技术发展的步伐，必须发布一个新的VCD标准，因此"
+"超级视频CD规范在1999年诞生。<p>在2000年中期，这一<b>超级视频CD</b>规范的完整"
+"子集被发布为<b>IEC-62107</b>。<p>相较于Video CD 2.0，最显著的变化是视频流编码"
+"从MPEG-1 CBR切换到MPEG-2 VBR。<p>以下新特性是在Video CD 2.0规范的基础上增加"
+"的：<ul><li>视频流使用MPEG-2编码而非MPEG-1。</li><li>允许MPEG-1音频流的VBR编"
+"码。</li><li>视频流分辨率更高（见下文）。</li><li>最多可支持4个叠加图形和文本"
+"（<b>“OGT”</b>）子通道，用于用户可切换的字幕显示，此外还保留了现有的隐藏字幕"
+"功能。</li><li>用于控制SVCD虚拟机的指令列表。</li></ul><p>对于<b>超级视频CD</"
+"b>，运动视频和（低分辨率）静态图像仅支持以下两种分辨率：<ul><li>480 x 480 @ "
+"29.97 Hz（NTSC 2/3 D-2）。</li><li>480 x 576 @ 25 Hz（PAL 2/3 D-2）。</li></"
+"ul>"
 
 #: projects/k3bvcdburndialog.cpp:167
 #, kde-format
