@@ -80,7 +80,7 @@
         "Description[km]": "កម្មវិធី​ជំនួយ​សម្រាប់​ប្ដូរ​ឈ្មោះ​ឯកសារ​អូឌីយ៉ូ​ក្នុង​គម្រោង​ទិន្នន័យ​ផ្អែក​លើ​ព័ត៌មាន​មេតា ។",
         "Description[ko]": "메타 정보에 기반하여 데이터 프로젝트의 오디오 파일 이름을 바꿉니다.",
         "Description[lt]": "Papildinys pervardinti audio failus duomenų projektuose pagrįstuose meta informacija.",
-        "Description[lv]": "Spraudnis audio datņu pārdēvēšanai datu projektā, balstoties metadatos.",
+        "Description[lv]": "Spraudnis audio datņu pārdēvēšanai datu projektā, pamatojoties uz metadatiem.",
         "Description[mr]": "मेटा माहिती वर आधारित डेटा परियोजनेतील ऑडिओ फाईल्सचे नाव बदलण्याकरिताचा प्लगइन.",
         "Description[nb]": "Programtillegg som gir nytt navn til lydfiler i et dataprosjekt basert på deres metainfo.",
         "Description[nds]": "Moduul för't Ümnömen vun Klangdateien binnen en Datenprojekt na ehr Meta-Informatschonen",
