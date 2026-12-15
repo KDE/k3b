@@ -2,7 +2,7 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# Rihards Prieditis <RPrieditis@inbox.lv>, 2007.
+# SPDX-FileCopyrightText: 2007, 2026 Rihards Priedītis <rprieditis@gmail.com>
 # Maris Nartiss <maris.kde@gmail.com>, 2007.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2012.
@@ -12,8 +12,8 @@ msgstr ""
 "Project-Id-Version: libk3bdevice\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2024-08-23 16:31+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -171,7 +171,7 @@ msgstr "Slāņa lēciens"
 #: k3bdeviceglobals.cpp:86
 #, kde-format
 msgid "Random Recording"
-msgstr "Jaukta ierakstīšana"
+msgstr "Brīvpiekļuves ierakstīšana"
 
 #: k3bdeviceglobals.cpp:88
 #, kde-format
@@ -187,7 +187,7 @@ msgstr "Secīga ierakstīšana + POW"
 #, kde-format
 msgctxt "no writing mode"
 msgid "None"
-msgstr "Nekas"
+msgstr "Nav"
 
 #: k3bdeviceglobals.cpp:102
 #, kde-format
@@ -253,7 +253,7 @@ msgstr "BD-R secīga pseido pārrakstīšana (SRM+POW)"
 #: k3bdeviceglobals.cpp:160
 #, kde-format
 msgid "BD-R Random (RRM)"
-msgstr "BD-R jaukta (RRM)"
+msgstr "BD-R brīvpiekļuves (RRM)"
 
 #: k3bdeviceglobals.cpp:174
 #, kde-format

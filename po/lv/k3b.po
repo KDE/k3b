@@ -5,13 +5,14 @@
 # Einars Sprugis <einars8@gmail.com>, 2011, 2012.
 # Maris Nartiss <maris.kde@gmail.com>, 2011, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: k3b\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:56+0000\n"
-"PO-Revision-Date: 2024-08-23 10:19+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -1504,14 +1505,13 @@ msgstr "Atver pārrakstāmā diska formatēšanas/dzēšanas lodziņu"
 #: k3b.cpp:400
 #, kde-format
 msgid "&Burn Image..."
-msgstr "I&erakstīt diska attēlu..."
+msgstr "I&erakstīt diska tēlu..."
 
 #: k3b.cpp:401
 #, kde-format
 msgid "Write an ISO 9660, cue/bin, or cdrecord clone image to an optical disc"
 msgstr ""
-"Ieraksta ISO 9660, „cue/bin“ vai „cdrecord“ diska klona attēlu optiskajā "
-"diskā"
+"Ieraksta ISO 9660, „cue/bin“ vai „cdrecord“ diska klona tēlu optiskajā diskā"
 
 #: k3b.cpp:406 k3bdevicemenu.cpp:68
 #, kde-format
@@ -2469,8 +2469,7 @@ msgid "Overall progress:"
 msgstr "Kopējais progress:"
 
 #: k3bjobprogressdialog.cpp:229
-#, fuzzy, kde-format
-#| msgid "Stop"
+#, kde-format
 msgctxt "@action:button to stop the operation"
 msgid "Stop"
 msgstr "Apturēt"
@@ -2518,28 +2517,26 @@ msgid "Finished with errors"
 msgstr "Pabeigts ar kļūdām"
 
 #: k3bjobprogressdialog.cpp:486
-#, fuzzy, kde-format
-#| msgid "Do you really want to clear the current project?"
+#, kde-format
 msgid "Do you really want to stop the current operation in progress?"
-msgstr "Vai tiešām vēlaties notīrīt pašreizējo projektu?"
+msgstr "Vai tiešām vēlaties apturēt pašreizējo darbību?"
 
 #: k3bjobprogressdialog.cpp:487
 #, kde-format
 msgid "Confirm Stop Operation"
-msgstr ""
+msgstr "Apstiprināt darbības apturēšanu"
 
 #: k3bjobprogressdialog.cpp:488
 #, kde-format
 msgctxt "@action:button to stop the operation"
 msgid "Stop operation"
-msgstr ""
+msgstr "Apturēt darbību"
 
 #: k3bjobprogressdialog.cpp:490
-#, fuzzy, kde-format
-#| msgid "Continue Multisession"
+#, kde-format
 msgctxt "@action:button to continue the operation"
 msgid "Continue operation"
-msgstr "Turpināt daudzsesiju ierakstu"
+msgstr "Turpināt darbību"
 
 #: k3bjobprogressdialog.cpp:561
 #, kde-format
@@ -2802,7 +2799,7 @@ msgstr ""
 "„K3b“ jūsu sistēmā neatrada nevienu optisko rakstīšanas ierīci, tādējādi CD "
 "vai DVD disku ierakstīšana nedarbosies. Tomēr joprojām varat izmantot citas "
 "„K3b“ iespējas, piemēram, audio celiņu izvilkšanu, audio pārkodēšanu vai ISO "
-"9660 disku attēlu izveidi."
+"9660 disku tēlu izveidi."
 
 #: k3bsystemproblemdialog.cpp:201 k3bsystemproblemdialog.cpp:262
 #: k3bsystemproblemdialog.cpp:304
@@ -3010,7 +3007,7 @@ msgid ""
 "rewriting might fail. There is no need to report this as a bug or feature "
 "wish; it is not possible to solve this problem from within K3b."
 msgstr ""
-"„K3b“ nevar nomontēt automātiski piemontētas ierīces. Tādējādi "
+"„K3b“ nevar atmontēt automātiski piemontētas ierīces. Tādējādi "
 "pārrakstīšana, it īpaši DVD+RW pārrakstīšana, var neizdoties. Nav vajadzības "
 "ziņot par šo kā kļūdu — šo problēmu nav iespējams risināt no „K3b“ puses."
 
@@ -3214,7 +3211,7 @@ msgid ""
 msgstr ""
 "Jūsu sistēmas lokāles rakstzīmju kopa (proti, rakstzīmju kopa, ko izmanto "
 "datņu nosaukumu kodēšanā) ir iestatīta uz ANSI_X3.4-1968. Maz ticams, ka tas "
-"ir izdarīts ar nolūku. Visticamāk, lokāle nav iestatīta vispār. Nepareizs "
+"ir izdarīts ar nolūku. Visticamāk, lokāle nav iestatīta vispār. Nederīgs "
 "iestatījums izraisīs problēmas, veidojot datu projektus."
 
 #: k3bsystemproblemdialog.cpp:569
@@ -3273,7 +3270,7 @@ msgstr "Brīvā vieta pagaidu mapē:"
 #: k3btempdirselectionwidget.cpp:69
 #, kde-format
 msgid "The folder in which to save the image files"
-msgstr "Mape, kurā saglabāt attēlu datnes"
+msgstr "Mape, kurā saglabāt tēlu datnes"
 
 #: k3btempdirselectionwidget.cpp:73
 #, kde-format
@@ -3282,9 +3279,8 @@ msgid ""
 "<p>Please make sure that it resides on a partition that has enough free "
 "space."
 msgstr ""
-"<p>Šī ir mape, kurā „K3b“ saglabās <em>attēlu datnes</em>. "
-"<p>Pārliecinieties, ka tā atrodas uz diska nodalījuma ar pietiekami daudz "
-"brīvas vietas."
+"<p>Šī ir mape, kurā „K3b“ saglabās <em>tēlu datnes</em>. <p>Pārliecinieties, "
+"ka tā atrodas uz diska nodalījuma ar pietiekami daudz brīvas vietas."
 
 #: k3btempdirselectionwidget.cpp:180
 #, kde-format
@@ -3294,7 +3290,7 @@ msgstr "Izvēlieties pagaidu mapi"
 #: k3btempdirselectionwidget.cpp:182
 #, kde-format
 msgid "Wri&te image files to:"
-msgstr "Attēlu datnes raks&tīt uz:"
+msgstr "Tēlu datnes raks&tīt uz:"
 
 #: k3btempdirselectionwidget.cpp:183
 #, kde-format
@@ -3309,7 +3305,7 @@ msgstr "Izvēlieties pagaidu datni"
 #: k3btempdirselectionwidget.cpp:188
 #, kde-format
 msgid "Wri&te image file to:"
-msgstr "Attēla datni raks&tīt uz:"
+msgstr "Tēla datni raks&tīt uz:"
 
 #: k3btempdirselectionwidget.cpp:189
 #, kde-format
@@ -3619,7 +3615,7 @@ msgid ""
 msgstr ""
 "<p>„K3b“ ir daudzu iespēju CD/DVD/Blu-ray ierakstīšanas un kopēšanas "
 "programma.<br/>Tā atbalsta dažādus projektu tipus, kā arī optisko nesēju "
-"kopēšanu, dažādu tipu attēlu ierakstīšanu un audio, video kompaktdisku un "
+"kopēšanu, dažādu tipu tēlu ierakstīšanu un audio, video kompaktdisku un "
 "video DVD disku kopēšanu.<br/>Tās ērtā saskarne ir mērķēta uz visām "
 "lietotāju auditorijām, mēģinot būt pēc iespējas vienkārša iesācējiem, bet "
 "tajā pašā laikā piedāvājot visas iespējas, kas būtu vajadzīgas pieredzējušam "
@@ -3932,7 +3928,7 @@ msgstr "Atvērt kopēšanas lodziņu, norādīt izejas ierīci (neobligāti)"
 #: main.cpp:111
 #, kde-format
 msgid "Write an image to a CD or DVD"
-msgstr "Ierakstīt attēlu CD vai DVD"
+msgstr "Ierakstīt tēlu CD vai DVD"
 
 #: main.cpp:112
 #, kde-format
@@ -3984,7 +3980,7 @@ msgstr "Noteikts:"
 #: misc/k3bimagewritingdialog.cpp:165
 #, kde-format
 msgid "ISO 9660 image"
-msgstr "ISO 9660 attēls"
+msgstr "ISO 9660 tēls"
 
 #: misc/k3bimagewritingdialog.cpp:174 misc/k3bimagewritingdialog.cpp:251
 #: misc/k3bimagewritingdialog.cpp:280
@@ -4000,12 +3996,12 @@ msgstr "%1 (atšķirīgs no deklarētā sējuma izmēra)"
 #: misc/k3bimagewritingdialog.cpp:245 misc/k3bimagewritingdialog.cpp:468
 #, kde-format
 msgid "Cdrecord clone image"
-msgstr "„Cdrecord“ klona attēls"
+msgstr "„Cdrecord“ klona tēls"
 
 #: misc/k3bimagewritingdialog.cpp:257 misc/k3bimagewritingdialog.cpp:286
 #, kde-format
 msgid "Image file:"
-msgstr "Diska attēla datne:"
+msgstr "Diska tēla datne:"
 
 #: misc/k3bimagewritingdialog.cpp:263
 #, kde-format
@@ -4015,7 +4011,7 @@ msgstr "TOC datne:"
 #: misc/k3bimagewritingdialog.cpp:274 misc/k3bimagewritingdialog.cpp:465
 #, kde-format
 msgid "Cue/bin image"
-msgstr "„Cue/bin“ diska attēls"
+msgstr "„Cue/bin“ diska tēls"
 
 #: misc/k3bimagewritingdialog.cpp:292
 #, kde-format
@@ -4025,7 +4021,7 @@ msgstr "„Cue“ datne:"
 #: misc/k3bimagewritingdialog.cpp:303
 #, kde-format
 msgid "Audio Cue Image"
-msgstr "Audio „Cue“ attēls"
+msgstr "Audio „Cue“ tēls"
 
 #: misc/k3bimagewritingdialog.cpp:309
 #, kde-format
@@ -4043,27 +4039,27 @@ msgstr "Celiņš"
 #: misc/k3bimagewritingdialog.cpp:359
 #, kde-format
 msgid "Burn Image"
-msgstr "Ierakstīt diska attēlu"
+msgstr "Ierakstīt diska tēlu"
 
 #: misc/k3bimagewritingdialog.cpp:442
 #, kde-format
 msgid "Image to Burn"
-msgstr "Ierakstāmais attēls"
+msgstr "Ierakstāmais tēls"
 
 #: misc/k3bimagewritingdialog.cpp:447
 #, kde-format
 msgid "Choose Image File"
-msgstr "Izvēlieties diska attēla datni"
+msgstr "Izvēlieties diska tēla datni"
 
 #: misc/k3bimagewritingdialog.cpp:449
 #, kde-format
 msgid "Image Files"
-msgstr "Diska attēlu datnes"
+msgstr "Diska tēlu datnes"
 
 #: misc/k3bimagewritingdialog.cpp:450
 #, kde-format
 msgid "ISO 9660 Image Files"
-msgstr "ISO 9660 diska attēlu datnes"
+msgstr "ISO 9660 diska tēlu datnes"
 
 #: misc/k3bimagewritingdialog.cpp:451
 #, kde-format
@@ -4073,12 +4069,12 @@ msgstr "„Cue“ datnes"
 #: misc/k3bimagewritingdialog.cpp:452
 #, kde-format
 msgid "Cdrdao TOC Files and Cdrecord Clone Images"
-msgstr "„Cdrdao“ TOC datnes un „Cdrecord“ klonētie attēli"
+msgstr "„Cdrdao“ TOC datnes un „Cdrecord“ klonētie tēli"
 
 #: misc/k3bimagewritingdialog.cpp:458
 #, kde-format
 msgid "Image Type"
-msgstr "Diska attēla tips"
+msgstr "Diska tēla tips"
 
 #: misc/k3bimagewritingdialog.cpp:463
 #, kde-format
@@ -4088,7 +4084,7 @@ msgstr "Automātiska noteikšana"
 #: misc/k3bimagewritingdialog.cpp:464
 #, kde-format
 msgid "ISO 9660 filesystem image"
-msgstr "ISO 9660 datņu sistēmas attēls"
+msgstr "ISO 9660 datņu sistēmas tēls"
 
 #: misc/k3bimagewritingdialog.cpp:466
 #, kde-format
@@ -4103,7 +4099,7 @@ msgstr "„Cdrdao“ TOC datne"
 #: misc/k3bimagewritingdialog.cpp:469
 #, kde-format
 msgid "Plain data image"
-msgstr "Vienkāršs datu attēls"
+msgstr "Vienkāršs datu tēls"
 
 #: misc/k3bimagewritingdialog.cpp:520 misc/k3bmediacopydialog.cpp:95
 #: misc/k3bmediaformattingdialog.cpp:57 projects/k3bprojectburndialog.cpp:254
@@ -4121,7 +4117,7 @@ msgstr "Kopijas"
 #: misc/k3bmediacopydialog.cpp:144
 #, kde-format
 msgid "&Image"
-msgstr "&Attēls"
+msgstr "&Tēls"
 
 #: misc/k3bimagewritingdialog.cpp:578
 #, kde-format
@@ -4146,20 +4142,20 @@ msgid ""
 "These images can be reused here.<p><b>Cdrdao TOC files</b><br/>K3b supports "
 "writing cdrdao's own image format, the toc files."
 msgstr ""
-"<p><b>„K3b“ atbalstītie disku attēlu datņu tipi:</p><p><b>Vienkāršs attēls</"
-"b><br/>Vienkāršus attēlus datu nesējā raksta, izmantojot vienu datu celiņu. "
-"Tipiski vienkārši disku attēli ir „iso“ attēli, kas izveidoti no „K3b“ datu "
-"projekta.<p><b>„Cue/bin“ attēli</b><br/>„Cue/bin“ attēlus veido „cue“ datne, "
-"kas apraksta datu nesēja saturu, un attēla datnes, kas satur īstos datus. "
-"Datus nesējā ieraksta pēc „cue“ datnē saglabātajām norādēm.<p><b>Audio „cue“ "
-"attēls</b><br/>Audio „cue“ attēli ir īpašs „cue/bin“ attēla veids, kas satur "
-"audio CD attēlu. Īstos audio datus var kodēt, izmantojot jebkuru audio "
-"formātu, ko atbalsta „K3b“. Audio „cue“ datnes var arī importēt „K3b“ audio "
-"projektos, kas ļauj mainīt celiņu kārtību un tos pievienot vai izņemt."
-"<p><b>„Cdrecord“ klona attēli</b><br/>„K3b“ izveido „cdrecord“ klona attēlu "
-"no vienas sesijas kompaktdiska, kad to kopē klona režīmā. Šos attēlus var "
-"izmantot daudzas reizes.<p><b>„Cdrdao“ TOC datnes</b><br/>„K3b“ atbalsta "
-"„cdrdao“ formāta, „toc“ datņu, ierakstīšanu."
+"<p><b>„K3b“ atbalstītie disku tēlu datņu tipi:</p><p><b>Vienkāršs tēls</"
+"b><br/>Vienkāršus tēlus datu nesējā raksta, izmantojot vienu datu celiņu. "
+"Tipiski vienkārši disku tēli ir „iso“ tēli, kas izveidoti no „K3b“ datu "
+"projekta.<p><b>„Cue/bin“ tēli</b><br/>„Cue/bin“ tēlus veido „cue“ datne, kas "
+"apraksta datu nesēja saturu, un tēla datnes, kas satur īstos datus. Datus "
+"nesējā ieraksta pēc „cue“ datnē saglabātajām norādēm.<p><b>Audio „cue“ tēls</"
+"b><br/>Audio „cue“ tēli ir īpašs „cue/bin“ tēla veids, kas satur audio CD "
+"tēlu. Īstos audio datus var kodēt, izmantojot jebkuru audio formātu, ko "
+"atbalsta „K3b“. Audio „cue“ datnes var arī importēt „K3b“ audio projektos, "
+"kas ļauj mainīt celiņu kārtību un tos pievienot vai izņemt.<p><b>„Cdrecord“ "
+"klona tēli</b><br/>„K3b“ izveido „cdrecord“ klona tēlu no vienas sesijas "
+"kompaktdiska, kad to kopē klona režīmā. Šos tēlus var izmantot daudzas "
+"reizes.<p><b>„Cdrdao“ TOC datnes</b><br/>„K3b“ atbalsta „cdrdao“ formāta, "
+"„toc“ datņu, ierakstīšanu."
 
 #: misc/k3bimagewritingdialog.cpp:706
 #, kde-format
@@ -4180,12 +4176,13 @@ msgstr "Brīdinājums"
 #: misc/k3bimagewritingdialog.cpp:866
 #, kde-format
 msgid "Type of image file is not recognizable. Do you want to burn it anyway?"
-msgstr "Diska attēla disks nav atpazīts. Vai vēlaties to tik un tā rakstīt?"
+msgstr ""
+"Diska tēla datnes tips nav atpazīts. Vai vēlaties to tik un tā rakstīt?"
 
 #: misc/k3bimagewritingdialog.cpp:867
 #, kde-format
 msgid "Unknown image type"
-msgstr "Nezināms attēla tips"
+msgstr "Nezināms tēla tips"
 
 #: misc/k3bimagewritingdialog.cpp:868 projects/k3bprojectburndialog.cpp:142
 #, kde-format
@@ -4195,12 +4192,12 @@ msgstr "Ierakstīt"
 #: misc/k3bimagewritingdialog.cpp:878
 #, kde-format
 msgid "Unable to read image file"
-msgstr "Neizdevās nolasīt diska attēla datni"
+msgstr "Neizdevās nolasīt diska tēla datni"
 
 #: misc/k3bimagewritingdialog.cpp:880
 #, kde-format
 msgid "Seems not to be a usable image"
-msgstr "Izskatās, ka tas nav derīgs diska attēls"
+msgstr "Izskatās, ka tas nav derīgs diska tēls"
 
 #: misc/k3bimagewritingdialog.cpp:896
 #, kde-format
@@ -4534,7 +4531,7 @@ msgid ""
 "the temporary directory may also be changed in every project burn dialog."
 msgstr ""
 "<p>Šī ir noklusētā pagaidu mape. Tā ir vieta, kurā „K3b“ glabās pagaidu "
-"datnes, tādus kā „iso“ attēli vai dekodētās audio datnes.<p>Ievērojiet, ka "
+"datnes, tādus kā „iso“ tēli vai dekodētās audio datnes.<p>Ievērojiet, ka "
 "pagaidu mapi var izmainīt arī katrā projekta ierakstīšanas lodziņā."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox3)
@@ -4750,10 +4747,9 @@ msgid "Miscellaneous"
 msgstr "Dažādi"
 
 #: option/k3badvancedoptiontab.cpp:70
-#, fuzzy, kde-format
-#| msgid "Do not &eject medium after write process"
+#, kde-format
 msgid "Do not &eject medium after read/write process"
-msgstr "&Neizgrūzt datu nesēju pēc ierakstīšanas"
+msgstr "&Neizgrūst datu nesēju pēc lasīšanas/rakstīšanas"
 
 #: option/k3badvancedoptiontab.cpp:72
 #, kde-format
@@ -4780,10 +4776,9 @@ msgid "Automatically erase CD-RWs and DVD-RWs without asking"
 msgstr "Automātiski izdzēst CD-RW un DVD-RW diskus bez jautāšanas"
 
 #: option/k3badvancedoptiontab.cpp:93
-#, fuzzy, kde-format
-#| msgid "Do not eject the burn medium after a completed burn process"
+#, kde-format
 msgid "Do not eject the medium after a completed burn/rip process"
-msgstr "Neizgrūst ierakstīto datu nesēju pēc pabeigta ierakstīšanas procesa"
+msgstr "Neizgrūst datu nesēju pēc pabeigta ierakstīšanas/kopēšanas procesa"
 
 #: option/k3badvancedoptiontab.cpp:94
 #, kde-format
@@ -4854,14 +4849,7 @@ msgstr ""
 "izmantos gan CD, gan DVD ierakstīšanai."
 
 #: option/k3badvancedoptiontab.cpp:125
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>If this option is checked K3b will not eject the medium once the burn "
-#| "process finishes. This can be helpful in case one leaves the computer "
-#| "after starting the burning and does not want the tray to be open all the "
-#| "time.<p>However, on Linux systems a freshly burned medium has to be "
-#| "reloaded. Otherwise the system will not detect the changes and still "
-#| "treat it as an empty medium."
+#, kde-format
 msgid ""
 "<p>If this option is checked K3b will not eject the medium once the burn/rip "
 "process finishes. This can be helpful in case one leaves the computer after "
@@ -4870,11 +4858,12 @@ msgid ""
 "reloaded. Otherwise the system will not detect the changes and still treat "
 "it as an empty medium."
 msgstr ""
-"<p>Ja ir atzīmēta šī opcija, „K3b“ neizgrūdīs datu nesēju pēc ierakstīšanas "
-"beigām. Tas var būt noderīgi, ja, sākot ierakstu, datoru atstājat un nav "
-"vēlama izgrūzta disktura atstāšana prombūtnes laikā. <p>„Linux“ sistēmās "
-"svaigi ierakstīts nesējs ir jāpārlādē. Pretējā gadījumā sistēma nepamanīs "
-"izmaiņas un joprojām uzskatīs to par tukšu datu nesēju."
+"<p>Ja ir atzīmēta šī opcija, „K3b“ neizgrūdīs datu nesēju pēc ierakstīšanas/"
+"kopēšanas beigām. Tas var būt noderīgi, ja pēc ierakstīšanas vai kopēšanas "
+"sākšanas atstājat datoru un nevēlaties, lai disku paliktnis visu laiku būtu "
+"atvērts.<p>Ievērojiet, ka „Linux“ sistēmās tikko ierakstīts datu nesējs ir "
+"jāielādē no jauna. Pretējā gadījumā sistēma nepamanīs izmaiņas un joprojām "
+"uzskatīs to par tukšu datu nesēju."
 
 #: option/k3badvancedoptiontab.cpp:131
 #, kde-format
@@ -5944,13 +5933,13 @@ msgstr ""
 #: projects/base_k3bbootimagedialog.ui:26
 #, kde-format
 msgid "Boot images:"
-msgstr "Sāknēšanās disku attēli:"
+msgstr "Sāknēšanās disku tēli:"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, m_buttonNew)
 #: projects/base_k3bbootimagedialog.ui:36
 #, kde-format
 msgid "Add new boot image"
-msgstr "Pievienot jaunu sāknēšanās diska attēlu"
+msgstr "Pievienot jaunu sāknēšanās diska tēlu"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonNew)
 #: projects/base_k3bbootimagedialog.ui:39
@@ -5962,7 +5951,7 @@ msgstr "Jau&ns..."
 #: projects/base_k3bbootimagedialog.ui:46
 #, kde-format
 msgid "Remove selected boot image"
-msgstr "Izņemt izvēlēto sāknēšanās attēlu"
+msgstr "Izņemt izvēlēto sāknēšanās tēlu"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonDelete)
 #: projects/base_k3bbootimagedialog.ui:49
@@ -6016,7 +6005,7 @@ msgstr "Nesāknēties no emulētas disketes/cietā diska"
 #: projects/base_k3bbootimagedialog.ui:119
 #, kde-format
 msgid "No boot image"
-msgstr "Nav sāknēšanās attēla"
+msgstr "Nav sāknēšanās tēla"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkInfoTable)
 #: projects/base_k3bbootimagedialog.ui:126
@@ -6066,7 +6055,7 @@ msgstr "boot/boot.catalog"
 #: projects/base_k3bdataimagesettings.ui:15
 #, kde-format
 msgid "Data Image Settings"
-msgstr "Datu attēla iestatījumi"
+msgstr "Datu tēla iestatījumi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_groupVolumeName)
 #: projects/base_k3bdataimagesettings.ui:21
@@ -7069,7 +7058,7 @@ msgstr "Nav celiņu, ko pārveidot"
 #: projects/k3bbootimagedialog.cpp:36
 #, kde-format
 msgid "Boot Images"
-msgstr "Sāknēšanās attēli"
+msgstr "Sāknēšanās tēli"
 
 #: projects/k3bbootimagedialog.cpp:83
 #, kde-format
@@ -7084,7 +7073,7 @@ msgstr "Rādīt paplašinātās opcijas"
 #: projects/k3bbootimagedialog.cpp:94
 #, kde-format
 msgid "Please Choose Boot Image"
-msgstr "Izvēlieties sāknēšanās attēlu"
+msgstr "Izvēlieties sāknēšanās tēlu"
 
 #: projects/k3bbootimagedialog.cpp:102
 #, kde-format
@@ -7099,20 +7088,20 @@ msgid ""
 "\"https://www.google.com/search?q=linux+boot+floppy&ie=UTF-8&oe=UTF-8\">the "
 "Internet</a>."
 msgstr ""
-"<p>Datne, ko izvēlējāties, nav disketes attēls (diskešu attēlu izmēri ir "
-"1200 KB, 1440 KB vai 2880 KB). Varat izmantot sāknēšanās attēlus ar citu "
-"izmēru, emulējot cieto disku vai pilnībā izslēdzot emulāciju. <p>Ja neesat "
-"pazīstams ar terminu „cietā diska emulācija“, jūs, visticamāk, šeit vēlaties "
-"izmantot disketes attēlu. Disketes attēlu varat izveidoti tieši, to izvelkot "
-"to no īstas disketes:<pre>dd if=/dev/floppy of=/tmp/floppy.img</pre>, vai "
-"arī lietojot kādu no daudzajiem sāknēšanās diskešu ģeneratoriem, kurus varat "
-"atrast <a href=\"https://www.google.com/search?q=linux+boot"
+"<p>Datne, ko izvēlējāties, nav disketes tēls (diskešu tēlu izmēri ir 1200 "
+"KB, 1440 KB vai 2880 KB). Varat izmantot sāknēšanās tēlus ar citu izmēru, "
+"emulējot cieto disku vai pilnībā izslēdzot emulāciju. <p>Ja neesat pazīstams "
+"ar terminu „cietā diska emulācija“, jūs, visticamāk, šeit vēlaties izmantot "
+"disketes tēlu. Disketes tēlu varat izveidoti tieši, to izvelkot to no īstas "
+"disketes:<pre>dd if=/dev/floppy of=/tmp/floppy.img</pre>, vai arī lietojot "
+"kādu no daudzajiem sāknēšanās diskešu ģeneratoriem, kurus varat atrast <a "
+"href=\"https://www.google.com/search?q=linux+boot"
 "+floppy&ie=UTF-8&oe=UTF-8\">internetā</a>."
 
 #: projects/k3bbootimagedialog.cpp:111
 #, kde-format
 msgid "No Floppy image selected"
-msgstr "Nav atrasts disketes attēls"
+msgstr "Nav atrasts disketes tēls"
 
 #: projects/k3bbootimagedialog.cpp:112
 #, kde-format
@@ -7580,10 +7569,10 @@ msgid ""
 "sorts the order in which the file data is written to the image."
 msgstr ""
 "<p>Šī vērtība maina datņu fizisko kārtību ISO 9660 datņu sistēmā. Lielāks "
-"svars nozīmē, ka datnes novietojums būs tuvāk attēla (un diska) sākumam."
-"<p>Šī opcija var būt noderīga, lai optimizētu datu izvietojumu uz datu "
-"nesēja.<p><b>Uzmanību:</b> šī opcija nemaina kārtību, kādā ISO 9660 mapē "
-"parādās datņu nosaukumi. Tā maina tikai kārtību, kādā datnes ieraksta attēlā."
+"svars nozīmē, ka datnes novietojums būs tuvāk tēla (un diska) sākumam.<p>Šī "
+"opcija var būt noderīga, lai optimizētu datu izvietojumu uz datu nesēja."
+"<p><b>Uzmanību:</b> šī opcija nemaina kārtību, kādā ISO 9660 mapē parādās "
+"datņu nosaukumi. Tā maina tikai kārtību, kādā datnes ieraksta tēlā."
 
 #: projects/k3bdatapropertiesdialog.cpp:200
 #: projects/k3bmovixprojectmodel.cpp:265
@@ -7673,14 +7662,14 @@ msgid ""
 "such it can be burned to a medium directly since it already contains a file "
 "system.<br>Are you sure you want to add this file to the project?"
 msgstr ""
-"<p>Datne, ko vēlaties pievienot projektam, ir ISO 9660 diska attēls. Tas "
-"nozīmē, ka to varat ierakstīt datu nesējā tieši, jo šāds attēls jau satur "
+"<p>Datne, ko vēlaties pievienot projektam, ir ISO 9660 diska tēls. Tas "
+"nozīmē, ka to varat ierakstīt datu nesējā tieši, jo šāds tēls jau satur "
 "datņu sistēmu.<br>Vai tiešām vēlaties pievienot šo datni projektam?"
 
 #: projects/k3bdataurladdingdialog.cpp:182
 #, kde-format
 msgid "Adding image file to project"
-msgstr "Pievieno attēla datni projektam"
+msgstr "Pievieno tēla datni projektam"
 
 #: projects/k3bdataurladdingdialog.cpp:183
 #, kde-format
@@ -7690,7 +7679,7 @@ msgstr "Pievienot datni projektam"
 #: projects/k3bdataurladdingdialog.cpp:184
 #, kde-format
 msgid "Burn the image directly"
-msgstr "Ierakstīt attēlu tieši"
+msgstr "Ierakstīt tēlu tieši"
 
 #: projects/k3bdataurladdingdialog.cpp:380
 #: projects/k3bdataurladdingdialog.cpp:619
@@ -7897,7 +7886,7 @@ msgstr "Izņemt importētās vienības no iepriekšējās sesijas"
 #: projects/k3bdataviewimpl.cpp:150
 #, kde-format
 msgid "&Edit Boot Images..."
-msgstr "R&ediģēt sāknēšanās attēlus..."
+msgstr "R&ediģēt sāknēšanās tēlus..."
 
 #: projects/k3bdataviewimpl.cpp:151
 #, kde-format
@@ -7925,7 +7914,7 @@ msgstr "Datne ar šādu nosaukumu jau pastāv. Ievadiet jaunu mapes nosaukumu:"
 #: projects/k3bdataviewimpl.cpp:375
 #, kde-format
 msgid "Edit Boot Images"
-msgstr "Rediģēt sāknēšanās attēlus"
+msgstr "Rediģēt sāknēšanās tēlus"
 
 #: projects/k3bfillstatusdisplay.cpp:187
 #, kde-format
@@ -8252,8 +8241,7 @@ msgstr "„K3b“ šobrīd atbalsta tikai vietējas datnes."
 #: projects/k3bprojectburndialog.cpp:58
 #, kde-format
 msgid "Use the 'Image' tab to optionally adjust the path of the image."
-msgstr ""
-"Lietojiet cilni „Attēls“, lai vajadzības gadījumā izmainītu attēla ceļu."
+msgstr "Lietojiet cilni „Tēls“, lai vajadzības gadījumā izmainītu tēla ceļu."
 
 #: projects/k3bprojectburndialog.cpp:63
 #, kde-format
@@ -8278,7 +8266,7 @@ msgstr "Noraida visas lodziņā veiktās izmaiņas un to aizver."
 #: projects/k3bprojectburndialog.cpp:140
 #, kde-format
 msgid "Start the image creation"
-msgstr "Sākt attēla izveidi"
+msgstr "Sākt tēla izveidi"
 
 #: projects/k3bprojectburndialog.cpp:143
 #, kde-format
@@ -8288,7 +8276,7 @@ msgstr "Sākt ierakstīšanas diskā procesu"
 #: projects/k3bprojectburndialog.cpp:187 rip/k3bvideocdrippingdialog.cpp:143
 #, kde-format
 msgid "Image folder '%1' does not exist. Do you want K3b to create it?"
-msgstr "Attēla mape „%1“ nepastāv. Vai vēlaties, lai „K3b“ to izveido?"
+msgstr "Tēla mape „%1“ nepastāv. Vai vēlaties, lai „K3b“ to izveido?"
 
 #: projects/k3bprojectburndialog.cpp:188 rip/k3bvideocdrippingdialog.cpp:144
 #, kde-format
@@ -8308,7 +8296,7 @@ msgstr "Raksta"
 #: projects/k3bprojectburndialog.cpp:295
 #, kde-format
 msgid "Image"
-msgstr "Attēls"
+msgstr "Tēls"
 
 #: projects/k3bvcdburndialog.cpp:54
 #, kde-format
@@ -8652,7 +8640,7 @@ msgid ""
 msgstr ""
 "<p>lai gan vairākumam ierīču radīsies problēmas ar šādiem specifikāciju "
 "neievērojošiem datu nesējiem.<p><b>Jūs varētu vēlēties izmantot šo opciju "
-"attēliem, kas ir ilgāki nekā 80 minūtes</b>"
+"tēliem, kas ir ilgāki nekā 80 minūtes</b>"
 
 #: projects/k3bvcdburndialog.cpp:188
 #, kde-format
@@ -10347,7 +10335,7 @@ msgstr "Ignorēt /EXT/PSD_X.VCD"
 #: rip/k3bvideocdrippingdialog.cpp:92
 #, kde-format
 msgid "Use 2336 byte sector mode for image file"
-msgstr "Attēla datnei lietot 2336 baitu sektoru režīmu"
+msgstr "Tēla datnei lietot 2336 baitu sektoru režīmu"
 
 #: rip/k3bvideocdrippingdialog.cpp:96
 #, kde-format
@@ -10395,8 +10383,8 @@ msgid ""
 "This indicates to `vcdxrip' to assume a 2336-byte sector mode for image file."
 "</p><b>Note: This option is slated to disappear.</b>"
 msgstr ""
-"<p>Šai opcijai jēga ir tikai tad, ja lasāt no BIN CD diska attēla. Tā "
-"norāda„vcdxrip“, lai attēla datnei pieņem 2336 baitu sektoru režīmu. </"
+"<p>Šai opcijai jēga ir tikai tad, ja lasāt no BIN CD diska tēla. Tā "
+"norāda„vcdxrip“, lai tēla datnei pieņem 2336 baitu sektoru režīmu. </"
 "p><b>Piezīme: šī opcija ir izsvītrojamo sarakstā.</b>"
 
 #: rip/k3bvideocdrippingdialog.cpp:128
@@ -10843,7 +10831,7 @@ msgid ""
 "K3b was unable to unmount device '%1' containing medium '%2'. Video DVD "
 "ripping will not work if the device is mounted. Please unmount manually."
 msgstr ""
-"„K3b“ neizdevās nomontēt ierīci „%1“, kas satur datu nesēju „%2“. Video DVD "
+"„K3b“ neizdevās atmontēt ierīci „%1“, kas satur datu nesēju „%2“. Video DVD "
 "kopēšana nedarbosies, ja ierīce ir piemontēta. Lūdzu, atmontējiet pašrocīgi."
 
 #: rip/videodvd/k3bvideodvdrippingview.cpp:247

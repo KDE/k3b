@@ -2,7 +2,7 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# Rihards Prieditis <RPrieditis@inbox.lv>, 2007.
+# SPDX-FileCopyrightText: 2007, 2026 Rihards Priedītis <rprieditis@gmail.com>
 # Maris Nartiss <maris.kde@gmail.com>, 2007, 2011, 2012.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # Einars Sprugis <einars8@gmail.com>, 2011, 2012.
@@ -12,8 +12,8 @@ msgstr ""
 "Project-Id-Version: libk3b\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-10 22:15+0000\n"
-"PO-Revision-Date: 2024-08-23 16:30+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -26,12 +26,12 @@ msgstr ""
 #: core/k3bcore.cpp:241
 #, kde-format
 msgid "Inhibiting sleep for disc writing"
-msgstr "Aptur iesnaudināšanu diska rakstīšanai"
+msgstr "Neļauj iemigt diska rakstīšanas laikā"
 
 #: core/k3bcore.cpp:257
 #, kde-format
 msgid "Disable inhibition for disc writing"
-msgstr "Izslēdz iesnaudināšanu diska rakstīšanai"
+msgstr "Atceļ iemigšanas novēršanu diska rakstīšanai"
 
 #: core/k3bglobals.cpp:360
 #, kde-format
@@ -76,7 +76,7 @@ msgstr "Neizdevās apstrādāt „%1“, jo datnes formāts nav atbalstīts."
 #: jobs/k3baudiocuefilewritingjob.cpp:286
 #, kde-format
 msgid "No valid audio cue file: '%1'"
-msgstr "Nav derīga audio „cue“ datne:'%1'"
+msgstr "Nav derīga audio „cue“ datne: „%1“"
 
 #: jobs/k3baudiosessionreadingjob.cpp:134
 #, kde-format
@@ -92,13 +92,13 @@ msgstr "Neizdevās atvērt ierīci %1"
 #: jobs/k3baudiosessionreadingjob.cpp:148
 #, kde-format
 msgid "Error while initializing audio ripping."
-msgstr "Kļūda inicializējot audio izkopēšanu."
+msgstr "Kļūda, inicializējot audio izkopēšanu."
 
 #: jobs/k3baudiosessionreadingjob.cpp:201 jobs/k3bdatatrackreader.cpp:229
 #: jobs/k3bdvdcopyjob.cpp:360
 #, kde-format
 msgid "Unable to open '%1' for writing."
-msgstr "Neizdevās atvērt rakstīšanai „%1“."
+msgstr "Neizdevās atvērt „%1“ rakstīšanai."
 
 #: jobs/k3baudiosessionreadingjob.cpp:235
 #, kde-format
@@ -108,7 +108,7 @@ msgstr "Nelabojama kļūda, kopējot %1. celiņu."
 #: jobs/k3bbinimagewritingjob.cpp:53
 #, kde-format
 msgid "Write Binary Image"
-msgstr "Rakstīt bināru attēlu"
+msgstr "Rakstīt bināru tēlu"
 
 #: jobs/k3bbinimagewritingjob.cpp:181
 #, kde-format
@@ -128,7 +128,7 @@ msgstr "Raksta %1. celiņu no %2"
 #: jobs/k3bbinimagewritingjob.cpp:203
 #, kde-format
 msgid "Writing cue/bin Image"
-msgstr "Raksta „cue/bin“ attēlu"
+msgstr "Raksta „cue/bin“ tēlu"
 
 #: jobs/k3bbinimagewritingjob.cpp:205 jobs/k3biso9660imagewritingjob.cpp:337
 #, kde-format
@@ -156,7 +156,7 @@ msgstr "Ievietojiet diskdzinī pārrakstāmu kompaktdisku<p><b>%1 %2 (%3)</b>."
 #: jobs/k3bblankingjob.cpp:143
 #, kde-format
 msgid "Blanking error."
-msgstr "Tukšošanas kļūda."
+msgstr "Dzēšanas kļūda."
 
 #: jobs/k3bblankingjob.cpp:144
 #, kde-format
@@ -222,7 +222,7 @@ msgstr "Avota disks ir tukšs."
 #, kde-format
 msgid "K3b needs cdrecord 2.01a12 or newer to copy Mode2 data tracks."
 msgstr ""
-"„K3b“ nepieciešams „cdrecorder“ 2.01a12 vai jaunāka versija, lai kopētu "
+"„K3b“ nepieciešams „cdrecord“ 2.01a12 vai jaunāka versija, lai kopētu "
 "„Mode2“ datu celiņus."
 
 #: jobs/k3bcdcopyjob.cpp:274
@@ -339,7 +339,7 @@ msgstr "Sagatavojas rakstīšanai..."
 #: jobs/k3bdvdcopyjob.cpp:323
 #, kde-format
 msgid "Specified an unusable temporary path. Using default."
-msgstr "Norādīts neizmantojams pagaidu mapes ceļš. Izmanto noklusēto."
+msgstr "Norādīts neizmantojams pagaidu mapes ceļš. Izmanto noklusējuma."
 
 #: jobs/k3bcdcopyjob.cpp:544
 #, kde-format
@@ -364,7 +364,7 @@ msgstr "Datne pastāv"
 #: jobs/k3bcdcopyjob.cpp:586 jobs/k3bdvdcopyjob.cpp:328
 #, kde-format
 msgid "Writing image file to %1."
-msgstr "Raksta attēla datni uz „%1“."
+msgstr "Raksta tēla datni uz „%1“."
 
 #: jobs/k3bcdcopyjob.cpp:602
 #, kde-format
@@ -384,7 +384,7 @@ msgstr "Lasa %1. celiņu no %2"
 #: jobs/k3bcdcopyjob.cpp:700
 #, kde-format
 msgid "Simulating Session %1"
-msgstr "Imitē %1. sesiju"
+msgstr "Simulē %1. sesiju"
 
 #: jobs/k3bcdcopyjob.cpp:702
 #, kde-format
@@ -431,7 +431,7 @@ msgstr "TAO režīmā nevar rakstīt „CD-Text“."
 #: jobs/k3bcdcopyjob.cpp:978
 #, kde-format
 msgid "Successfully read session %1."
-msgstr "Veiksmīgi nolasīta sesija „%1“."
+msgstr "Veiksmīgi nolasīta %1. sesija."
 
 #: jobs/k3bcdcopyjob.cpp:980
 #, kde-format
@@ -441,12 +441,12 @@ msgstr "Veiksmīgi nolasīts avota disks."
 #: jobs/k3bcdcopyjob.cpp:995
 #, kde-format
 msgid "K3b was unable to eject the source disk. Please do so manually."
-msgstr "„K3b“ neizdevās izgrūst avota disku. Izņemiet disku."
+msgstr "„K3b“ neizdevās izgrūst avota disku. Izņemiet to manuāli."
 
 #: jobs/k3bcdcopyjob.cpp:1012
 #, kde-format
 msgid "Error while reading session %1."
-msgstr "Kļūda lasot sesiju „%1“."
+msgstr "Kļūda, lasot %1. sesiju."
 
 #: jobs/k3bcdcopyjob.cpp:1040 jobs/k3bverificationjob.cpp:101
 #: projects/mixedcd/k3bmixedjob.cpp:519
@@ -464,7 +464,7 @@ msgstr "Pārlādē datu nesēju"
 #: projects/videocd/k3bvcdjob.cpp:497
 #, kde-format
 msgid "K3b was unable to eject the written disk. Please do so manually."
-msgstr "„K3d“ neizdevās izgrūst ierakstīto disku. Izņemiet to manuāli."
+msgstr "„K3b“ neizdevās izgrūst ierakstīto disku. Izņemiet to manuāli."
 
 #: jobs/k3bcdcopyjob.cpp:1097 jobs/k3bverificationjob.cpp:261
 #: projects/k3bcdrecordwriter.cpp:729 projects/k3bcdrskinwriter.cpp:742
@@ -486,12 +486,12 @@ msgstr "Dzēš pagaidu datnes."
 #: jobs/k3bcdcopyjob.cpp:1118 jobs/k3bclonejob.cpp:339
 #, kde-format
 msgid "Removing image files."
-msgstr "Dzēš attēla datnes."
+msgstr "Dzēš tēla datnes."
 
 #: jobs/k3bcdcopyjob.cpp:1207
 #, kde-format
 msgid "Creating CD Image"
-msgstr "Veido CD attēlu"
+msgstr "Veido CD tēlu"
 
 #: jobs/k3bcdcopyjob.cpp:1211
 #, kde-format
@@ -541,7 +541,7 @@ msgstr "Neizdevās atrast izpilddatni „%1“."
 #: projects/videocd/k3bvcdjob.cpp:248
 #, kde-format
 msgid "Could not start %1."
-msgstr "Neizdevās sākt „%1“."
+msgstr "Neizdevās palaist „%1“."
 
 #: jobs/k3bcdda2wavreader.cpp:232 jobs/k3bdvdbooktypejob.cpp:182
 #: jobs/k3bdvdformattingjob.cpp:265
@@ -561,7 +561,7 @@ msgstr "„%1“ atgrieza nezināmu kļūdu (kods %2)."
 #: projects/videocd/k3bvcdjob.cpp:357
 #, kde-format
 msgid "%1 did not exit cleanly."
-msgstr "„%1“ neizgāja tīri."
+msgstr "„%1“ nebeidza darbu korekti."
 
 #: jobs/k3bclonejob.cpp:87
 #, kde-format
@@ -581,7 +581,7 @@ msgstr "CD rakstītājs „%1“ (%2) neatbalsta klonēšanu."
 #: jobs/k3bclonejob.cpp:137
 #, kde-format
 msgid "Reading clone image"
-msgstr "Lasa klona attēlu"
+msgstr "Lasa klona tēlu"
 
 #: jobs/k3bclonejob.cpp:218 projects/datacd/k3bdatajob.cpp:458
 #: projects/videocd/k3bvcdjob.cpp:457
@@ -612,32 +612,32 @@ msgstr "Kļūda, lasot disku."
 #: jobs/k3bclonejob.cpp:328
 #, kde-format
 msgid "Simulating clone copy"
-msgstr "Imitē klona kopēšanu"
+msgstr "Simulē klona kopēšanu"
 
 #: jobs/k3bclonejob.cpp:330
 #, kde-format
 msgid "Writing clone copy %1"
-msgstr "Ieraksta klona %1 kopiju"
+msgstr "Ieraksta %1. klona kopiju"
 
 #: jobs/k3bclonejob.cpp:351
 #, kde-format
 msgid "Creating Clone Image"
-msgstr "Izveido klona attēlu"
+msgstr "Izveido klona tēlu"
 
 #: jobs/k3bclonejob.cpp:354
 #, kde-format
 msgid "Simulating Clone Image"
-msgstr "Simulē klona attēlu"
+msgstr "Simulē klona tēlu"
 
 #: jobs/k3bclonejob.cpp:356
 #, kde-format
 msgid "Burning Clone Image"
-msgstr "Ieraksta klona attēlu"
+msgstr "Ieraksta klona tēlu"
 
 #: jobs/k3bclonejob.cpp:359
 #, kde-format
 msgid "Simulating CD Cloning"
-msgstr "Imitē CD klonēšanu"
+msgstr "Simulē CD klonēšanu"
 
 #: jobs/k3bclonejob.cpp:361
 #, kde-format
@@ -649,8 +649,8 @@ msgstr "Klonē CD"
 msgid "Creating 1 clone copy"
 msgid_plural "Creating %1 clone copies"
 msgstr[0] "Veido %1 klona kopiju"
-msgstr[1] "Veido %1 klonu kopijas"
-msgstr[2] "Veido %1 klonu kopijas"
+msgstr[1] "Veido %1 klona kopijas"
+msgstr[2] "Veido %1 klona kopiju"
 
 #: jobs/k3bdatatrackreader.cpp:167
 #, kde-format
@@ -690,7 +690,7 @@ msgstr "Lasa ar sektora izmēru %1."
 #: jobs/k3bdatatrackreader.cpp:264 jobs/k3bdatatrackreader.cpp:439
 #, kde-format
 msgid "Error while reading sector %1."
-msgstr "Kļūda lasot sektoru %1."
+msgstr "Kļūda, lasot sektoru %1."
 
 #: jobs/k3bdatatrackreader.cpp:346
 #, kde-format
@@ -703,12 +703,12 @@ msgstr[2] "Ignorēts %1 kļūdainu sektoru."
 #: jobs/k3bdatatrackreader.cpp:415
 #, kde-format
 msgid "Problem while reading. Retrying from sector %1."
-msgstr "Problēma lasot. Mēģina atkārtoti lasīt sektoru %1."
+msgstr "Problēma, lasot. Mēģina atkārtoti lasīt no sektora %1."
 
 #: jobs/k3bdatatrackreader.cpp:431
 #, kde-format
 msgid "Ignoring read error in sector %1."
-msgstr "Ignorē lasīšanas kļūdas sektorā %1."
+msgstr "Ignorē lasīšanas kļūdu sektorā %1."
 
 #: jobs/k3bdvdbooktypejob.cpp:74
 #, kde-format
@@ -763,7 +763,7 @@ msgstr "Neizdevās izgrūst datu nesēju."
 #: jobs/k3bdvdbooktypejob.cpp:247
 #, kde-format
 msgid "Cannot change booktype on non-empty DVD+R media."
-msgstr "Neizdevās nomainīt grāmatas veidu ne tukšam DVD+R datu nesējam."
+msgstr "Neizdevās nomainīt grāmatas veidu netukšam DVD+R datu nesējam."
 
 #: jobs/k3bdvdbooktypejob.cpp:255
 #, kde-format
@@ -831,7 +831,8 @@ msgid ""
 "This might result in a corrupt copy if the source was mastered with buggy "
 "software."
 msgstr ""
-"Var sanākt bojāta kopija, ja avots ir veidots ar kļūdainu programmatūru."
+"Tā rezultātā var rasties bojāta kopija, ja avots ir veidots ar kļūdainu "
+"programmatūru."
 
 #: jobs/k3bdvdcopyjob.cpp:290 jobs/k3bverificationjob.cpp:125
 #: jobs/k3bverificationjob.cpp:355
@@ -857,7 +858,7 @@ msgstr "Lasa avota datu nesēju."
 #: jobs/k3bdvdcopyjob.cpp:373
 #, kde-format
 msgid "Creating image"
-msgstr "Veido attēlu"
+msgstr "Veido tēlu"
 
 #: jobs/k3bdvdcopyjob.cpp:379
 #, kde-format
@@ -868,7 +869,7 @@ msgstr "Simulē kopēšanu"
 #: jobs/k3bdvdcopyjob.cpp:686 jobs/k3bdvdcopyjob.cpp:746
 #, kde-format
 msgid "Writing copy %1"
-msgstr "Raksta kopiju %1"
+msgstr "Raksta %1. kopiju"
 
 #: jobs/k3bdvdcopyjob.cpp:383 jobs/k3bdvdcopyjob.cpp:598
 #, kde-format
@@ -883,7 +884,7 @@ msgstr "Avota datu nesējs veiksmīgi nolasīts."
 #: jobs/k3bdvdcopyjob.cpp:585
 #, kde-format
 msgid "K3b was unable to eject the source medium. Please do so manually."
-msgstr "„K3b“ neizdevās izgrūst avota datu nesēju. Izņemiet datu nesēju."
+msgstr "„K3b“ neizdevās izgrūst avota datu nesēju. Izņemiet to manuāli."
 
 #: jobs/k3bdvdcopyjob.cpp:646
 #, kde-format
@@ -903,7 +904,7 @@ msgstr "Pārbauda kopiju"
 #: jobs/k3bdvdcopyjob.cpp:681 jobs/k3biso9660imagewritingjob.cpp:146
 #, kde-format
 msgid "K3b was unable to eject the written medium. Please do so manually."
-msgstr "„K3b“ neizdevās izgrūst ierakstīto datu nesēju. Izņemiet datu nesēju."
+msgstr "„K3b“ neizdevās izgrūst ierakstīto datu nesēju. Izņemiet to manuāli."
 
 #: jobs/k3bdvdcopyjob.cpp:790
 #, kde-format
@@ -1001,12 +1002,12 @@ msgstr "Raksta BD kopiju"
 #: jobs/k3bdvdcopyjob.cpp:934 projects/datacd/k3bdatajob.cpp:1017
 #, kde-format
 msgid "Removed image file %1"
-msgstr "Noņemta attēla datne %1"
+msgstr "Noņemta tēla datne %1"
 
 #: jobs/k3bdvdcopyjob.cpp:942
 #, kde-format
 msgid "Creating Image"
-msgstr "Veido attēlu"
+msgstr "Veido tēlu"
 
 #: jobs/k3bdvdcopyjob.cpp:946
 #, kde-format
@@ -1047,7 +1048,7 @@ msgstr "Formatēšana ir veiksmīgi pabeigta"
 #: jobs/k3bdvdformattingjob.cpp:258
 #, kde-format
 msgid "Do not be concerned with the progress stopping before 100%."
-msgstr "Nesatraucaties, ja progress apstāsies pirms 100%."
+msgstr "Nesatraucieties, ja progress apstāsies pirms 100 %."
 
 #: jobs/k3bdvdformattingjob.cpp:259
 #, kde-format
@@ -1090,7 +1091,7 @@ msgstr "To var vienkārši pārrakstīt."
 #: jobs/k3bdvdformattingjob.cpp:420
 #, kde-format
 msgid "Forcing formatting anyway."
-msgstr "Veikt piespiedu formatēšanu."
+msgstr "Tomēr veic piespiedu formatēšanu."
 
 #: jobs/k3bdvdformattingjob.cpp:371
 #, kde-format
@@ -1100,7 +1101,7 @@ msgstr "Nav ieteicams veikt piespiedu formatēšanu „%1“ datu nesējam."
 #: jobs/k3bdvdformattingjob.cpp:373
 #, kde-format
 msgid "After 10-20 reformats the media might become unusable."
-msgstr "Jau pēc 10—20 formatēšanas reizēm datu nesējs var kļūt nelietojams."
+msgstr "Jau pēc 10–20 formatēšanas reizēm datu nesējs var kļūt nelietojams."
 
 #: jobs/k3bdvdformattingjob.cpp:382
 #, kde-format
@@ -1152,7 +1153,7 @@ msgstr "Sagatavo datus"
 #: jobs/k3biso9660imagewritingjob.cpp:84
 #, kde-format
 msgid "Could not find image %1"
-msgstr "Neizdevās atrast attēlu %1"
+msgstr "Neizdevās atrast tēlu %1"
 
 #: jobs/k3biso9660imagewritingjob.cpp:130 projects/datacd/k3bdatajob.cpp:511
 #, kde-format
@@ -1162,17 +1163,17 @@ msgstr "Pārbauda ierakstītos datus"
 #: jobs/k3biso9660imagewritingjob.cpp:132
 #, kde-format
 msgid "Verifying written copy %1 of %2"
-msgstr "Pārbauda ierakstīto kopiju %1 no %2"
+msgstr "Pārbauda ierakstīto %1. kopiju no %2"
 
 #: jobs/k3biso9660imagewritingjob.cpp:205
 #, kde-format
 msgid "Writing image"
-msgstr "Raksta attēlu"
+msgstr "Raksta tēlu"
 
 #: jobs/k3biso9660imagewritingjob.cpp:207
 #, kde-format
 msgid "Writing copy %1 of %2"
-msgstr "Raksta kopiju %1 no %2"
+msgstr "Raksta %1. kopiju no %2"
 
 #: jobs/k3biso9660imagewritingjob.cpp:226
 #, kde-format
@@ -1182,19 +1183,19 @@ msgstr "Gaida datu nesēju"
 #: jobs/k3biso9660imagewritingjob.cpp:333
 #, kde-format
 msgid "Simulating ISO 9660 Image"
-msgstr "Simulē ISO 9660 attēlu"
+msgstr "Simulē ISO 9660 tēlu"
 
 #: jobs/k3biso9660imagewritingjob.cpp:335
 #, kde-format
 msgid "Burning ISO 9660 Image"
-msgstr "Raksta ISO 9660 diska attēlu"
+msgstr "Raksta ISO 9660 diska tēlu"
 
 #: jobs/k3bmetawriter.cpp:304 projects/datacd/k3bdatajob.cpp:769
 #: projects/datacd/k3bdatajob.cpp:792
 #, kde-format
 msgid "Cannot write %1 media using %2. Falling back to default application."
 msgstr ""
-"Neizdevās rakstīt „%1“ datu nesēju izmantojot „%2“. Atgriežas pie "
+"Neizdevās rakstīt „%1“ datu nesēju, izmantojot „%2“. Atgriežas pie "
 "noklusējuma programmas."
 
 #: jobs/k3bmetawriter.cpp:310
@@ -1207,7 +1208,7 @@ msgstr "DVD vai „Blu-ray“ celiņus var ierakstīt tikai MODE1 režīmā."
 msgid ""
 "Missing Blu-ray support in cdrecord and growisofs. Please update the system."
 msgstr ""
-"Trūkst „Blu-ray“ atbalsts „cdrecord“ un „growisofs“ programmā. Atjauniniet "
+"„cdrecord“ un „growisofs“ programmās trūkst „Blu-ray“ atbalsta. Atjauniniet "
 "sistēmu."
 
 #: jobs/k3bmetawriter.cpp:431 projects/audiocd/k3baudiojob.cpp:243
@@ -1226,7 +1227,7 @@ msgstr "Tūlītējo ierakstīšanu neatbalsta „cdrecord“ < 2.01a13."
 #: projects/mixedcd/k3bmixedjob.cpp:1232
 #, kde-format
 msgid "Cdrecord %1 does not support CD-Text writing."
-msgstr "„Cdrecorder“ %1 neatbalsta „CD-Text“ rakstīšanu."
+msgstr "„Cdrecord“ %1 neatbalsta „CD-Text“ rakstīšanu."
 
 #: jobs/k3bmetawriter.cpp:482 projects/datacd/k3bdatajob.cpp:891
 #, kde-format
@@ -1248,13 +1249,13 @@ msgid ""
 "DVD+R(W) media do not support write simulation. Do you really want to "
 "continue? The media will actually be written to."
 msgstr ""
-"DVD+R(W) datu nesējs neatbalsta rakstīšanas imitāciju. Vai tiešām vēlaties "
+"DVD+R(W) datu nesējs neatbalsta rakstīšanas simulāciju. Vai tiešām vēlaties "
 "turpināt? Dati patiesi tiks ierakstīti."
 
 #: jobs/k3bmetawriter.cpp:506
 #, kde-format
 msgid "No Simulation with DVD+R(W)"
-msgstr "Nav imitācijas ar DVD+R(W)"
+msgstr "Nav simulācijas ar DVD+R(W)"
 
 #: jobs/k3bmetawriter.cpp:532 projects/datacd/k3bdatajob.cpp:1047
 #, kde-format
@@ -1316,7 +1317,7 @@ msgstr "Veido ISO 9660 datņu sistēmu uz DVD+RW."
 #, kde-format
 msgid "Growing ISO 9660 filesystem on DVD-RW in restricted overwrite mode."
 msgstr ""
-"Veido ISO 9660 datņu sistēmu uz DVD+RW ierobežotās pārrakstīšanas režīmā."
+"Veido ISO 9660 datņu sistēmu uz DVD-RW ierobežotās pārrakstīšanas režīmā."
 
 #: jobs/k3bmetawriter.cpp:922
 #, kde-format
@@ -1331,7 +1332,7 @@ msgstr "Pievieno sesiju divslāņu DVD+R diskam."
 #: jobs/k3bmetawriter.cpp:926
 #, kde-format
 msgid "Appending session to %1."
-msgstr "Pievieno sesiju %1."
+msgstr "Pievieno sesiju datu nesējam %1."
 
 #: jobs/k3bmetawriter.cpp:932
 #, kde-format
@@ -1341,7 +1342,7 @@ msgstr "Raksta divslāņu DVD+R."
 #: jobs/k3breadcdreader.cpp:115
 #, kde-format
 msgid "Using readcd %1 instead of default version for clone support."
-msgstr "Klonēšanas atbalstam izmanto „readcd“ %1, nevis noklusēto versiju."
+msgstr "Klonēšanas atbalstam izmanto „readcd“ %1, nevis noklusējuma versiju."
 
 #: jobs/k3breadcdreader.cpp:122
 #, kde-format
@@ -1351,12 +1352,12 @@ msgstr "Neizdevās atrast „readcd“ izpildāmo datni ar klonēšanas atbalstu
 #: jobs/k3breadcdreader.cpp:155 jobs/k3breadcdreader.cpp:156
 #, kde-format
 msgid "Writing image to %1."
-msgstr "Raksta attēlu uz %1."
+msgstr "Raksta tēlu uz %1."
 
 #: jobs/k3breadcdreader.cpp:198
 #, kde-format
 msgid "Could not start readcd."
-msgstr "Neizdevās sākt „readcd“."
+msgstr "Neizdevās palaist „readcd“."
 
 #: jobs/k3breadcdreader.cpp:254
 #, kde-format
@@ -1434,7 +1435,7 @@ msgstr "„%1“ versija %2 ir par vecu."
 #: jobs/k3bvideodvdtitledetectclippingjob.cpp:104
 #, kde-format
 msgid "Analysing Title %1 of Video DVD %2"
-msgstr "Analizē video DVD „%2“ nosaukumu %1"
+msgstr "Analizē Video DVD „%2“ %1. titulu"
 
 #: jobs/k3bvideodvdtitledetectclippingjob.cpp:178
 #, kde-format
@@ -1446,7 +1447,8 @@ msgstr "Analizē %1. nodaļu no %2"
 msgid ""
 "Ignoring clipping values of last chapter due to its short playback time."
 msgstr ""
-"Īsās atskaņošanas laika dēļ, pēdējās nodaļas apgriešanas vērtības ignorē."
+"Īsā atskaņošanas laika dēļ pēdējās nodaļas apgriešanas vērtības tiek "
+"ignorētas."
 
 #: jobs/k3bvideodvdtitletranscodingjob.cpp:151
 #, kde-format
@@ -1461,7 +1463,7 @@ msgstr "Nederīgs datnes nosaukums: „%1“"
 #: jobs/k3bvideodvdtitletranscodingjob.cpp:169
 #, kde-format
 msgid "Transcoding title %1 from Video DVD %2"
-msgstr "Pārkodē nodaļu %1 no Video DVD %2"
+msgstr "Pārkodē %1. titulu no Video DVD %2"
 
 #: jobs/k3bvideodvdtitletranscodingjob.cpp:194
 #, kde-format
@@ -1476,7 +1478,7 @@ msgstr "Iestatīts nederīgs audio kodeks: %1"
 #: jobs/k3bvideodvdtitletranscodingjob.cpp:358
 #, kde-format
 msgid "Resizing picture of title %1 to %2x%3"
-msgstr "Nosaukuma %1 attēla izmēru maiņa uz %2×%3"
+msgstr "Maina %1. titula attēla izmēru uz %2×%3"
 
 #: jobs/k3bvideodvdtitletranscodingjob.cpp:381
 #, kde-format
@@ -1516,7 +1518,7 @@ msgstr "AC3 (Stereo)"
 #: jobs/k3bvideodvdtitletranscodingjob.cpp:517
 #, kde-format
 msgid "AC3 (Pass-through)"
-msgstr "AC3 (Kopēt)"
+msgstr "AC3 (bez pārveidošanas)"
 
 #: jobs/k3bvideodvdtitletranscodingjob.cpp:519
 #, kde-format
@@ -1561,7 +1563,7 @@ msgid ""
 "group of volunteer programmers after the OpenDivX source was closed in July "
 "2001."
 msgstr ""
-"„XviD“ ir bezmaksas un atvērtā pirmkoda MPEG-4 video kodētājs. „XviD“ "
+"„XviD“ ir bezmaksas un atvērtā pirmkoda MPEG-4 video kodeks. „XviD“ "
 "izveidoja brīvprātīgo programmētāju grupa pēc „OpenDivX“ pirmkoda "
 "aizvēršanas 2001. gada jūlijā."
 
@@ -1572,7 +1574,7 @@ msgid ""
 "quarter pixel motion compensation, lumi masking, trellis quantization, and "
 "H.263, MPEG and custom quantization matrices."
 msgstr ""
-"„XviD“ nodrošina MPEG-4 paplašinātā profila iespējas, kā piemēram, b-kadrus, "
+"„XviD“ nodrošina MPEG-4 paplašinātā profila iespējas, piemēram, b-kadrus, "
 "globālas un ceturtdaļas pikseļu kustības kompensācijas, apgaismojuma maskas, "
 "režģa kvantēšanu un H.263, MPEG un pielāgotas kvantēšanas matricas."
 
@@ -1631,7 +1633,7 @@ msgid ""
 "format."
 msgstr ""
 "„MPEG1 Layer III“, labāk zināms kā MP3, ir visvairāk izmantotais "
-"zudumradošais (lossy“)audio formāts."
+"zudumradošais („lossy“) audio formāts."
 
 #: jobs/k3bvideodvdtitletranscodingjob.cpp:585
 #, kde-format
@@ -1682,7 +1684,7 @@ msgstr "CD celiņš"
 #: projects/audiocd/k3baudiocdtracksource.cpp:207
 #, kde-format
 msgid "Track %1 from Audio CD %2"
-msgstr "%1. audio CD celiņš no %2"
+msgstr "%1. celiņš no audio CD %2"
 
 #: projects/audiocd/k3baudioimager.cpp:86
 #, kde-format
@@ -1709,7 +1711,7 @@ msgid ""
 "project and continue without adding them to the image?"
 msgstr ""
 "Neizdevās atrast šīs datnes. Vai vēlaties tās izņemt no projekta un "
-"turpināt, nepievienojot diska attēlam?"
+"turpināt, nepievienojot diska tēlam?"
 
 #: projects/audiocd/k3baudiojob.cpp:168
 #: projects/datacd/k3bdatapreparationjob.cpp:138
@@ -1755,18 +1757,18 @@ msgstr "Nosaka maksimālo rakstīšanas ātrumu"
 #: projects/audiocd/k3baudiojob.cpp:338
 #, kde-format
 msgid "Creating image files in %1"
-msgstr "Veido attēla datnes mapē „%1“"
+msgstr "Veido tēla datnes mapē „%1“"
 
 #: projects/audiocd/k3baudiojob.cpp:339 projects/videocd/k3bvcdjob.cpp:182
 #, kde-format
 msgid "Creating image files"
-msgstr "Veido attēla datnes"
+msgstr "Veido tēla datnes"
 
 #: projects/audiocd/k3baudiojob.cpp:351 projects/mixedcd/k3bmixedjob.cpp:320
 #, kde-format
 msgid "Unable to determine maximum speed for some reason. Ignoring."
 msgstr ""
-"Kaut kādu iemeslu dēļ neizdevās noteikt maksimālo rakstīšanas ātrumu. Ignorē."
+"Kāda iemesla dēļ neizdevās noteikt maksimālo rakstīšanas ātrumu. Ignorē."
 
 #: projects/audiocd/k3baudiojob.cpp:379 projects/mixedcd/k3bmixedjob.cpp:369
 #, kde-format
@@ -1791,7 +1793,7 @@ msgstr "Dekodē %1. audio celiņu no %2%3"
 #: projects/audiocd/k3baudiojob.cpp:491
 #, kde-format
 msgid "I/O Error. Most likely no space left on harddisk."
-msgstr "I/O kļūda. Visticamāk, vairs nav brīvas vietas uz cietā diska."
+msgstr "I/O kļūda. Visticamāk, cietajā diskā vairs nav brīvas vietas."
 
 #: projects/audiocd/k3baudiojob.cpp:540 projects/mixedcd/k3bmixedjob.cpp:628
 #: projects/mixedcd/k3bmixedjob.cpp:669
@@ -1842,12 +1844,12 @@ msgstr[2] " — %1 kopiju"
 #: projects/audiocd/k3baudionormalizejob.cpp:46
 #, kde-format
 msgid "Could not find normalize executable."
-msgstr "Neizdevās atrast normalizācijas izpilddatni."
+msgstr "Neizdevās atrast „normalize“ izpilddatni."
 
 #: projects/audiocd/k3baudionormalizejob.cpp:74
 #, kde-format
 msgid "Could not start normalize."
-msgstr "Nevar sākt normalizāciju."
+msgstr "Neizdevās palaist „normalize“."
 
 #: projects/audiocd/k3baudionormalizejob.cpp:114
 #, kde-format
@@ -1872,7 +1874,7 @@ msgstr "Visi celiņi veiksmīgi normalizēti."
 #: projects/audiocd/k3baudionormalizejob.cpp:179
 #, kde-format
 msgid "Error while normalizing tracks."
-msgstr "Kļūda normalizējot celiņus."
+msgstr "Kļūda, normalizējot celiņus."
 
 #: projects/audiocd/k3baudiozerodata.cpp:44
 #, kde-format
@@ -1882,12 +1884,12 @@ msgstr "Klusums"
 #: projects/audiocd/k3brawaudiodatasource.cpp:65
 #, kde-format
 msgid "Raw Audio CD Image"
-msgstr "Neapstrādāts Audio CD attēls"
+msgstr "Neapstrādāts Audio CD tēls"
 
 #: projects/datacd/k3bbootitem.cpp:23
 #, kde-format
 msgid "El Torito Boot image"
-msgstr "„El Torito“ sāknēšanās attēls"
+msgstr "„El Torito“ sāknēšanas tēls"
 
 #: projects/datacd/k3bdatadoc.cpp:1198 projects/videocd/k3bvcddoc.cpp:407
 #, kde-format
@@ -1922,27 +1924,27 @@ msgstr "„El Torito“ sāknēšanas kataloga datne"
 #: projects/datacd/k3bdatadoc.cpp:1487
 #, kde-format
 msgid "Boot catalog"
-msgstr "Sāknēšanās katalogs"
+msgstr "Sāknēšanas katalogs"
 
 #: projects/datacd/k3bdatajob.cpp:213
 #, kde-format
 msgid "Creating image file"
-msgstr "Veido attēla datni"
+msgstr "Veido tēla datni"
 
 #: projects/datacd/k3bdatajob.cpp:214
 #, kde-format
 msgid "Track 1 of 1"
-msgstr "Pirmais celiņš no viena"
+msgstr "1. celiņš no 1"
 
 #: projects/datacd/k3bdatajob.cpp:215
 #, kde-format
 msgid "Creating image file in %1"
-msgstr "Veido attēla datni mapē „%1“"
+msgstr "Veido tēla datni mapē „%1“"
 
 #: projects/datacd/k3bdatajob.cpp:373
 #, kde-format
 msgid "Image successfully created in %1"
-msgstr "Attēls veiksmīgi izveidots mapē „%1“"
+msgstr "Tēls veiksmīgi izveidots mapē „%1“"
 
 #: projects/datacd/k3bdatajob.cpp:380 tools/k3bmd5job.cpp:90
 #, kde-format
@@ -1952,7 +1954,7 @@ msgstr "Neizdevās atvērt datni „%1“"
 #: projects/datacd/k3bdatajob.cpp:393
 #, kde-format
 msgid "Error while creating ISO image"
-msgstr "Kļūda, veidojot ISO attēlu"
+msgstr "Kļūda, veidojot ISO tēlu"
 
 #: projects/datacd/k3bdatajob.cpp:694
 #, kde-format
@@ -1974,7 +1976,7 @@ msgstr "Raksta „%1“"
 #: projects/datacd/k3bdatajob.cpp:732
 #, kde-format
 msgid "Unable to determine the last track's datamode. Using default."
-msgstr "Neizdevās noteikt pēdējo celiņa datu režīmu. Izmantos noklusēto."
+msgstr "Neizdevās noteikt pēdējā celiņa datu režīmu. Izmantos noklusējuma."
 
 #: projects/datacd/k3bdatajob.cpp:826 projects/datacd/k3bdatajob.cpp:946
 #, kde-format
@@ -1989,7 +1991,7 @@ msgstr "Veido ISO 9660 datņu sistēmu uz „%1“."
 #: projects/datacd/k3bdatajob.cpp:971
 #, kde-format
 msgid "Creating Data Image File"
-msgstr "Veido datu attēla datni"
+msgstr "Veido datu tēla datni"
 
 #: projects/datacd/k3bdatajob.cpp:975
 #, kde-format
@@ -2032,7 +2034,7 @@ msgstr ""
 #: projects/datacd/k3bmsinfofetcher.cpp:143
 #, kde-format
 msgid "Could not open ISO 9660 filesystem in %1."
-msgstr "Neizdevās atvērt ISO 9660 datņu sistēmu mapē „%1“."
+msgstr "Neizdevās atvērt ISO 9660 datņu sistēmu ierīcē „%1“."
 
 #: projects/datacd/k3bdatamultisessionparameterjob.cpp:277
 #: projects/k3bgrowisofswriter.cpp:197
@@ -2080,10 +2082,11 @@ msgid ""
 "that. Do you want it to be cut or do you want to go back and change it "
 "manually?"
 msgstr ""
-"„Joliet“ paplašinājumi, kas ir nepieciešami garo vārdu atbalstam „Windows“ "
-"sistēmās, ierobežo sējuma deskriptora garumu (datņu sistēmas nosaukumu) līdz "
-"%1 rakstzīmēm. Izvēlētais deskriptors „%2“ ir garāks. Vai vēlaties to "
-"apgriezt līdz atļautam garumam, vai arī atgriezties un izlabot manuāli?"
+"„Joliet“ paplašinājumi, kas ir nepieciešami garo datņu nosaukumu atbalstam "
+"„Windows“ sistēmās, ierobežo sējuma deskriptora garumu (datņu sistēmas "
+"nosaukumu) līdz %1 rakstzīmēm. Izvēlētais deskriptors „%2“ ir garāks. Vai "
+"vēlaties to apgriezt līdz atļautam garumam, vai arī atgriezties un izlabot "
+"manuāli?"
 
 #: projects/datacd/k3bdatapreparationjob.cpp:163
 #, kde-format
@@ -2097,13 +2100,13 @@ msgid ""
 "added to the project. Do you want to continue without writing the symbolic "
 "links to the image?"
 msgstr ""
-"„K3b„ nespēj izsekot mapju simboliskām saitēm pēc to pievienošanas "
-"projektam. Vai vēlaties turpināt, nerakstot simboliskās saites attēlā?"
+"„K3b“ nespēj izsekot mapju simboliskām saitēm pēc to pievienošanas "
+"projektam. Vai vēlaties turpināt, nerakstot simboliskās saites tēlā?"
 
 #: projects/datacd/k3bdatapreparationjob.cpp:200
 #, kde-format
 msgid "Discard symbolic links to folders"
-msgstr "Izmest simboliskās saites uz mapēm"
+msgstr "Atmest simboliskās saites uz mapēm"
 
 #: projects/datacd/k3bisoimager.cpp:152
 #, kde-format
@@ -2111,8 +2114,8 @@ msgid ""
 "Due to a bug in mkisofs <= 1.15a40, K3b is unable to handle filenames that "
 "contain more than one backslash:"
 msgstr ""
-"Kļūdas dēļ „mkisofs“ <= 1.15a40, „K3b“ nevar apstrādāt datnes, kuru ceļā "
-"atrodas vairāk par vienu otrādo slīpsvītru:"
+"„mkisofs“ <= 1.15a40 kļūdas dēļ „K3b“ nevar apstrādāt datnes, kuru nosaukumā "
+"ir vairāk par vienu atpakaļvērsto slīpsvītru:"
 
 #: projects/datacd/k3bisoimager.cpp:171 projects/k3bcdrdaowriter.cpp:773
 #: projects/k3bcdrecordwriter.cpp:910 projects/k3bcdrskinwriter.cpp:923
@@ -2123,7 +2126,7 @@ msgstr "%1 avarēja."
 #: projects/datacd/k3bisoimager.cpp:362
 #, kde-format
 msgid "Could not determine size of resulting image file."
-msgstr "Neizdevās noteikt ierakstāmā attēla datnes izmēru."
+msgstr "Neizdevās noteikt iegūtās tēla datnes izmēru."
 
 #: projects/datacd/k3bisoimager.cpp:515
 #, kde-format
@@ -2141,8 +2144,7 @@ msgstr ""
 #, kde-format
 msgid "Found files bigger than 2 GB. These files will be fully accessible."
 msgstr ""
-"Atrastas datnes, kas ir lielākas par 2 GB. Šīs datnes būs pieejamas, tikai "
-"tad, ja montētas ar UDF."
+"Atrastas datnes, kas ir lielākas par 2 GB. Šīs datnes būs pilnībā pieejamas."
 
 #: projects/datacd/k3bisoimager.cpp:624
 #, kde-format
@@ -2158,7 +2160,7 @@ msgstr ""
 #: projects/datacd/k3bisoimager.cpp:762
 #, kde-format
 msgid "Could not follow link %1 to non-existing file %2. Skipping..."
-msgstr "Neizdevās izsekot saitei „%1“ uz neeksistējošu datni „%2“. Izlaiž..."
+msgstr "Neizdevās izsekot saitei „%1“ uz neesošu datni „%2“. Izlaiž..."
 
 #: projects/datacd/k3bisoimager.cpp:766
 #, kde-format
@@ -2181,7 +2183,7 @@ msgstr "Neizdevās nolasīt datni „%1“. Izlaiž to..."
 #: projects/datacd/k3bisoimager.cpp:834
 #, kde-format
 msgid "Failed to backup boot image file %1"
-msgstr "Neizdevās izveidot rezerves kopiju sāknēšanās attēla datnei „%1“"
+msgstr "Neizdevās dublēt sāknēšanas tēla datni „%1“"
 
 #: projects/datacd/k3bisoimager.cpp:1003 projects/datacd/k3bisoimager.cpp:1013
 #: projects/datacd/k3bisoimager.cpp:1020 projects/datacd/k3bisoimager.cpp:1026
@@ -2206,7 +2208,7 @@ msgstr "„K3b“ datu projekts"
 #: projects/datacd/k3bmkisofshandler.cpp:65
 #, kde-format
 msgid "Mkisofs executable not found."
-msgstr "Nav atrasts „mkisofs“ izpilddatne."
+msgstr "Nav atrasta „mkisofs“ izpilddatne."
 
 #: projects/datacd/k3bmkisofshandler.cpp:79
 #, kde-format
@@ -2221,7 +2223,7 @@ msgstr "Izmantotā „mkisofs“ versija nesatur lielo datņu atbalstu."
 #: projects/datacd/k3bmkisofshandler.cpp:85
 #, kde-format
 msgid "Files bigger than 2 GB cannot be handled."
-msgstr "Nevar apstrādāt datnes, kas ir lielākas pa 2 GB."
+msgstr "Nevar apstrādāt datnes, kas ir lielākas par 2 GB."
 
 #: projects/datacd/k3bmkisofshandler.cpp:89
 #, kde-format
@@ -2247,23 +2249,23 @@ msgid ""
 "You may use convmv (https://j3e.de/linux/convmv/) to fix the filename "
 "encoding."
 msgstr ""
-"Varat izmantot „convmv“ (http://j3e.de/linux/convmv/), lai salabotu datņu "
+"Varat izmantot „convmv“ (https://j3e.de/linux/convmv/), lai salabotu datņu "
 "nosaukumu kodējumu."
 
 #: projects/datacd/k3bmkisofshandler.cpp:111
 #, kde-format
 msgid "The boot image has an invalid size."
-msgstr "Sāknēšanas attēlam ir nederīgs izmērs."
+msgstr "Sāknēšanas tēlam ir nederīgs izmērs."
 
 #: projects/datacd/k3bmkisofshandler.cpp:115
 #, kde-format
 msgid "The boot image contains multiple partitions."
-msgstr "Sāknēšanas attēls satur vairākus nodalījumus."
+msgstr "Sāknēšanas tēls satur vairākus nodalījumus."
 
 #: projects/datacd/k3bmkisofshandler.cpp:116
 #, kde-format
 msgid "A hard-disk boot image has to contain a single partition."
-msgstr "Cietā diska sāknēšanas attēlam ir jābūt ar vienu nodalījumu."
+msgstr "Cietā diska sāknēšanas tēlam ir jābūt ar vienu nodalījumu."
 
 #: projects/datacd/k3bmsinfofetcher.cpp:43
 #, kde-format
@@ -2278,7 +2280,7 @@ msgstr "Neizdevās noteikt nākamo rakstāmo adresi."
 #: projects/datacd/k3bmsinfofetcher.cpp:171
 #, kde-format
 msgid "Could not start %1"
-msgstr "Neizdevās sākt „%1“"
+msgstr "Neizdevās palaist „%1“"
 
 #: projects/datacd/k3bmsinfofetcher.cpp:201
 #, kde-format
@@ -2324,7 +2326,7 @@ msgstr "„Cdrdao“ %1 neatbalsta pārierakstīšanu."
 #: projects/k3bcdrdaowriter.cpp:486
 #, kde-format
 msgid "Could not backup tocfile."
-msgstr "Neizdevās izveidot rezerves kopiju „tocfile“ datnei."
+msgstr "Neizdevās dublēt „tocfile“ datni."
 
 #: projects/k3bcdrdaowriter.cpp:516
 #, kde-format
@@ -2339,7 +2341,7 @@ msgstr "Gatavojas kopēšanai..."
 #: projects/k3bcdrdaowriter.cpp:525
 #, kde-format
 msgid "Preparing blanking process..."
-msgstr "Gatavojas tukšošanai..."
+msgstr "Gatavojas dzēšanai..."
 
 #: projects/k3bcdrdaowriter.cpp:559
 #, no-c-format, kde-format
@@ -2379,12 +2381,12 @@ msgstr "Kopē"
 #: projects/k3bcdrdaowriter.cpp:589
 #, kde-format
 msgid "Starting blanking..."
-msgstr "Sāk tukšošanu..."
+msgstr "Sāk dzēšanu..."
 
 #: projects/k3bcdrdaowriter.cpp:590
 #, kde-format
 msgid "Blanking"
-msgstr "Tukšo"
+msgstr "Dzēš"
 
 #: projects/k3bcdrdaowriter.cpp:705
 #, kde-format
@@ -2392,8 +2394,8 @@ msgid ""
 "Due to a bug in cdrdao the toc/cue file %1 has been deleted. K3b was unable "
 "to restore it from the backup %2."
 msgstr ""
-"„Cdrdao“ kļūdas dēļ, „toc/cue“ datne „%1“ ir dzēsta. „K3b“ neizdevās to "
-"atjaunot no rezerves kopijas „%2“."
+"„Cdrdao“ kļūdas dēļ „toc/cue“ datne „%1“ ir dzēsta. „K3b“ neizdevās to "
+"atjaunot no dublējuma „%2“."
 
 #: projects/k3bcdrdaowriter.cpp:734 projects/k3bcdrecordwriter.cpp:787
 #: projects/k3bcdrskinwriter.cpp:800 projects/k3bgrowisofswriter.cpp:515
@@ -2420,7 +2422,7 @@ msgstr "Kopēšana veiksmīgi pabeigta"
 #: projects/k3bcdrdaowriter.cpp:748
 #, kde-format
 msgid "Blanking successfully completed"
-msgstr "Tukšošana veiksmīgi pabeigta"
+msgstr "Dzēšana veiksmīgi pabeigta"
 
 #: projects/k3bcdrdaowriter.cpp:754 projects/k3bcdrecordwriter.cpp:793
 #: projects/k3bcdrskinwriter.cpp:806 projects/k3bgrowisofswriter.cpp:510
@@ -2482,7 +2484,7 @@ msgstr "Atrasts ISRC kods"
 #: projects/k3bcdrdaowriter.cpp:852
 #, kde-format
 msgid "Found pregap: %1"
-msgstr "Atrasta starplaiks: %1"
+msgstr "Atrasts starplaiks: %1"
 
 #: projects/k3bcdrdaowriter.cpp:865
 #, kde-format
@@ -2507,7 +2509,7 @@ msgstr "Ierīce nav gatava, gaida."
 #: projects/k3bcdrdaowriter.cpp:880
 #, kde-format
 msgid "Cue sheet not accepted."
-msgstr "„Cue“ lapa nav pieņemta."
+msgstr "CUE datne nav pieņemta."
 
 #: projects/k3bcdrdaowriter.cpp:885 projects/k3bcdrecordwriter.cpp:611
 #: projects/k3bcdrskinwriter.cpp:624
@@ -2527,8 +2529,7 @@ msgstr "Dati neietilpst diskā."
 #, kde-format
 msgid "Enable overburning in the advanced K3b settings to burn anyway."
 msgstr ""
-"Aktivizējiet pārierakstīšanu paplašinātajos „K3b“ iestatījumos, lai veiktu "
-"rakstīšanu."
+"Lai tomēr rakstītu, ieslēdziet pārierakstīšanu „K3b“ papildu iestatījumos."
 
 #: projects/k3bcdrdaowriter.cpp:977
 #, kde-format
@@ -2579,7 +2580,7 @@ msgstr "„Cdrecord“ %1 neatbalsta pārierakstīšanu."
 #: projects/k3bcdrecordwriter.cpp:444 projects/k3bcdrskinwriter.cpp:456
 #, no-c-format, kde-format
 msgid "Starting simulation at %1x speed..."
-msgstr "Sāk imitāciju ar %1× ātrumu..."
+msgstr "Sāk simulāciju ar %1× ātrumu..."
 
 #: projects/k3bcdrecordwriter.cpp:446 projects/k3bcdrskinwriter.cpp:458
 #, kde-format
@@ -2687,7 +2688,7 @@ msgstr "Veic optimālo enerģijas kalibrēšanu"
 #: projects/k3bcdrecordwriter.cpp:718 projects/k3bcdrskinwriter.cpp:731
 #, kde-format
 msgid "Sending CUE sheet"
-msgstr "Sūta CUE lapu"
+msgstr "Sūta CUE datni"
 
 #: projects/k3bcdrecordwriter.cpp:721 projects/k3bcdrskinwriter.cpp:734
 #, kde-format
@@ -2697,7 +2698,7 @@ msgstr "Ieslēgts „Burnfree“"
 #: projects/k3bcdrecordwriter.cpp:724 projects/k3bcdrskinwriter.cpp:737
 #, kde-format
 msgid "Disabled Burnfree"
-msgstr "Atslēgts „Burnfree“"
+msgstr "Izslēgts „Burnfree“"
 
 #: projects/k3bcdrecordwriter.cpp:730 projects/k3bcdrskinwriter.cpp:743
 #: projects/mixedcd/k3bmixedjob.cpp:555
@@ -2761,7 +2762,7 @@ msgstr ""
 #: projects/k3bcdrecordwriter.cpp:834 projects/k3bcdrskinwriter.cpp:847
 #, kde-format
 msgid "Unable to send CUE sheet."
-msgstr "Neizdevās nosūtīt CUE lapu."
+msgstr "Neizdevās nosūtīt CUE datni."
 
 #: projects/k3bcdrecordwriter.cpp:836 projects/k3bcdrecordwriter.cpp:875
 #: projects/k3bcdrecordwriter.cpp:895 projects/k3bcdrskinwriter.cpp:849
@@ -2840,7 +2841,7 @@ msgstr "Visdrīzāk, rakstīšana neizdevās datu nesēja zemās kvalitātes dē
 #: projects/k3bcdrecordwriter.cpp:870 projects/k3bcdrskinwriter.cpp:883
 #, kde-format
 msgid "Another application is blocking the device (most likely automounting)."
-msgstr "Cita lietotne bloķē ierīci (ļoti iespējams, automātiskā montēšana)."
+msgstr "Cita lietotne bloķē ierīci (visticamāk, automātiskā piemontēšana)."
 
 #: projects/k3bcdrecordwriter.cpp:873 projects/k3bcdrskinwriter.cpp:886
 #, kde-format
@@ -2863,7 +2864,7 @@ msgid ""
 "Since kernel version 2.6.8 cdrecord cannot use SCSI transport when running "
 "suid root anymore."
 msgstr ""
-"Kopš kodola versijas 2.6.8 „cdrecorder“ nevar izmantot SCSI transportu, "
+"Kopš kodola versijas 2.6.8 „cdrecord“ nevar izmantot SCSI transportu, "
 "darbojoties „suid root“ režīmā."
 
 #: projects/k3bcdrecordwriter.cpp:887 projects/k3bcdrskinwriter.cpp:900
@@ -2871,13 +2872,13 @@ msgstr ""
 msgid ""
 "You may use K3b::Setup to solve this problem or remove the suid bit manually."
 msgstr ""
-"Problēmas atrisināšanai, varat izmantot „K3b::Setup“ vai arī manuāli "
-"noņemiet „suid“ bitu."
+"Problēmas atrisināšanai varat izmantot „K3b::Setup“ vai arī manuāli noņemt "
+"„suid“ bitu."
 
 #: projects/k3bcdrecordwriter.cpp:898
 #, kde-format
 msgid "If you are running an unpatched cdrecord version..."
-msgstr "Ja izmantojat neatjaunotu „cdrecorder“ versiju..."
+msgstr "Ja izmantojat neatjaunotu „cdrecord“ versiju..."
 
 #: projects/k3bcdrecordwriter.cpp:899 projects/k3bcdrskinwriter.cpp:912
 #, kde-format
@@ -2887,7 +2888,7 @@ msgstr "...un šī kļūda rodas arī ar augstas kvalitātes datu nesējiem..."
 #: projects/k3bcdrecordwriter.cpp:900 projects/k3bcdrskinwriter.cpp:913
 #, kde-format
 msgid "...and the K3b FAQ does not help you..."
-msgstr "...un, ja „K3b“ BUJ nepalīdz,..."
+msgstr "...un „K3b“ BUJ nepalīdz..."
 
 #: projects/k3bcdrecordwriter.cpp:901 projects/k3bcdrskinwriter.cpp:914
 #, kde-format
@@ -2921,7 +2922,7 @@ msgstr ""
 #: projects/k3bcdrskinwriter.cpp:911
 #, kde-format
 msgid "If you are running an unpatched cdrskin version..."
-msgstr "Ja izmantojat neatjaunotu cdrskin versiju..."
+msgstr "Ja izmantojat neatjaunotu „cdrskin“ versiju..."
 
 #: projects/k3bgrowisofshandler.cpp:72
 #, kde-format
@@ -2936,12 +2937,12 @@ msgstr "Lūdzu, mēģiniet ar rakstīšanas režīmu DAO."
 #: projects/k3bgrowisofshandler.cpp:113
 #, kde-format
 msgid "Flushing Cache"
-msgstr "Tukšo kešatmiņu"
+msgstr "Iztukšo kešatmiņu"
 
 #: projects/k3bgrowisofshandler.cpp:114
 #, kde-format
 msgid "Flushing the cache may take some time."
-msgstr "Kešatmiņas tukšošana prasa nedaudz laika."
+msgstr "Kešatmiņas iztukšošana var aizņemt kādu laiku."
 
 #: projects/k3bgrowisofshandler.cpp:123
 #, kde-format
@@ -2976,7 +2977,7 @@ msgstr "Raksta izvadapgabalu"
 #: projects/k3bgrowisofshandler.cpp:138
 #, kde-format
 msgid "Writing the lead-out may take some time."
-msgstr "Izvadapgabala rakstīšana prasa nedaudz laika."
+msgstr "Izvadapgabala rakstīšana var aizņemt kādu laiku."
 
 #: projects/k3bgrowisofshandler.cpp:141
 #, kde-format
@@ -3001,12 +3002,12 @@ msgstr "Uzsāk DAO"
 #: projects/k3bgrowisofshandler.cpp:164
 #, kde-format
 msgid "Writing speed: %1 KB/s (%2x)"
-msgstr "Rakstīšanas ātrums: %1 KB/s (%2x)"
+msgstr "Rakstīšanas ātrums: %1 KB/s (%2×)"
 
 #: projects/k3bgrowisofshandler.cpp:215
 #, kde-format
 msgid "K3b detected a problem with the medium."
-msgstr "Pamanīta problēmu ar datu nesēju."
+msgstr "„K3b“ pamanīja problēmu ar datu nesēju."
 
 #: projects/k3bgrowisofshandler.cpp:216
 #, kde-format
@@ -3077,17 +3078,17 @@ msgstr "Rakstīšanas kļūda"
 #: projects/k3bgrowisofshandler.cpp:262
 #, kde-format
 msgid "Fatal error at startup: %1"
-msgstr "Fatāla kļūda, uzsākot: %1"
+msgstr "Fatāla kļūda, palaižot: %1"
 
 #: projects/k3bgrowisofshandler.cpp:270
 #, kde-format
 msgid "Warning at exit: (1)"
-msgstr "Brīdinājums pabeidzot: (1)"
+msgstr "Brīdinājums, beidzot darbu: (1)"
 
 #: projects/k3bgrowisofshandler.cpp:271
 #, kde-format
 msgid "Most likely mkisofs failed in some way."
-msgstr "Visdrīzāk, „mkisofs“ nepareizi izgāja."
+msgstr "Visdrīzāk „mkisofs“ darbība kaut kādā veidā neizdevās."
 
 #: projects/k3bgrowisofshandler.cpp:274
 #, kde-format
@@ -3098,7 +3099,7 @@ msgstr "Fatāla kļūda ierakstīšanas laikā: %1"
 #, kde-format
 msgid "Growisofs version %1 is too old. K3b needs at least version 5.10."
 msgstr ""
-"„Growisofs“ versija%1 ir par vecu. „K3b“ nepieciešama vismaz versija 5.10."
+"„Growisofs“ versija %1 ir par vecu. „K3b“ nepieciešama vismaz versija 5.10."
 
 #: projects/k3bgrowisofswriter.cpp:153
 #, kde-format
@@ -3127,27 +3128,27 @@ msgstr "Sāk rakstīšanu diskā..."
 #: projects/mixedcd/k3bmixedjob.cpp:267
 #, kde-format
 msgid "Creating audio image files in %1"
-msgstr "Veido audio attēla datņu mapē „%1“"
+msgstr "Veido audio tēla datnes mapē „%1“"
 
 #: projects/mixedcd/k3bmixedjob.cpp:280 projects/mixedcd/k3bmixedjob.cpp:494
 #, kde-format
 msgid "Creating audio image files"
-msgstr "Veido audio attēla datnes"
+msgstr "Veido audio tēla datnes"
 
 #: projects/mixedcd/k3bmixedjob.cpp:468
 #, kde-format
 msgid "Error while creating ISO image."
-msgstr "Kļūda, veidojot ISO attēlu."
+msgstr "Kļūda, veidojot ISO tēlu."
 
 #: projects/mixedcd/k3bmixedjob.cpp:483
 #, kde-format
 msgid "ISO image successfully created."
-msgstr "ISO attēls ir veiksmīgi izveidots."
+msgstr "ISO tēls ir veiksmīgi izveidots."
 
 #: projects/mixedcd/k3bmixedjob.cpp:584
 #, kde-format
 msgid "Audio images successfully created."
-msgstr "Audio attēls ir veiksmīgi izveidots."
+msgstr "Audio tēli ir veiksmīgi izveidoti."
 
 #: projects/mixedcd/k3bmixedjob.cpp:880
 #, kde-format
@@ -3192,12 +3193,12 @@ msgstr "Raksta pirmo sesiju"
 #: projects/mixedcd/k3bmixedjob.cpp:1079
 #, kde-format
 msgid "Creating ISO image file"
-msgstr "Veido ISO attēla datni"
+msgstr "Veido ISO tēla datni"
 
 #: projects/mixedcd/k3bmixedjob.cpp:1080 projects/mixedcd/k3bmixedjob.cpp:1081
 #, kde-format
 msgid "Creating ISO image in %1"
-msgstr "Veido ISO attēlu mapē „%1“"
+msgstr "Veido ISO tēlu mapē „%1“"
 
 #: projects/mixedcd/k3bmixedjob.cpp:1121
 #, kde-format
@@ -3212,7 +3213,7 @@ msgstr "Neizdevās izdzēst datni „%1“."
 #: projects/mixedcd/k3bmixedjob.cpp:1234
 #, kde-format
 msgid "Cdrecord could not be found on your system."
-msgstr "Sistēmā neatrada ieinstalētu „cdrecord“."
+msgstr "Sistēmā nav atrasts „cdrecord“."
 
 #: projects/mixedcd/k3bmixedjob.cpp:1238
 #, kde-format
@@ -3275,14 +3276,14 @@ msgstr "Neizdevās atrast derīgu „eMovix“ instalāciju."
 #: projects/movixcd/k3bmovixprogram.cpp:324
 #, kde-format
 msgid "default"
-msgstr "noklusētais"
+msgstr "noklusējuma"
 
 #: projects/movixcd/k3bmovixdocpreparer.cpp:319
 #: projects/movixcd/k3bmovixprogram.cpp:192
 #: projects/movixcd/k3bmovixprogram.cpp:236
 #, kde-format
 msgid "none"
-msgstr "nekas"
+msgstr "nav"
 
 #: projects/movixcd/k3bmovixjob.cpp:105
 #, kde-format
@@ -3316,7 +3317,7 @@ msgid ""
 "K3b will create a %1 image from the given MPEG files, but these files must "
 "already be in %1 format. K3b does not yet resample MPEG files."
 msgstr ""
-"„K3b“ izveidos %1 attēlu no dotajām MPEG datnēm, bet datnēm jau jābūt %1 "
+"„K3b“ izveidos %1 tēlu no dotajām MPEG datnēm, bet datnēm jau jābūt %1 "
 "formātā. „K3b“ pagaidām nepārveido MPEG datnes."
 
 #: projects/videocd/k3bvcddoc.cpp:205
@@ -3339,7 +3340,9 @@ msgstr "SVCD"
 #, kde-format
 msgid ""
 "Note: Forcing MPEG2 as VCD is not supported by some standalone DVD players."
-msgstr "Piezīme: daži DVD atskaņotāji neatbalsta MPEG2 uz VCD."
+msgstr ""
+"Piezīme: daži atsevišķi DVD atskaņotāji neatbalsta MPEG2, kas uzspiests kā "
+"VCD."
 
 #: projects/videocd/k3bvcddoc.cpp:220
 #, kde-format
@@ -3381,7 +3384,7 @@ msgstr ""
 #: projects/videocd/k3bvcddoc.cpp:278
 #, kde-format
 msgid "Only MPEG1 and MPEG2 video files are supported.\n"
-msgstr "Atbalsta tikai MPEG1 un MPEG2 video datnes.\n"
+msgstr "Tiek atbalstītas tikai MPEG1 un MPEG2 video datnes.\n"
 
 #: projects/videocd/k3bvcddoc.cpp:279
 #, kde-format
@@ -3391,7 +3394,7 @@ msgstr "Nepareizs datnes formāts"
 #: projects/videocd/k3bvcdjob.cpp:114 projects/videocd/k3bvcdjob.cpp:469
 #, kde-format
 msgid "Removing Binary file %1"
-msgstr "Dzēš bināru datni  „%1“"
+msgstr "Dzēš bināru datni „%1“"
 
 #: projects/videocd/k3bvcdjob.cpp:124 projects/videocd/k3bvcdjob.cpp:479
 #, kde-format
@@ -3419,8 +3422,8 @@ msgid ""
 "You can find this on your distribution disks or download it from https://www."
 "gnu.org/software/vcdimager"
 msgstr ""
-"Varat to atrast savā distributīvā vai lejupielādēt no https://www.gnu.org/"
-"software/vcdimager"
+"Varat to atrast savas distribūcijas diskos vai lejupielādēt no https://www."
+"gnu.org/software/vcdimager"
 
 #: projects/videocd/k3bvcdjob.cpp:204
 #, kde-format
@@ -3435,7 +3438,7 @@ msgstr "Skenē %1. video datni no %2 (%3)"
 #: projects/videocd/k3bvcdjob.cpp:323
 #, kde-format
 msgid "Creating Image for track %1"
-msgstr "Veido attēlu %1. celiņam"
+msgstr "Veido tēlu %1. celiņam"
 
 #: projects/videocd/k3bvcdjob.cpp:345
 #, kde-format
@@ -3445,18 +3448,17 @@ msgstr "„Cue/Bin“ datnes ir veiksmīgi izveidotas."
 #: projects/videocd/k3bvcdjob.cpp:388
 #, kde-format
 msgid "Writing Copy %1 of %2"
-msgstr "Raksta %1. kopiju %1 no %2"
+msgstr "Raksta %1. kopiju no %2"
 
 #: projects/videocd/k3bvcdjob.cpp:514
 #, kde-format
 msgid "One or more BCD fields out of range for %1"
-msgstr "%1, viens vai vairāki BCD lauki ārpus intervāla"
+msgstr "Viens vai vairāki BCD lauki ir ārpus diapazona: %1"
 
 #: projects/videocd/k3bvcdjob.cpp:517
 #, kde-format
 msgid "From now on, scan information data errors will not be reported anymore"
-msgstr ""
-"Kopš šā brīža, skenēšanas informācijas datu kļūdas vairs netiks ziņotas"
+msgstr "Kopš šā brīža skenēšanas informācijas datu kļūdas vairs netiks ziņotas"
 
 #: projects/videocd/k3bvcdjob.cpp:518
 #, kde-format
@@ -3471,8 +3473,8 @@ msgstr ""
 #, kde-format
 msgid "APS' pts seems out of order (actual pts %1, last seen pts %2)"
 msgstr ""
-"Izskatās, ka APS ir nepareizā secībā (patiesais pts: %1, pēdējais redzētais "
-"pts: %2)"
+"Izskatās, ka APS pts ir nepareizā secībā (patiesais pts: %1, pēdējais "
+"redzētais pts: %2)"
 
 #: projects/videocd/k3bvcdjob.cpp:526
 #, kde-format
@@ -3482,20 +3484,20 @@ msgstr "Ignorē šo aps"
 #: projects/videocd/k3bvcdjob.cpp:534
 #, kde-format
 msgid "Bad packet at packet #%1 (stream byte offset %2)"
-msgstr "Slikta pakete pie #%1 (straumes bitu nobīde %2)"
+msgstr "Slikta pakete pie #%1 (straumes baitu nobīde %2)"
 
 #: projects/videocd/k3bvcdjob.cpp:541
 #, kde-format
 msgid "The remaining byte of the stream will be ignored."
 msgid_plural "The remaining %1 bytes of the stream will be ignored."
-msgstr[0] "Palikušo %1 straumes bitu ignorē."
-msgstr[1] "Palikušos %1 straumes bitus ignorē."
-msgstr[2] "Palikušos %1 straumes bitus ignorē."
+msgstr[0] "Atlikušais %1 straumes baits tiks ignorēts."
+msgstr[1] "Atlikušie %1 straumes baiti tiks ignorēti."
+msgstr[2] "Atlikušo %1 straumes baitu ignorēs."
 
 #: projects/videocd/k3bvcdjob.cpp:543
 #, kde-format
 msgid "An unknown number of remaining stream bytes will be ignored."
-msgstr "Nezināmu skaitu palikušo straumes bitu ignorēs."
+msgstr "Nezināms skaits atlikušo straumes baitu tiks ignorēts."
 
 #: projects/videocd/k3bvcdjob.cpp:552
 #, kde-format
@@ -3628,7 +3630,7 @@ msgstr "aptverošā skaņa"
 #: projects/videocd/mpeginfo/k3bmpeginfo.cpp:59
 #, kde-format
 msgid "File %1 is empty."
-msgstr "Datne „%1“ ir tukšs."
+msgstr "Datne „%1“ ir tukša."
 
 #: projects/videocd/mpeginfo/k3bmpeginfo.cpp:93
 #, kde-format
@@ -3654,18 +3656,18 @@ msgid ""
 "This looks like a RIFF header but a plain multiplexed program stream was "
 "required."
 msgstr ""
-"Izskatās pēc vienkāršas RIFF galvenes straumes, bet nepieciešama vienkārša "
-"multipleksēta programmas straume."
+"Izskatās pēc RIFF galvenes, bet nepieciešama vienkārša multipleksēta "
+"programmas straume."
 
 #: projects/videodvd/k3bvideodvdimager.cpp:97
 #, kde-kuit-format
 msgid "Unable to create Invalid temporary folder <filename>%1</filename>."
-msgstr "Nespēj izveidot, nederīga pagaidu datne <filename>%1</filename>."
+msgstr "Nevar izveidot nederīgu pagaidu mapi <filename>%1</filename>."
 
 #: projects/videodvd/k3bvideodvdimager.cpp:105
 #, kde-kuit-format
 msgid "Unable to create temporary folder <filename>%1</filename>."
-msgstr "Nespēj izveidot pagaidu datni <filename>%1</filename>."
+msgstr "Nevar izveidot pagaidu mapi <filename>%1</filename>."
 
 #: projects/videodvd/k3bvideodvdimager.cpp:112
 #, kde-kuit-format
@@ -3675,24 +3677,25 @@ msgstr "VIDEO_TS mapē <filename>%1</filename> atrasts nederīgs ieraksts."
 #: projects/videodvd/k3bvideodvdimager.cpp:120
 #, kde-kuit-format
 msgid "Unable to link temporary file in folder <filename>%1</filename>."
-msgstr "Neizdevās izveidot mapē <filename>%1</filename> saiti uz pagaidu mapi."
+msgstr ""
+"Neizdevās mapē <filename>%1</filename> izveidot saiti uz pagaidu datni."
 
 #: projects/videodvd/k3bvideodvdimager.cpp:194
 #, kde-format
 msgid "The project does not contain all necessary Video DVD files."
-msgstr "Projekts nesatur visus nepieciešamos Video DVD datnes."
+msgstr "Projekts nesatur visas nepieciešamās Video DVD datnes."
 
 #: projects/videodvd/k3bvideodvdimager.cpp:195
 #, kde-format
 msgid ""
 "The resulting DVD will most likely not be playable on a Hifi DVD player."
 msgstr ""
-"Ierakstītais DVD, visdrīzāk, nebūs atskaņojams uz „Hifi DVD“ atskaņotāja."
+"Ierakstītais DVD, visdrīzāk, nebūs atskaņojams parastā DVD atskaņotājā."
 
 #: projects/videodvd/k3bvideodvdjob.cpp:43
 #, kde-format
 msgid "Creating Video DVD Image File"
-msgstr "Veido video DVD attēla datni"
+msgstr "Veido video DVD tēla datni"
 
 #: projects/videodvd/k3bvideodvdjob.cpp:46
 #, kde-format
@@ -3738,7 +3741,7 @@ msgstr "Neizdevās atrast datni „%1“"
 #: tools/k3bmd5job.cpp:228
 #, kde-format
 msgid "Error while reading from file %1"
-msgstr "Kļūda lasot no datnes „%1“"
+msgstr "Kļūda, lasot no datnes „%1“"
 
 #: tools/k3bmediacache.cpp:126 tools/k3bmediacache.cpp:367
 #, kde-format
@@ -3753,7 +3756,7 @@ msgstr "Audio CD"
 #: tools/k3bmedium.cpp:316
 #, kde-format
 msgid "Mixed CD"
-msgstr "Miksēts CD"
+msgstr "Jauktā režīma CD"
 
 #: tools/k3bmedium.cpp:320
 #, kde-format
@@ -3890,7 +3893,7 @@ msgstr "piemērots datu nesējs"
 #: tools/k3bmedium.cpp:618
 #, kde-format
 msgid "Medium in %1 is not a %2."
-msgstr "%1 datu nesējs nav %2."
+msgstr "Datu nesējs ierīcē %1 nav %2."
 
 #: tools/k3bmedium.cpp:623
 #, kde-format
@@ -3919,12 +3922,12 @@ msgstr "piemērots"
 #: tools/k3bmedium.cpp:631
 #, kde-format
 msgid "Medium in %1 is not %2."
-msgstr "„%1“ datu nesējs nav %2."
+msgstr "Datu nesējs ierīcē %1 nav %2."
 
 #: tools/k3bmedium.cpp:634
 #, kde-format
 msgid "Capacity of the medium in %1 is smaller than required."
-msgstr "„%1“ datu nesēja ietilpība ir mazāka par nepieciešamo."
+msgstr "Datu nesēja ierīcē %1 ietilpība ir mazāka par nepieciešamo."
 
 #: tools/k3bmedium.cpp:683
 #, kde-format
@@ -3991,12 +3994,12 @@ msgstr "Ievietojiet tukšu DVD-DL datu nesēju"
 msgid ""
 "Please insert an empty medium of size %1 or larger into drive<p><b>%2</b>"
 msgstr ""
-"Ievietojiet tukšu datu nesēju, ar izmēru %1 vai lielāku, ierīcē<p><b>%2</b>"
+"Ievietojiet tukšu datu nesēju ar izmēru %1 vai lielāku ierīcē<p><b>%2</b>"
 
 #: tools/k3bmedium.cpp:723
 #, kde-format
 msgid "Please insert an empty medium of size %1 or larger"
-msgstr "Ievietojiet tukšu datu nesēju, ar izmēru %1 vai lielāku"
+msgstr "Ievietojiet tukšu datu nesēju ar izmēru %1 vai lielāku"
 
 #: tools/k3bmedium.cpp:729
 #, kde-format
@@ -4069,22 +4072,22 @@ msgstr "Ievietojiet tukšu vai papildināmu DVD-DL datu nesēju"
 #: tools/k3bmedium.cpp:767
 #, kde-format
 msgid "Please insert a non-empty medium into drive<p><b>%1</b>"
-msgstr "Ievietojiet ne tukšu datu nesēju ierīcē<p><b>%1</b>"
+msgstr "Ievietojiet netukšu datu nesēju ierīcē<p><b>%1</b>"
 
 #: tools/k3bmedium.cpp:769
 #, kde-format
 msgid "Please insert a non-empty medium"
-msgstr "Ievietojiet ne tukšu datu nesēju"
+msgstr "Ievietojiet netukšu datu nesēju"
 
 #: tools/k3bmedium.cpp:773
 #, kde-format
 msgid "Please insert a non-empty rewritable medium into drive<p><b>%1</b>"
-msgstr "Ievietojiet ne tukšu pārrakstāmu datu nesēju ierīcē<p><b>%1</b>"
+msgstr "Ievietojiet netukšu pārrakstāmu datu nesēju ierīcē<p><b>%1</b>"
 
 #: tools/k3bmedium.cpp:775
 #, kde-format
 msgid "Please insert a non-empty rewritable medium"
-msgstr "Ievietojiet ne tukšu pārrakstāmu datu nesēju"
+msgstr "Ievietojiet netukšu pārrakstāmu datu nesēju"
 
 #: tools/k3bmedium.cpp:781
 #, kde-format
@@ -4119,22 +4122,22 @@ msgstr "Ievietojiet Video CD datu nesēju"
 #: tools/k3bmedium.cpp:810
 #, kde-format
 msgid "Please insert a Video DVD medium into drive<p><b>%1</b>"
-msgstr "Ievietojiet video CD datu nesēju ierīcē<p><b>%1</b>"
+msgstr "Ievietojiet Video DVD datu nesēju ierīcē<p><b>%1</b>"
 
 #: tools/k3bmedium.cpp:812
 #, kde-format
 msgid "Please insert a Video DVD medium"
-msgstr "Ievietojiet Video CD datu nesēju"
+msgstr "Ievietojiet Video DVD datu nesēju"
 
 #: tools/k3bmedium.cpp:816
 #, kde-format
 msgid "Please insert a Mixed Mode CD medium into drive<p><b>%1</b>"
-msgstr "Ievietojiet jaukto CD datu nesēju ierīcē<p><b>%1</b>"
+msgstr "Ievietojiet jauktā režīma CD datu nesēju ierīcē<p><b>%1</b>"
 
 #: tools/k3bmedium.cpp:818
 #, kde-format
 msgid "Please insert a Mixed Mode CD medium"
-msgstr "Ievietojiet jaukto CD datu nesēju"
+msgstr "Ievietojiet jauktā režīma CD datu nesēju"
 
 #: tools/k3bmedium.cpp:822
 #, kde-format
@@ -4149,12 +4152,12 @@ msgstr "Ievietojiet audio CD datu nesēju"
 #: tools/k3bmedium.cpp:828
 #, kde-format
 msgid "Please insert a Data medium into drive<p><b>%1</b>"
-msgstr "Ievietojiet datu CD datu nesēju ierīcē<p><b>%1</b>"
+msgstr "Ievietojiet datu disku ierīcē<p><b>%1</b>"
 
 #: tools/k3bmedium.cpp:830
 #, kde-format
 msgid "Please insert a Data medium"
-msgstr "Ievietojiet datu CD datu nesēju"
+msgstr "Ievietojiet datu disku"
 
 #: tools/k3bstdguiitems.cpp:19
 #, kde-format
@@ -4171,13 +4174,13 @@ msgid ""
 msgstr ""
 "<p>Ieslēdzot šo iespēju, „K3b“ veiks visus rakstīšanas soļus ar izslēgtu "
 "lāzeri.<p>Tas ir noderīgi, ja vēlaties pārbaudīt lielākus rakstīšanas "
-"ātrumus, vai sistēmas spēju rakstīt tūlītēji.<p><b>Uzmanību:</b> DVD+R(W) "
+"ātrumus vai sistēmas spēju rakstīt tūlītēji.<p><b>Uzmanību:</b> DVD+R(W) "
 "neatbalsta rakstīšanas simulēšanu."
 
 #: tools/k3bstdguiitems.cpp:25
 #, kde-format
 msgid "Only simulate the writing process"
-msgstr "Simulēt tikai rakstīšanas procesu"
+msgstr "Tikai simulēt rakstīšanas procesu"
 
 #: tools/k3bstdguiitems.cpp:31
 #, kde-format
@@ -4192,8 +4195,8 @@ msgid ""
 "where possible.<p><b>Caution:</b> Track pregaps with a length other than 2 "
 "seconds are only supported in DAO mode."
 msgstr ""
-"<p>Ieslēdzot šo opciju, „K3b“ rakstīs CD „disku uzreiz“ režīmā nevis „celiņu "
-"uzreiz“ (TAO).<p>Kad vien iespējams, ir ieteicams izmantot DAO."
+"<p>Ieslēdzot šo opciju, „K3b“ rakstīs CD „disku uzreiz“ režīmā, nevis "
+"„celiņu uzreiz“ (TAO).<p>Kad vien iespējams, ir ieteicams izmantot DAO."
 "<p><b>Uzmanību:</b> celiņa starplaiks no divām sekundēm atšķirīgā garumā "
 "tiek atbalstīts tikai DAO režīmā."
 
@@ -4229,22 +4232,22 @@ msgid ""
 "<em>Burnproof</em>, but has since been renamed when it became part of the "
 "MMC standard."
 msgstr ""
-"<p>Ieslēdzot šo opciju, „K3b“ ieslēdz<em>Burnfree</em> (vai <em>Just Link</"
+"<p>Ieslēdzot šo opciju, „K3b“ ieslēdz <em>Burnfree</em> (vai <em>Just Link</"
 "em>). Tā ir CD rakstītāja iespēja izvairīties no bufera iztukšošanās.<p>Bez "
 "<em>burnfree</em>, ja rakstītājs vairs nevar iegūt datus, notiks "
 "iztukšošanās, jo rakstītājam ir nepieciešama nepārtraukta rakstāmo datu "
 "straume.<p>Ar <em>burnfree</em> rakstītājs var <em>atzīmēt</em> pašreizējo "
 "lāzera pozīciju un atgriezties atpakaļ, kad buferis atkal ir aizpildīts. "
-"Bet, to lietojot, rodas nelielas atstarpes uz diska,<b>tāpēc vienmēr ir ļoti "
-"iesakāms izvēlēties pareizu rakstīšanas ātrumu, lai izvairītos no „burnfree“ "
-"lietošanas, it īpaši ar audio CD</b> (sliktākajā gadījumā būs dzirdama "
-"atstarpe).<p><em>Burnfree</em> iepriekš bija pazīstams kā <em>Burnproff</"
-"em>, bet tika pārdēvēts, kad kļuva par MMC standartu."
+"Bet, to lietojot, rodas nelielas atstarpes uz diska, <b>tāpēc vienmēr ir "
+"ļoti iesakāms izvēlēties pareizu rakstīšanas ātrumu, lai izvairītos no "
+"„burnfree“ lietošanas, it īpaši ar audio CD</b> (sliktākajā gadījumā būs "
+"dzirdama atstarpe).<p><em>Burnfree</em> iepriekš bija pazīstams kā "
+"<em>Burnproof</em>, bet tika pārdēvēts, kad kļuva par MMC standarta daļu."
 
 #: tools/k3bstdguiitems.cpp:64
 #, kde-format
 msgid "Only create image"
-msgstr "Tikai veidot attēlu"
+msgstr "Tikai veidot tēlu"
 
 #: tools/k3bstdguiitems.cpp:65
 #, kde-format
@@ -4253,19 +4256,19 @@ msgid ""
 "actual writing.<p>The image can later be written to a CD/DVD with most "
 "current writing programs (including K3b of course)."
 msgstr ""
-"<p>Ieslēdzot šo iespēju, „K3b“ tikai izveidos attēlu, bet neveiks rakstīšanu."
-"<p>Attēlu vēlāk var ierakstīt CD/DVD diskā ar rakstīšanas programmu "
-"(protams, ieskaitot arī „K3b“)."
+"<p>Ieslēdzot šo iespēju, „K3b“ tikai izveidos tēlu, bet neveiks rakstīšanu."
+"<p>Tēlu vēlāk var ierakstīt CD/DVD diskā ar rakstīšanas programmu (protams, "
+"ieskaitot arī „K3b“)."
 
 #: tools/k3bstdguiitems.cpp:69
 #, kde-format
 msgid "Only create an image"
-msgstr "Tikai veidot attēlu"
+msgstr "Tikai veidot tēlu"
 
 #: tools/k3bstdguiitems.cpp:75
 #, kde-format
 msgid "Create image"
-msgstr "Veidot attēlu"
+msgstr "Veidot tēlu"
 
 #: tools/k3bstdguiitems.cpp:76
 #, kde-format
@@ -4276,11 +4279,11 @@ msgid ""
 "writing on-the-fly should work on most systems, make sure the data is sent "
 "to the writer fast enough."
 msgstr ""
-"<p>Ja ir ieslēgta šī opcija, „K3b“ izveidos attēlu, pirms rakstīs datnes uz "
-"CD/DVD diska. Pretējā gadījumā datus rakstīs <em>tūlītēji</em> , proti, "
-"netiks veids starpattēls.<p><b>Uzmanību:</b> lai arī tūlītējā rakstīšana "
-"strādā ar vairumu sistēmu, pārliecinieties, ka sistēma datus rakstītājam "
-"sūta gana ātri."
+"<p>Ja ir ieslēgta šī opcija, „K3b“ izveidos tēlu, pirms rakstīs datnes uz CD/"
+"DVD diska. Pretējā gadījumā datus rakstīs <em>tūlītēji</em>, proti, netiks "
+"veidots starptēls.<p><b>Uzmanību:</b> lai arī tūlītējā rakstīšana strādā ar "
+"vairumu sistēmu, pārliecinieties, ka sistēma datus rakstītājam sūta gana "
+"ātri."
 
 #: tools/k3bstdguiitems.cpp:81 tools/k3bstdguiitems.cpp:103
 #, kde-format
@@ -4290,12 +4293,12 @@ msgstr "<p>Ieteicams sākumā izmēģināt simulāciju."
 #: tools/k3bstdguiitems.cpp:82
 #, kde-format
 msgid "Cache the data to be written on the harddisk"
-msgstr "Uzglabāt ierakstāmos datus uz cietā diska"
+msgstr "Saglabāt ierakstāmos datus kešatmiņā cietajā diskā"
 
 #: tools/k3bstdguiitems.cpp:88
 #, kde-format
 msgid "Remove image"
-msgstr "Dzēst attēlu"
+msgstr "Dzēst tēlu"
 
 #: tools/k3bstdguiitems.cpp:89
 #, kde-format
@@ -4303,13 +4306,13 @@ msgid ""
 "<p>If this option is checked, K3b will remove any created images after the "
 "writing has finished.<p>Uncheck this if you want to keep the images."
 msgstr ""
-"<p>Ieslēdzot šo iespēju, „K3b“ automātiski dzēsīs izveidoto attēlu, kad "
-"rakstīšana būs pabeigta.<p>Neatzīmējiet, ja vēlaties paturēt attēlu."
+"<p>Ieslēdzot šo iespēju, „K3b“ automātiski dzēsīs izveidoto tēlu, kad "
+"rakstīšana būs pabeigta.<p>Neatzīmējiet, ja vēlaties paturēt tēlu."
 
 #: tools/k3bstdguiitems.cpp:92
 #, kde-format
 msgid "Remove images from disk when finished"
-msgstr "Dzēst attēlus no diska, kad pabeigts"
+msgstr "Dzēst tēlus no diska, kad pabeigts"
 
 #: tools/k3bstdguiitems.cpp:98
 #, kde-format
@@ -4323,14 +4326,14 @@ msgid ""
 "the files directly to the CD/DVD.<p><b>Caution:</b> Although this should "
 "work on most systems, make sure the data is sent to the writer fast enough."
 msgstr ""
-"<p>Ja ieslēgta šī opcija, „K3b“ neveidos attēlu, bet rakstīs datnes tieši CD/"
+"<p>Ja ieslēgta šī opcija, „K3b“ neveidos tēlu, bet rakstīs datnes tieši CD/"
 "DVD diskā.<p><b>Uzmanību:</b> lai arī tam jāstrādā ar vairumu sistēmu, "
 "pārliecinieties, ka dati rakstītājam tiek sūtīti gana ātri."
 
 #: tools/k3bstdguiitems.cpp:104
 #, kde-format
 msgid "Write files directly to CD/DVD without creating an image"
-msgstr "Rakstīt datnes tieši CD/DVD diskā bez attēla veidošanas"
+msgstr "Rakstīt datnes tieši CD/DVD diskā bez tēla veidošanas"
 
 #: tools/k3bstdguiitems.cpp:110
 #, kde-format
@@ -4354,12 +4357,12 @@ msgid ""
 "Text data.)"
 msgstr ""
 "<p>Ja ir atzīmēta šī opcija, „K3b“ izmantos nelielu, parasti nelietotu, "
-"vietu uz audio CD, lai saglabātu papildu informāciju, piemēram, par "
-"mākslinieku vai CD nosaukumu.<p>„CD-Text“ ir paplašinājums audio CD "
-"standartam, ko ieviesa „Sony“.<p>„CD-Text“ būs pieejams tikai uz tiem audio "
-"atskaņotājiem, kuri atbalsta šo paplašinājumu (galvenokārt automagnetolas)."
-"<p>„CD-Text“ uzlabotie audio CD darbosies uz jebkura CD atskaņotāja, tāpēc "
-"šo iespēju var droši ieslēgt (ja ir norādīti „CD-Text“ dati)."
+"vietu uz audio CD, lai saglabātu papildu informāciju, piemēram, izpildītāja "
+"vārdu vai CD nosaukumu.<p>„CD-Text“ ir paplašinājums audio CD standartam, ko "
+"ieviesa „Sony“.<p>„CD-Text“ būs pieejams tikai uz tiem audio atskaņotājiem, "
+"kuri atbalsta šo paplašinājumu (galvenokārt automagnetolas).<p>„CD-Text“ "
+"uzlabotie audio CD darbosies uz jebkura CD atskaņotāja, tāpēc šo iespēju var "
+"droši ieslēgt (ja ir norādīti „CD-Text“ dati)."
 
 #: tools/k3bstdguiitems.cpp:131
 #, kde-format
@@ -4377,10 +4380,10 @@ msgid ""
 msgstr ""
 "<p>Norāda kļūdu labošanas režīmu digitālā audio kopēšanai.<ul><li>0: bez "
 "pārbaudes, datus kopē tieši no diska.<li>1: veikt pārklājuma lasīšanu, lai "
-"izvairītos no trīces.</li><li> 2: kā 1., bet ar papildu pārbaudēm uz "
+"izvairītos no trīces.</li><li>2: kā 1., bet ar papildu pārbaudēm uz "
 "nolasītajiem audio datiem.</li><li>3: kā 2., bet ar papildu skrāpējumu "
-"noteikšanu un labošanu.</li><ul><p><b>Ar 0 kopēšanas ātrums ir vislielākais, "
-"ar 3 — vismazākais.</b>"
+"noteikšanu un labošanu.</li></ul><p><b>Ar 0 kopēšanas ātrums ir "
+"vislielākais, ar 3 — vismazākais.</b>"
 
 #: tools/k3bstdguiitems.cpp:144
 #, kde-format
@@ -4390,7 +4393,7 @@ msgstr "Sākt daudzsesiju CD"
 #: tools/k3bstdguiitems.cpp:145
 #, kde-format
 msgid "Do not close the disk to allow additional sessions to be added later"
-msgstr "Neaizvērt disku, lai atļautu lietotājam pievienot papildu sesijas"
+msgstr "Neaizvērt disku, lai vēlāk varētu pievienot papildu sesijas"
 
 #: tools/k3bstdguiitems.cpp:146
 #, kde-format
@@ -4424,8 +4427,7 @@ msgstr ""
 "<p>Ieslēdzot šo iespēju, „K3b“ pielāgos skaļumu visiem celiņiem uz standarta "
 "līmeni. Tas ir noderīgi, ja veidojat jauktu albumu ar audio no dažādiem "
 "albumiem, kur skaļums starp dziesmām var jūtami svārstīties.<p><b>Ņemiet "
-"vērā, ka pagaidām „K3b“ neatbalsta normalizāciju rakstot uz diska tūlītēji.</"
-"b>"
+"vērā, ka pagaidām „K3b“ neatbalsta normalizāciju, rakstot diskā tūlītēji.</b>"
 
 #: tools/k3bstdguiitems.cpp:169
 #, kde-format
@@ -4549,7 +4551,7 @@ msgstr "Subtitri ar parasta izmēra rakstzīmēm"
 #: videodvd/k3bvideodvd.cpp:347
 #, kde-format
 msgid "Caption with bigger size characters"
-msgstr "Subtitri liela izmēra rakstzīmēm"
+msgstr "Subtitri ar lielāka izmēra rakstzīmēm"
 
 #: videodvd/k3bvideodvd.cpp:349
 #, kde-format
@@ -4559,22 +4561,22 @@ msgstr "Subtitri bērniem"
 #: videodvd/k3bvideodvd.cpp:351
 #, kde-format
 msgid "Closed caption with normal size characters"
-msgstr "Papildus subtitri ar parasta izmēra rakstzīmēm"
+msgstr "Papildu subtitri ar parasta izmēra rakstzīmēm"
 
 #: videodvd/k3bvideodvd.cpp:353
 #, kde-format
 msgid "Closed caption with bigger size characters"
-msgstr "Papildus subtitri ar liela izmēra rakstzīmēm"
+msgstr "Papildu subtitri ar lielāka izmēra rakstzīmēm"
 
 #: videodvd/k3bvideodvd.cpp:355
 #, kde-format
 msgid "Closed caption for children"
-msgstr "Papildus subtitri bērniem"
+msgstr "Papildu subtitri bērniem"
 
 #: videodvd/k3bvideodvd.cpp:357
 #, kde-format
 msgid "Forced caption"
-msgstr "Uzspiests teksts"
+msgstr "Piespiedu subtitri"
 
 #: videodvd/k3bvideodvd.cpp:359
 #, kde-format
