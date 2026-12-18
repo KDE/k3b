@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: k3b\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:56+0000\n"
-"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -326,7 +326,7 @@ msgstr "Pievienot..."
 #: ../plugins/encoder/external/base_k3bexternalencodereditdialog.ui:18
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: ../plugins/encoder/external/base_k3bexternalencodereditdialog.ui:24
@@ -364,11 +364,11 @@ msgstr ""
 "Ierakstiet komandu, ko izmantot audio datu kodēšanai. Komandai jāspēj "
 "nolasīt neapstrādātus „little endian“ (skatīt <em>Apmest baitu kārtību</em>) "
 "16 bitu stereo audio kadrus no standarta ievades.\n"
-"<p>„K3b“ aizvietos sekojošas virknes:<br>\n"
+"<p>„K3b“ aizstās šīs virknes:<br>\n"
 "<b>%f</b> — gala datnes nosaukums. Tā ir vieta, kur komandai jāraksta tās "
 "izvade.<br>\n"
-"<em>Sekojošais attiecas uz metadatiem, kas glabājas, piemēram, MP3 datņu ID3 "
-"birkā (ievērojiet, ka šīs vērtības var būt arī tukšas).</em><br>\n"
+"<em>Tālāk minētais attiecas uz metadatiem, kas glabājas, piemēram, MP3 datņu "
+"ID3 birkā (ievērojiet, ka šīs vērtības var būt arī tukšas).</em><br>\n"
 "<b>%t</b> — nosaukums<br>\n"
 "<b>%a</b> — izpildītājs<br>\n"
 "<b>%c</b> — komentārs<br>\n"
@@ -521,7 +521,7 @@ msgstr "Kvalitātes iestatījumi"
 #: ../plugins/encoder/lame/base_k3blameencodersettingswidget.ui:48
 #, kde-format
 msgid "Preset:"
-msgstr "Priekšiestatījums:"
+msgstr "Sagatave:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel4)
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
@@ -560,7 +560,7 @@ msgstr "Mainīt iestatījumus..."
 #: rip/k3baudiorippingdialog.cpp:168
 #, kde-format
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: ../plugins/encoder/lame/base_k3blameencodersettingswidget.ui:271
@@ -3017,7 +3017,7 @@ msgid ""
 "Replace the automounting entries in /etc/fstab with old-fashioned ones or "
 "use a user-space mounting solution like pmount or ivman."
 msgstr ""
-"Aizvietojiet automontēšanas ierakstus datnē „/etc/fstab“ ar tradicionālajiem "
+"Aizstājiet automontēšanas ierakstus datnē „/etc/fstab“ ar tradicionālajiem "
 "vai arī izmantojiet lietotāja režīma montēšanas risinājumus, piemērs, "
 "„pmount“ vai „ivman“."
 
@@ -3783,7 +3783,7 @@ msgid ""
 "framework."
 msgstr ""
 "Par „libsamplerate“, kas tiek izmantota vispārējai diskretizācijas "
-"frekvences pārveidošanai audio dekodētāja satvarā."
+"frekvences pārveidošanai audio dekodētāja ietvarā."
 
 #: main.cpp:69
 #, kde-format
@@ -4282,7 +4282,7 @@ msgstr "Kopēšanas režīms"
 #: misc/k3bmediacopydialog.cpp:90 misc/k3bmediacopydialog.cpp:220
 #, kde-format
 msgid "Normal Copy"
-msgstr "Normālā kopēšana"
+msgstr "Parastā kopēšana"
 
 #: misc/k3bmediacopydialog.cpp:91 misc/k3bmediacopydialog.cpp:225
 #, kde-format
@@ -4322,7 +4322,7 @@ msgstr "Paranoiskais režīms:"
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:457
 #, kde-format
 msgid "&Advanced"
-msgstr "&Paplašināti"
+msgstr "&Papildu"
 
 #: misc/k3bmediacopydialog.cpp:204
 #, kde-format
@@ -4370,7 +4370,7 @@ msgid ""
 "the source medium it will be replaced with zeros on the resulting copy."
 msgstr ""
 "<p>Ja šī opcija ir atzīmēta un „K3b“ nevar nolasīt datu sektoru no izejas "
-"datu nesēja, tas izveidotajā kopijā tiks aizvietots ar nullēm."
+"datu nesēja, tas izveidotajā kopijā tiks aizstāts ar nullēm."
 
 #: misc/k3bmediacopydialog.cpp:221
 #, kde-format
@@ -4380,7 +4380,7 @@ msgid ""
 "Enhanced Audio CDs (an Audio CD containing an additional data session)."
 "<p>For Video CDs please use the CD Cloning mode."
 msgstr ""
-"<p>Šis ir normālais kopēšanas režīms DVD, „Blu-ray“ un vairākumam CD nesēju "
+"<p>Šis ir parastais kopēšanas režīms DVD, „Blu-ray“ un vairākumam CD nesēju "
 "tipiem. Tas ļauj kopēt audio kompaktdiskus, daudzu un vienas sesijas datu "
 "nesējus un „Enhanced Audio CD“ (audio kompaktdisks, kas satur papildu datu "
 "sesiju). <p>Video CD diskiem, izmantojiet CD klonēšanas režīmu."
@@ -5289,7 +5289,7 @@ msgstr "CDDB audio CD informācijas saņemšana"
 #: option/k3boptiondialog.cpp:208
 #, kde-format
 msgid "Advanced Settings"
-msgstr "Paplašinātie iestatījumi"
+msgstr "Papildu iestatījumi"
 
 #: option/k3bthememodel.cpp:94
 #, kde-format
@@ -6037,7 +6037,7 @@ msgstr "Sāknēšanās ielādes izmērs:"
 #: projects/base_k3bbootimagedialog.ui:188
 #, kde-format
 msgid "Show Advanced Op&tions"
-msgstr "Rādīt paplašinātās &opcijas"
+msgstr "Rādīt papildu &opcijas"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: projects/base_k3bbootimagedialog.ui:215
@@ -6079,7 +6079,7 @@ msgstr "Datņu sistēma"
 #: projects/base_k3bdataimagesettings.ui:56
 #, kde-format
 msgid "File system presets"
-msgstr "Datņu sistēmas priekšiestatījumi"
+msgstr "Datņu sistēmas sagataves"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonCustomPictureSize)
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonCustomFilesystems)
@@ -6145,11 +6145,11 @@ msgstr ""
 "\n"
 "<p><b>Izmest visas simboliskās saites</b><br>\n"
 "K3b izdzēsīs visas projektam pievienotās simboliskās saites — rezultējošā "
-"failu sistēma nesaturēs simboliskās saites.\n"
+"datņu sistēma nesaturēs simboliskās saites.\n"
 "\n"
 "<p><b>Sekot simboliskajām saitēm</b><br>\n"
-"Katra simboliskā saite projektā tiks aizvietota ar faila, uz kuru tā norāda, "
-"saturu. Tādējādi rezultējošā failu sistēma nesaturēs simboliskās saites."
+"Katra simboliskā saite projektā tiks aizstāta ar datnes, uz kuru tā norāda, "
+"saturu. Tādējādi rezultējošā datņu sistēma nesaturēs simboliskās saites."
 "<br>\n"
 "Ievērojiet, ka gadījumā, ja Rock Ridge paplašinājumi ir atslēgti (kas nav "
 "ieteicams), simboliskajām saitēm sekots tiek vienmēr, jo ISO9660 neatbalsta "
@@ -6228,8 +6228,8 @@ msgstr ""
 "nosaukumiem un padarīs visus atstarpei sekojošos mazos burtus par lielajiem."
 "<br>\n"
 "Piemērs: „my good file.ext“ pārvēršas par „myGoodFile.ext“\n"
-"<p><b>Aizvietot</b><br>\n"
-"Ja ir atzīmēta šī opcija, „K3b“ aizvietos visas atstarpes visos datņu "
+"<p><b>Aizstāt</b><br>\n"
+"Ja ir atzīmēta šī opcija, „K3b“ aizstās visas atstarpes visos datņu "
 "nosaukumos ar norādītajām rakstzīmēm.<br>\n"
 "Piemērs: „my good file.ext“ pārvēršas par „my_good_file.ext“."
 
@@ -6251,13 +6251,13 @@ msgstr "Paplašinātā izņemšana"
 #: projects/k3bdataurladdingdialog.cpp:627
 #, kde-format
 msgid "Replace"
-msgstr "Aizvietot"
+msgstr "Aizstāt"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, m_editReplace)
 #: projects/base_k3bdataimagesettings.ui:196
 #, kde-format
 msgid "The string to replace spaces with"
-msgstr "Virkne, ar ko aizvietot atstarpes"
+msgstr "Virkne, ar ko aizstāt atstarpes"
 
 #. i18n: ectx: property (text), widget (KLineEdit, m_editBlankReplace)
 #. i18n: ectx: property (text), widget (QLineEdit, m_editReplace)
@@ -6479,13 +6479,13 @@ msgstr "Papildu „MPlayer“ opcijas:"
 #: projects/base_k3bmovixoptionswidget.ui:118
 #, kde-format
 msgid "Loop playlist:"
-msgstr "Ciklot repertuāru:"
+msgstr "Ciklot atskaņošanas sarakstu:"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, m_spinLoop)
 #: projects/base_k3bmovixoptionswidget.ui:128
 #, kde-format
 msgid "How many times should the playlist be looped"
-msgstr "Cik reižu atkārtoti atskaņot repertuāru"
+msgstr "Cik reižu atkārtot atskaņošanas sarakstu"
 
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, m_spinLoop)
 #: projects/base_k3bmovixoptionswidget.ui:131
@@ -7063,12 +7063,12 @@ msgstr "Sāknēšanās tēli"
 #: projects/k3bbootimagedialog.cpp:83
 #, kde-format
 msgid "Hide Advanced Options"
-msgstr "Paslēpt paplašinātās opcijas"
+msgstr "Paslēpt papildu opcijas"
 
 #: projects/k3bbootimagedialog.cpp:87
 #, kde-format
 msgid "Show Advanced Options"
-msgstr "Rādīt paplašinātās opcijas"
+msgstr "Rādīt papildu opcijas"
 
 #: projects/k3bbootimagedialog.cpp:94
 #, kde-format
@@ -7222,8 +7222,8 @@ msgid ""
 "Presets which allow for a quick selection of the most frequently used "
 "settings."
 msgstr ""
-"<p><b>Datņu sistēmu priekšiestatījumi</b><p>„K3b“ piedāvā šos datņu sistēmu "
-"priekšiestatījumus ātrai biežāk lietoto iestatījumu izvēlei."
+"<p><b>Datņu sistēmu sagataves</b><p>„K3b“ piedāvā šos datņu sistēmu "
+"sagataves ātrai biežāk lietoto iestatījumu izvēlei."
 
 #: projects/k3bdataimagesettingswidget.cpp:146
 #, kde-format
@@ -7297,7 +7297,7 @@ msgstr "Pielāgots (%1)"
 #: projects/k3bdataimagesettingswidget.cpp:228
 #, kde-format
 msgid "(K3b::DataImageSettingsWidget) found preset settings: "
-msgstr "(K3b::DataImageSettingsWidget) atrasti priekšiestatījumi: "
+msgstr "(K3b::DataImageSettingsWidget) atrastas sagataves: "
 
 #: projects/k3bdataimagesettingswidget.cpp:237
 #, kde-format
@@ -7697,19 +7697,19 @@ msgstr "<p>Datne <em>%1</em> jau pastāv projekta mapē <em>%2</em>."
 #: projects/k3bdataurladdingdialog.cpp:629
 #, kde-format
 msgid "Replace the existing file"
-msgstr "Aizvietot esošo datni"
+msgstr "Aizstāt esošo datni"
 
 #: projects/k3bdataurladdingdialog.cpp:391
 #: projects/k3bdataurladdingdialog.cpp:630
 #, kde-format
 msgid "Replace All"
-msgstr "Aizvietot visus"
+msgstr "Aizstāt visus"
 
 #: projects/k3bdataurladdingdialog.cpp:393
 #: projects/k3bdataurladdingdialog.cpp:632
 #, kde-format
 msgid "Always replace existing files"
-msgstr "Vienmēr aizvietot esošās datnes"
+msgstr "Vienmēr aizstāt esošās datnes"
 
 #: projects/k3bdataurladdingdialog.cpp:396
 #: projects/k3bdataurladdingdialog.cpp:635
@@ -8601,8 +8601,8 @@ msgid ""
 msgstr ""
 "<p>Ja autonoteikšana ir:</p><ul><li>ieslēgta, tad „K3b“ iestatīs pareizo "
 "Video CD tipu,</li><li>izslēgta, tad pareizais video kompaktdiska tips "
-"jāiestata lietotājam. </li></ul><p>Ja neesat pārliecināts par pareizo video "
-"CD tipu, vislabāk autonoteikšanu ir ieslēgt.</p><p>Ja vēlaties video CD tipu "
+"jāiestata lietotājam. </li></ul><p>Ja nezināt, kurš ir pareizais video CD "
+"tips, vislabāk autonoteikšanu ir ieslēgt.</p><p>Ja vēlaties video CD tipu "
 "uzspiest, autonoteikšana jāizslēdz. Tas var noderēt dažiem DVD atskaņotājiem "
 "bez SVCD atbalsta.</p>"
 
@@ -9409,7 +9409,7 @@ msgstr "Konfigurēt spraudni"
 #: rip/base_k3baudiorippingoptionwidget.ui:53
 #, kde-format
 msgid "Create playlist for the ripped files"
-msgstr "Izveidot repertuāru nokopētajām datnēm"
+msgstr "Izveidot atskaņošanas sarakstu nokopētajām datnēm"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_checkCreatePlaylist)
 #: rip/base_k3baudiorippingoptionwidget.ui:58
@@ -9419,15 +9419,16 @@ msgid ""
 "which can be used with programs like Amarok or JuK.\n"
 "<p>You may use the special strings to give the playlist a unique filename."
 msgstr ""
-"<p>Ja ir atzīmēta šī opcija, „K3b“ nokopētajām datnēm izveidos repertuāru, "
-"ko varat izmantot tādās programmās kā „Amarok“ vai „JuK“.\n"
-"<p>Varat izmantot speciālās virknes, lai repertuāram būtu unikāls nosaukums."
+"<p>Ja ir atzīmēta šī opcija, „K3b“ nokopētajām datnēm izveidos atskaņošanas "
+"sarakstu, ko varat izmantot tādās programmās kā „Amarok“ vai „JuK“.\n"
+"<p>Varat izmantot speciālās virknes, lai atskaņošanas sarakstam būtu unikāls "
+"nosaukums."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkCreatePlaylist)
 #: rip/base_k3baudiorippingoptionwidget.ui:61
 #, kde-format
 msgid "Create m&3u playlist"
-msgstr "Izveidot „m&3u“ repertuāru"
+msgstr "Izveidot „m&3u“ atskaņošanas sarakstu"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, m_checkPlaylistRelative)
 #: rip/base_k3baudiorippingoptionwidget.ui:89
@@ -9446,11 +9447,12 @@ msgid ""
 "in the\n"
 "playlist will look something like: <em>cool/track1.ogg</em>."
 msgstr ""
-"<p>Ja šī opcija ir atzīmēta, ieraksti repertuārā būs relatīvi to atrašanās "
-"vietai.\n"
-"<p>Piemērs: ja jūsu repertuārs atrodas <em>/home/lietotājs/mūzika</em>\n"
+"<p>Ja šī opcija ir atzīmēta, ieraksti atskaņošanas sarakstā būs relatīvi to "
+"atrašanās vietai.\n"
+"<p>Piemērs: ja jūsu atskaņošanas saraksts atrodas <em>/home/lietotājs/"
+"mūzika</em>\n"
 "un jūsu audio datnes — <em>/home/lietotājs/mūzika/cool</em>, tad ieraksti\n"
-"repertuārā izskatīsies apmēram šādi: <em>cool/track1.ogg</em>."
+"atskaņošanas sarakstā izskatīsies apmēram šādi: <em>cool/track1.ogg</em>."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkPlaylistRelative)
 #: rip/base_k3baudiorippingoptionwidget.ui:98
@@ -9479,7 +9481,8 @@ msgstr ""
 "Šī datne saturēs vienu pēc otra visus celiņus.\n"
 "<p>Tas var noderēt, lai kopētu dzīvo albumu vai radio\n"
 "pārraidi.\n"
-"<p><b>Uzmanību:</b> datnes nosaukums tiks izveidots no repertuāra parauga."
+"<p><b>Uzmanību:</b> datnes nosaukums tiks izveidots no atskaņošanas saraksta "
+"parauga."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkSingleFile)
 #: rip/base_k3baudiorippingoptionwidget.ui:117
@@ -9553,13 +9556,13 @@ msgstr "Kopēšanas paraugs"
 #: rip/base_k3bcddbpatternwidget.ui:22
 #, kde-format
 msgid "Replace all blan&ks with:"
-msgstr "Aizvietot &visas atstarpes ar:"
+msgstr "Aizstāt &visas atstarpes ar:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: rip/base_k3bcddbpatternwidget.ui:41
 #, kde-format
 msgid "Playlist pattern:"
-msgstr "Repertuāra paraugs:"
+msgstr "Atskaņošanas saraksta paraugs:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_4)
@@ -10021,7 +10024,7 @@ msgstr "Celiņš%1"
 #: rip/k3baudiorippingdialog.cpp:418 rip/k3bcddbpatternwidget.cpp:50
 #, kde-format
 msgid "Playlist"
-msgstr "Repertuārs"
+msgstr "Atskaņošanas saraksts"
 
 #: rip/k3baudiotrackmodel.cpp:156
 #, kde-format
@@ -10092,7 +10095,7 @@ msgid ""
 "automatically)</td><td>%{e} or %{ext}</td></tr></table>"
 msgstr ""
 "<p><b>Paraugu speciālās virknes:</b><p>Šīs virknes katra celiņa nosaukumā "
-"programma aizvietos ar to atbilstošo nozīmi.<br><em>Ieteikums: </em>%A no %a "
+"programma aizstās ar to atbilstošo nozīmi.<br><em>Ieteikums: </em>%A no %a "
 "atšķiras tikai skaņu celiņos vai kompilācijās.<p><table border="
 "\"0\"><tr><td></td><td><em>Nozīme</em></td><td><em>Alternatīvas</em></td></"
 "tr><tr><td>%a</td><td>celiņa izpildītājs</td><td>%{a} vai %{artist}</td></"
@@ -10175,7 +10178,7 @@ msgstr "Kļūda kodējot celiņu %1."
 #: rip/k3bmassaudioencodingjob.cpp:404
 #, kde-format
 msgid "Writing playlist to %1."
-msgstr "Raksta repertuāru uz %1."
+msgstr "Raksta atskaņošanas sarakstu uz %1."
 
 #: rip/k3bmassaudioencodingjob.cpp:500
 #, kde-format
@@ -10310,7 +10313,7 @@ msgstr "Video CD kopēšana"
 #: rip/k3bvideocdrippingdialog.cpp:61
 #, kde-format
 msgid "Destination Folder"
-msgstr "Mērķa mape"
+msgstr "Galamērķa mape"
 
 #: rip/k3bvideocdrippingdialog.cpp:66
 #, kde-format
@@ -10350,7 +10353,7 @@ msgstr "Sāk izvilkt izvēlētos „VideoCD“ celiņus"
 #: rip/k3bvideocdrippingdialog.cpp:117
 #, kde-format
 msgid "Free space in destination folder: %1"
-msgstr "Brīvā vieta mērķa mapē: %1"
+msgstr "Brīvā vieta galamērķa mapē: %1"
 
 #: rip/k3bvideocdrippingdialog.cpp:119
 #, kde-format
@@ -10947,21 +10950,21 @@ msgid ""
 "table><p><em>Hint: K3b also accepts slight variations of the long special "
 "strings. One can, for example, leave out the underscores.</em>"
 msgstr ""
-"<p><b>Paraugu speciālās virknes:</b><p>sekojošās virknes katra celiņa "
-"nosaukumā aizvietos ar to atbilstošo nozīmi.<br><p><table border="
+"<p><b>Paraugu speciālās virknes:</b><p>Šīs virknes katra celiņa nosaukumā "
+"programma aizstās ar to atbilstošo nozīmi.<br><p><table border="
 "\"0\"><tr><td></td><td><em>Nozīme</em></td><td><em>Alternatīvas</em></td></"
 "tr><tr><td>%t</td><td>nosaukuma numurs</td><td>%{t} vai %{title_number}</"
-"td></tr><tr><td>%i</td><td>sējuma ID (parasti tas pats Video DVD nosaukums</"
+"td></tr><tr><td>%i</td><td>sējuma ID (parasti tas pats Video DVD nosaukums)</"
 "td><td>%{i} vai %{volume_id}</td></tr><tr><td>%b</td><td>izskaistināts "
-"sējuma id</td><td>%{b} vai %{beautified_volume_id}</td></tr><tr><td>%l</"
+"sējuma ID</td><td>%{b} vai %{beautified_volume_id}</td></tr><tr><td>%l</"
 "td><td>divzīmju valodas kods</td><td>%{l} vai %{lang_code}</td></tr><tr><td>"
 "%n</td><td>valodas nosaukums</td><td>%{n} vai %{lang_name}</td></tr><tr><td>"
 "%a</td><td>audio formāts (uz Video DVD)</td><td>%{a} vai %{audio_format}</"
 "td></tr><tr><td>%c</td><td>audio kanālu skaits (uz Video DVD)</td><td>%{c} "
 "vai %{channels}</td></tr><tr><td>%v</td><td>oriģinālā video izmērs</td><td>"
 "%{v} vai %{orig_video_size}</td></tr><tr><td>%s</td><td>beigās izveidotā "
-"video izmērs (<em>Uzmanību: automātiskās apgriešanas vērtības netiek ņemtas "
-"vērā.</em>)</td><td>%{s} vai %{video_size}</td></tr><tr><td>%r</"
+"video izmērs (<em>Ievērojiet: automātiskās apgriešanas vērtības netiek "
+"ņemtas vērā.</em>)</td><td>%{s} vai %{video_size}</td></tr><tr><td>%r</"
 "td><td>oriģinālā video malu attiecība</td><td>%{r} vai %{aspect_ratio}</td></"
 "tr><tr><td>%d</td><td>pašreizējais datums</td><td>%{d} vai %{date}</td></"
 "tr></table><p><em>Ieteikums: „K3b“ pieņem arī garo speciālo virkņu nelielas "
