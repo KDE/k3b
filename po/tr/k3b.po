@@ -26,7 +26,7 @@ msgstr ""
 "Project-Id-Version: extragear-multimedia-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:56+0000\n"
-"PO-Revision-Date: 2026-12-10 19:26+0300\n"
+"PO-Revision-Date: 2026-12-20 13:33+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -34,7 +34,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1864,12 +1864,12 @@ msgstr "Tahmini yazma hızı:"
 #: k3bburnprogressdialog.cpp:49
 #, kde-format
 msgid "Software buffer:"
-msgstr "Yazılım arabelleği:"
+msgstr "Yazılım ara belleği:"
 
 #: k3bburnprogressdialog.cpp:50
 #, kde-format
 msgid "Device buffer:"
-msgstr "Aygıt arabelleği:"
+msgstr "Aygıt ara belleği:"
 
 #: k3bburnprogressdialog.cpp:87
 #, kde-format
@@ -2909,8 +2909,8 @@ msgid ""
 msgstr ""
 "cdrecord uygulamasının yönetici ayrıcalıklarıyla çalışacak biçimde "
 "ayarlanması önerilir; çünkü böylece sistem kaynakları daha öncelikli olarak "
-"kullanılır ve yazma işlemi daha sağlıklı tamamlanır. Ayrıca, yazma "
-"arabelleğinin boyutunu düzenlenmesine izin verilir ve bu sayede birçok "
+"kullanılır ve yazma işlemi daha sağlıklı tamamlanır. Ayrıca, yazma ara "
+"belleğinin boyutunu düzenlenmesine izin verilir ve bu sayede birçok "
 "kullanıcı sorunu çözülebilir."
 
 #: k3bsystemproblemdialog.cpp:263 k3bsystemproblemdialog.cpp:271
@@ -3451,8 +3451,8 @@ msgstr ""
 "</p><p><b>Yok say</b> (Yalnızca DVD)<br>Bu seçenek, yazma hızını yazıcı "
 "aygıta bırakır. Bu seçeneği, K3b yazma hızını ayarlayamazsa "
 "kullanabilirsiniz.<p>1×, DVD için 1385 KB/sn, CD için 175 KB/sn ve Blu-ray "
-"için 4496 KB/sn anlamına gelir.</p><p>Dikkat:<b> Sisteminizin veriyi "
-"arabelleği yavaşlatmayacak hızda gönderebileceğinden emin olun."
+"için 4496 KB/sn anlamına gelir.</p><p>Dikkat:<b> Sisteminizin veriyi ara "
+"belleği yavaşlatmayacak hızda gönderebileceğinden emin olun."
 
 #: k3bwriterselectionwidget.cpp:177
 #, kde-format
@@ -4745,7 +4745,7 @@ msgstr "&Güvensiz işlemleri zorla"
 #: option/k3badvancedoptiontab.cpp:54
 #, kde-format
 msgid "&Manual writing buffer size"
-msgstr "&El ile yazılacak arabellek boyutu"
+msgstr "&El ile yazılacak ara bellek boyutu"
 
 #: option/k3badvancedoptiontab.cpp:58 projects/k3bfillstatusdisplay.cpp:585
 #, kde-format
@@ -4859,9 +4859,9 @@ msgid ""
 "specified will be used for both CD and DVD burning."
 msgstr ""
 "<p>K3b yazma işlemi sırasında sisteme yüklenme olduğunda verilerde sorun "
-"olmaması için yazılım katmanında arabellek kullanır. Bu belleğin varsayılan "
+"olmaması için yazılım katmanında ara bellek kullanır. Bu belleğin varsayılan "
 "boyutu CD yazma için %1 MB ve DVD için %2 olarak belirlenmiştir.<p>Bu "
-"seçenek tercih edilirse CD ve DVD için aynı arabellek kullanılacaktır."
+"seçenek tercih edilirse CD ve DVD için aynı ara bellek kullanılacaktır."
 
 #: option/k3badvancedoptiontab.cpp:125
 #, kde-format
@@ -4954,7 +4954,7 @@ msgstr "Okuma yetenekleri:"
 #: option/k3bdevicewidget.cpp:180
 #, kde-format
 msgid "Buffer Size:"
-msgstr "Arabellek boyutu:"
+msgstr "Ara bellek boyutu:"
 
 #: option/k3bdevicewidget.cpp:190
 #, kde-format
@@ -5949,13 +5949,13 @@ msgstr ""
 #: projects/base_k3bbootimagedialog.ui:26
 #, kde-format
 msgid "Boot images:"
-msgstr "Önyükleme (boot) kalıbı:"
+msgstr "Ön yükleme (boot) kalıbı:"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, m_buttonNew)
 #: projects/base_k3bbootimagedialog.ui:36
 #, kde-format
 msgid "Add new boot image"
-msgstr "Yeni önyükleme(boot) kalıbı ekle"
+msgstr "Yeni ön yükleme(boot) kalıbı ekle"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonNew)
 #: projects/base_k3bbootimagedialog.ui:39
@@ -5967,7 +5967,7 @@ msgstr "&Yeni…"
 #: projects/base_k3bbootimagedialog.ui:46
 #, kde-format
 msgid "Remove selected boot image"
-msgstr "Seçilmiş önyükleme kalıbını sil"
+msgstr "Seçilmiş ön yükleme kalıbını sil"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonDelete)
 #: projects/base_k3bbootimagedialog.ui:49
@@ -6015,19 +6015,19 @@ msgstr "Öykünme yok"
 #: projects/base_k3bbootimagedialog.ui:116
 #, kde-format
 msgid "Do not boot from the emulated floppy/harddisk"
-msgstr "Öykünülen sabit diski/disketi önyükleme (boot) için kullanma"
+msgstr "Öykünülen sabit diski/disketi ön yükleme (boot) için kullanma"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkNoBoot)
 #: projects/base_k3bbootimagedialog.ui:119
 #, kde-format
 msgid "No boot image"
-msgstr "Önyükleme kalıbı yok"
+msgstr "Ön yükleme kalıbı yok"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkInfoTable)
 #: projects/base_k3bbootimagedialog.ui:126
 #, kde-format
 msgid "Boot-info-table"
-msgstr "Önyükleme bilgisi tablosu"
+msgstr "Ön yükleme bilgisi tablosu"
 
 #. i18n: ectx: property (text), widget (QLineEdit, m_editLoadSegment)
 #. i18n: ectx: property (text), widget (QLineEdit, m_editLoadSize)
@@ -6041,13 +6041,13 @@ msgstr "0"
 #: projects/base_k3bbootimagedialog.ui:158
 #, kde-format
 msgid "Boot load segment:"
-msgstr "Önyükleme bölütü:"
+msgstr "Ön yükleme bölütü:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: projects/base_k3bbootimagedialog.ui:171
 #, kde-format
 msgid "Boot load size:"
-msgstr "Önyükleme yük boyutu:"
+msgstr "Ön yükleme yük boyutu:"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonToggleOptions)
 #: projects/base_k3bbootimagedialog.ui:188
@@ -6059,13 +6059,13 @@ msgstr "Gelişmiş Ayarları &Göster"
 #: projects/base_k3bbootimagedialog.ui:215
 #, kde-format
 msgid "Boot catalog:"
-msgstr "Önyükleme kataloğu:"
+msgstr "Ön yükleme kataloğu:"
 
 #. i18n: ectx: property (text), widget (QLineEdit, m_editBootCataloge)
 #: projects/base_k3bbootimagedialog.ui:225
 #, kde-format
 msgid "boot/boot.catalog"
-msgstr "Önyükleme/önyükleme.kataloğu"
+msgstr "boot/boot.catalog"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, base_K3bDataImageSettings)
 #: projects/base_k3bdataimagesettings.ui:15
@@ -6558,13 +6558,13 @@ msgstr "Başlangıç Davranışı"
 #: projects/base_k3bmovixoptionswidget.ui:175
 #, kde-format
 msgid "Keyboard Layout:"
-msgstr "Klavye Düzeni:"
+msgstr "Klavye yerleşimi:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: projects/base_k3bmovixoptionswidget.ui:185
 #, kde-format
 msgid "eMovix boot message language:"
-msgstr "eMovix önyükleme iletilerinin dili:"
+msgstr "eMovix ön yükleme iletilerinin dili:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, m_comboBootMessageLanguage)
 #: projects/base_k3bmovixoptionswidget.ui:195
@@ -6576,7 +6576,7 @@ msgstr "eMovix yardım ekranlarının dilini seçin"
 #: projects/base_k3bmovixoptionswidget.ui:202
 #, kde-format
 msgid "Default boot label:"
-msgstr "Geçerli önyükleme (boot) etiketi:"
+msgstr "Geçerli ön yükleme (boot) etiketi:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, m_comboDefaultBootLabel)
 #: projects/base_k3bmovixoptionswidget.ui:212
@@ -6608,31 +6608,31 @@ msgid ""
 "<p>The <b>floppy</b> label makes eMovix boot from the local floppy drive "
 "instead of the medium."
 msgstr ""
-"<p><b>eMovix Önyükleme Etiketleri</b>\n"
-"<p>eMovix, bir önyükleme etiketi yardımıyla (Lilo veya Grub ile "
-"karşılaştırılabilir) çeşitli önyükleme yapılandırmaları sağlar. Çoğu farklı "
-"önyükleme yapılandırmaları genellikle Video çıktısını etkiler.\n"
+"<p><b>eMovix Ön Yükleme Etiketleri</b>\n"
+"<p>eMovix, bir ön yükleme etiketi yardımıyla (Lilo veya Grub ile "
+"karşılaştırılabilir) çeşitli ön yükleme yapılandırmaları sağlar. Çoğu farklı "
+"ön yükleme yapılandırmaları genellikle video çıktısını etkiler.\n"
 "<p><b>Varsayılan</b>, <b>movix</b> veya <b>MoviX</b> etiketleri genel bir "
 "Vesa görüntü sürücüsü başlatırlar.\n"
 "<p><b>TV</b> etiketleri videoyu ekran kartının TV çıkışına yönlendirmede "
 "kullanılabilirler. eMovix farklı grafik kartı markaları için TV çıkış "
 "sürücüleri sağlar.\n"
 "<p><b>FB</b> etiketleri farklı ekran çözünürlüklerinde bir Frame Buffer "
-"(Kare Arabelleği) başlatan yapılandırmaları ifade eder.\n"
+"(Kare Ara Belleği) başlatan yapılandırmaları ifade eder.\n"
 "<p><b>AA</b> etiketleri ile eMovix, videoyu basit ASCII karakterleri "
 "kullanımı ile resimleri metin kipinde göstermesini sağlayan ASCII-Art "
 "kitaplığına gönderir.\n"
-"<p><b>hd</b> etiketi, eMovix’in ortam yerine yerel sabit diskten "
-"önyüklenmesini sağlar. Bu bir eMovix ortamının yanlışlıkla başlatılmasını "
+"<p><b>hd</b> etiketi, eMovix’in ortam yerine yerel sabit diskten ön "
+"yüklenmesini sağlar. Bu bir eMovix ortamının yanlışlıkla başlatılmasını "
 "önler.\n"
-"<p><b>floppy</b> etiketi, eMovix’in ortam yerine yerel floppy diskten "
-"önyüklenmesini sağlar."
+"<p><b>floppy</b> etiketi, eMovix’in ortam yerine yerel floppy diskten ön "
+"yüklenmesini sağlar."
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, m_comboKeyboardLayout)
 #: projects/base_k3bmovixoptionswidget.ui:229
 #, kde-format
 msgid "Select the layout of the keyboard"
-msgstr "Klavye düzenini seçin"
+msgstr "Klavye yerleşimini seçin"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, m_comboKeyboardLayout)
 #: projects/base_k3bmovixoptionswidget.ui:232
@@ -6641,7 +6641,7 @@ msgid ""
 "<p>The keyboard layout selected here will be used for eMovix commands such "
 "as controlling the media player."
 msgstr ""
-"<p>Burada seçili olan klavye düzeni ortam çaları denetlemek gibi eMovix "
+"<p>Burada seçili olan klavye yerleşimi, ortamçaları denetlemek gibi eMovix "
 "komutları için kullanılır."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
@@ -7070,7 +7070,7 @@ msgstr "Dönüştürülecek parça yok"
 #: projects/k3bbootimagedialog.cpp:36
 #, kde-format
 msgid "Boot Images"
-msgstr "Önyükleme Kalıpları"
+msgstr "Ön Yükleme Kalıpları"
 
 #: projects/k3bbootimagedialog.cpp:83
 #, kde-format
@@ -7085,7 +7085,7 @@ msgstr "Gelişmiş Ayarları Göster"
 #: projects/k3bbootimagedialog.cpp:94
 #, kde-format
 msgid "Please Choose Boot Image"
-msgstr "Lütfen Önyükleme (Boot) Kalıbı Seçin"
+msgstr "Ön Yükleme (Boot) Kalıbı Seç"
 
 #: projects/k3bbootimagedialog.cpp:102
 #, kde-format
@@ -7101,13 +7101,13 @@ msgid ""
 "Internet</a>."
 msgstr ""
 "<p>Seçtiğiniz dosya bir disket kalıbı değil (disket kalıpları 1200 KB, 1440 "
-"KB veya 2880 KB olurlar). Diğer boyutlardaki önyükleme kalıplarını sabit "
+"KB veya 2880 KB olurlar). Diğer boyutlardaki ön yükleme kalıplarını sabit "
 "disk öykünmesi ile veya öykünmesini tümüyle devre dışı bırakarak "
 "kullanabilirsiniz. <p>Sabit disk öykünmesi gibi terimlere aşina değilseniz "
 "büyük olasılıkla disket kalıbı kullanmak isteyeceksiniz. Disket kalıpları "
 "gerçek bir disketten, <pre>dd if=/dev/floppy of=/tmp/floppy.img</pre> "
 "komutuyla çıkarılarak veya <a href=\"http://www.google.com/search?q=linux"
-"+boot+floppy&ie=UTF-8&oe=UTF-8\">internetten</a> bulunabilecek önyükleme "
+"+boot+floppy&ie=UTF-8&oe=UTF-8\">internetten</a> bulunabilecek ön yükleme "
 "disketi hazırlayıcı araçlarla oluşturulabilir."
 
 #: projects/k3bbootimagedialog.cpp:111
@@ -7895,12 +7895,12 @@ msgstr "Önceki oturumdan aktarılan ögeleri kaldır"
 #: projects/k3bdataviewimpl.cpp:150
 #, kde-format
 msgid "&Edit Boot Images..."
-msgstr "Önyükleme Kalıplarını Dü&zenle…"
+msgstr "Ön Yükleme Kalıplarını Dü&zenle…"
 
 #: projects/k3bdataviewimpl.cpp:151
 #, kde-format
 msgid "Modify the bootable settings of the current project"
-msgstr "Çalışılan projenin önyükleme ayarlarını değiştir"
+msgstr "Çalışılan projenin ön yükleme ayarlarını değiştir"
 
 #: projects/k3bdataviewimpl.cpp:214 projects/k3bdataviewimpl.cpp:217
 #: projects/k3bdataviewimpl.cpp:222 projects/k3bdataviewimpl.cpp:226
@@ -7924,7 +7924,7 @@ msgstr ""
 #: projects/k3bdataviewimpl.cpp:375
 #, kde-format
 msgid "Edit Boot Images"
-msgstr "Önyükleme Kalıplarını Düzenle"
+msgstr "Ön Yükleme Kalıplarını Düzenle"
 
 #: projects/k3bfillstatusdisplay.cpp:187
 #, kde-format

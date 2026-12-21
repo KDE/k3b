@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: extragear-multimedia-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-10 22:15+0000\n"
-"PO-Revision-Date: 2026-12-10 19:25+0300\n"
+"PO-Revision-Date: 2026-12-20 13:34+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -26,7 +26,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: core/k3bcore.cpp:241
 #, kde-format
@@ -1881,7 +1881,7 @@ msgstr "Ham Ses CD’si Kalıbı"
 #: projects/datacd/k3bbootitem.cpp:23
 #, kde-format
 msgid "El Torito Boot image"
-msgstr "El Torito Önyükleme Kalıbı"
+msgstr "El Torito Ön Yükleme Kalıbı"
 
 #: projects/datacd/k3bdatadoc.cpp:1198 projects/videocd/k3bvcddoc.cpp:407
 #, kde-format
@@ -1911,12 +1911,12 @@ msgstr "Önceki oturumdan"
 #: projects/datacd/k3bdatadoc.cpp:1486
 #, kde-format
 msgid "El Torito boot catalog file"
-msgstr "El Torito önyükleme katalog dosyası"
+msgstr "El Torito ön yükleme katalog dosyası"
 
 #: projects/datacd/k3bdatadoc.cpp:1487
 #, kde-format
 msgid "Boot catalog"
-msgstr "Önyükleme kataloğu"
+msgstr "Ön yükleme kataloğu"
 
 #: projects/datacd/k3bdatajob.cpp:213
 #, kde-format
@@ -2173,7 +2173,7 @@ msgstr "%1 dosyası okunamadı. Atlanıyor…"
 #: projects/datacd/k3bisoimager.cpp:834
 #, kde-format
 msgid "Failed to backup boot image file %1"
-msgstr "Önyükleme kalıp dosyası %1 için yedek alınamıyor."
+msgstr "Ön yükleme kalıp dosyası %1 için yedek alınamıyor."
 
 #: projects/datacd/k3bisoimager.cpp:1003 projects/datacd/k3bisoimager.cpp:1013
 #: projects/datacd/k3bisoimager.cpp:1020 projects/datacd/k3bisoimager.cpp:1026
@@ -2245,17 +2245,17 @@ msgstr ""
 #: projects/datacd/k3bmkisofshandler.cpp:111
 #, kde-format
 msgid "The boot image has an invalid size."
-msgstr "Önyükleme kalıbının boyutu geçersiz."
+msgstr "Ön yükleme kalıbının boyutu geçersiz."
 
 #: projects/datacd/k3bmkisofshandler.cpp:115
 #, kde-format
 msgid "The boot image contains multiple partitions."
-msgstr "Önyükleme kalıbı birden çok bölüntü içeriyor."
+msgstr "Ön yükleme kalıbı birden çok bölüntü içeriyor."
 
 #: projects/datacd/k3bmkisofshandler.cpp:116
 #, kde-format
 msgid "A hard-disk boot image has to contain a single partition."
-msgstr "Sabit sürücü önyükleme kalıbı tek bir bölüntü içermeli."
+msgstr "Sabit sürücü ön yükleme kalıbı tek bir bölüntü içermeli."
 
 #: projects/datacd/k3bmsinfofetcher.cpp:43
 #, kde-format
@@ -2707,8 +2707,8 @@ msgstr[1] "Burnfree %1 kez kullanıldı."
 #, kde-format
 msgid "Buffer was low once."
 msgid_plural "Buffer was low %1 times."
-msgstr[0] "Arabellek 1 kez yetersiz kaldı."
-msgstr[1] "Arabellek %1 kez yetersiz kaldı."
+msgstr[0] "Ara bellek 1 kez yetersiz kaldı."
+msgstr[1] "Ara bellek %1 kez yetersiz kaldı."
 
 #: projects/k3bcdrecordwriter.cpp:785 projects/k3bcdrskinwriter.cpp:798
 #, kde-format
@@ -2729,7 +2729,7 @@ msgstr "%1, istenilen kadar paylaşılan bellek bölütü ayıramadı."
 #: projects/k3bcdrecordwriter.cpp:824 projects/k3bcdrskinwriter.cpp:837
 #, kde-format
 msgid "Probably you chose a too large buffer size."
-msgstr "Büyük olasılıkla arabellek boyutunu çok yüksek seçtiniz."
+msgstr "Büyük olasılıkla ara bellek boyutunu çok yüksek seçtiniz."
 
 #: projects/k3bcdrecordwriter.cpp:827 projects/k3bcdrskinwriter.cpp:840
 #, kde-format
@@ -2791,7 +2791,7 @@ msgstr "Bu sorunu çözmek için K3b aygıt ayarlarını düzenleyin."
 #: projects/k3bcdrecordwriter.cpp:852 projects/k3bcdrskinwriter.cpp:865
 #, kde-format
 msgid "Probably a buffer underrun occurred."
-msgstr "Muhtemelen bir arabellek yetersizliği meydana geldi."
+msgstr "Muhtemelen bir ara bellek yetersizliği meydana geldi."
 
 #: projects/k3bcdrecordwriter.cpp:854 projects/k3bcdrskinwriter.cpp:867
 #, kde-format
@@ -3037,7 +3037,7 @@ msgstr ""
 #: projects/k3bgrowisofshandler.cpp:239
 #, kde-format
 msgid "Unable to allocate software buffer."
-msgstr "Yazılım arabelleği ayrılamıyor."
+msgstr "Yazılım ara belleği ayrılamıyor."
 
 #: projects/k3bgrowisofshandler.cpp:240
 #, kde-format
@@ -3054,7 +3054,7 @@ msgstr "Bu sorun, “ulimit -l unlimited” komutu ile çözülebilir…"
 msgid ""
 "...or by lowering the used software buffer size in the advanced K3b settings."
 msgstr ""
-"…veya gelişmiş K3b ayarlarından yazılım arabellek boyutu artırılarak "
+"…veya gelişmiş K3b ayarlarından yazılım ara bellek boyutu artırılarak "
 "çözülebilir."
 
 #: projects/k3bgrowisofshandler.cpp:246
@@ -3093,7 +3093,7 @@ msgid ""
 "Growisofs version %1 does not feature a software buffer which may result in "
 "an unstable burn process."
 msgstr ""
-"Growisofs %1 sürümü yazılım arabelleğini desteklemiyor. Bu durum kararsız "
+"Growisofs %1 sürümü yazılım ara belleğini desteklemiyor. Bu durum kararsız "
 "yazdırma süreçlerine neden olabilir."
 
 #: projects/k3bgrowisofswriter.cpp:212
@@ -3189,7 +3189,7 @@ msgstr "%1 içinde ISO kalıbı oluşturuluyor…"
 #: projects/mixedcd/k3bmixedjob.cpp:1121
 #, kde-format
 msgid "Removing buffer files."
-msgstr "Arabellek dosyaları kaldırılıyor…"
+msgstr "Ara bellek dosyaları kaldırılıyor…"
 
 #: projects/mixedcd/k3bmixedjob.cpp:1126
 #, kde-format
@@ -4195,7 +4195,7 @@ msgstr "Burnfree kullan"
 #: tools/k3bstdguiitems.cpp:44
 #, kde-format
 msgid "Enable Burnfree (or Just Link) to avoid buffer underruns"
-msgstr "Arabellek yetersizliğini önlemek için Burnfree özelliğini kullan"
+msgstr "Ara bellek yetersizliğini önlemek için Burnfree özelliğini kullan"
 
 #: tools/k3bstdguiitems.cpp:45
 #, kde-format
@@ -4214,11 +4214,11 @@ msgid ""
 "MMC standard."
 msgstr ""
 "<p>Eğer bu seçenek seçilirse K3b <em>Burnfree</em>’yi (veya <em>Just Link</"
-"em>) etkinleştirir. Burnfree, CD yazıcıların arabellek yetersizliğini "
+"em>) etkinleştirir. Burnfree, CD yazıcıların ara bellek yetersizliğini "
 "engelleme özelliğidir.<p><em>Burnfree</em> olmadan, eğer yazıcı yeterli "
-"hızda veri alamazsa arabellek yetersizliği oluşur; çünkü yazıcı sabit hızda "
+"hızda veri alamazsa ara bellek yetersizliği oluşur; çünkü yazıcı sabit hızda "
 "düzgün bir veri akışına gereksinim duyar.<p><em>Burnfree</em> ile yazıcı, "
-"lazerin geçerli konumunu <em>işaretleyebilir</em> ve arabellek yeniden "
+"lazerin geçerli konumunu <em>işaretleyebilir</em> ve ara bellek yeniden "
 "dolduğunda oraya geri dönebilir; ancak bu, CD üzerinde ufak veri boşlukları "
 "olacağı anlamına geldiğinden <b>CD yazarken (özellikle ses CD’leri için) "
 "uygun bir hız seçilerek Burnfree kullanımının önlenmesi tavsiye edilir</b> "
