@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: extragear-multimedia-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-10 22:15+0000\n"
-"PO-Revision-Date: 2026-12-10 19:25+0300\n"
+"PO-Revision-Date: 2026-12-20 13:34+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -26,7 +26,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: core/k3bcore.cpp:241
 #, kde-format
@@ -1880,7 +1880,7 @@ msgstr "Ham Ses CD’si Kalıbı"
 #: projects/datacd/k3bbootitem.cpp:23
 #, kde-format
 msgid "El Torito Boot image"
-msgstr "El Torito Önyükleme Kalıbı"
+msgstr "El Torito Ön Yükleme Kalıbı"
 
 #: projects/datacd/k3bdatadoc.cpp:1198 projects/videocd/k3bvcddoc.cpp:407
 #, kde-format
@@ -1915,7 +1915,7 @@ msgstr "El Torito önyükleme katalog dosyası"
 #: projects/datacd/k3bdatadoc.cpp:1487
 #, kde-format
 msgid "Boot catalog"
-msgstr "Önyükleme kataloğu"
+msgstr "Ön yükleme kataloğu"
 
 #: projects/datacd/k3bdatajob.cpp:213
 #, kde-format
@@ -2172,7 +2172,7 @@ msgstr "%1 dosyası okunamadı. Atlanıyor…"
 #: projects/datacd/k3bisoimager.cpp:834
 #, kde-format
 msgid "Failed to backup boot image file %1"
-msgstr "Önyükleme kalıp dosyası %1 için yedek alınamıyor."
+msgstr "Ön yükleme kalıp dosyası %1 için yedek alınamıyor."
 
 #: projects/datacd/k3bisoimager.cpp:1003 projects/datacd/k3bisoimager.cpp:1013
 #: projects/datacd/k3bisoimager.cpp:1020 projects/datacd/k3bisoimager.cpp:1026
@@ -2244,12 +2244,12 @@ msgstr ""
 #: projects/datacd/k3bmkisofshandler.cpp:111
 #, kde-format
 msgid "The boot image has an invalid size."
-msgstr "Önyükleme kalıbının boyutu geçersiz."
+msgstr "Ön yükleme kalıbının boyutu geçersiz."
 
 #: projects/datacd/k3bmkisofshandler.cpp:115
 #, kde-format
 msgid "The boot image contains multiple partitions."
-msgstr "Önyükleme kalıbı birden çok bölüntü içeriyor."
+msgstr "Ön yükleme kalıbı birden çok bölüntü içeriyor."
 
 #: projects/datacd/k3bmkisofshandler.cpp:116
 #, kde-format

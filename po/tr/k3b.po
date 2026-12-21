@@ -26,7 +26,7 @@ msgstr ""
 "Project-Id-Version: extragear-multimedia-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:12+0000\n"
-"PO-Revision-Date: 2026-12-10 19:26+0300\n"
+"PO-Revision-Date: 2026-12-20 13:33+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -34,7 +34,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -5949,7 +5949,7 @@ msgstr ""
 #: projects/base_k3bbootimagedialog.ui:26
 #, kde-format
 msgid "Boot images:"
-msgstr "Önyükleme (boot) kalıbı:"
+msgstr "Ön yükleme (boot) kalıbı:"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, m_buttonNew)
 #: projects/base_k3bbootimagedialog.ui:36
@@ -6021,13 +6021,13 @@ msgstr "Öykünülen sabit diski/disketi önyükleme (boot) için kullanma"
 #: projects/base_k3bbootimagedialog.ui:119
 #, kde-format
 msgid "No boot image"
-msgstr "Önyükleme kalıbı yok"
+msgstr "Ön yükleme kalıbı yok"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkInfoTable)
 #: projects/base_k3bbootimagedialog.ui:126
 #, kde-format
 msgid "Boot-info-table"
-msgstr "Önyükleme bilgisi tablosu"
+msgstr "Ön yükleme bilgisi tablosu"
 
 #. i18n: ectx: property (text), widget (QLineEdit, m_editLoadSegment)
 #. i18n: ectx: property (text), widget (QLineEdit, m_editLoadSize)
@@ -6041,13 +6041,13 @@ msgstr "0"
 #: projects/base_k3bbootimagedialog.ui:158
 #, kde-format
 msgid "Boot load segment:"
-msgstr "Önyükleme bölütü:"
+msgstr "Ön yükleme bölütü:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: projects/base_k3bbootimagedialog.ui:171
 #, kde-format
 msgid "Boot load size:"
-msgstr "Önyükleme yük boyutu:"
+msgstr "Ön yükleme yük boyutu:"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonToggleOptions)
 #: projects/base_k3bbootimagedialog.ui:188
@@ -6059,7 +6059,7 @@ msgstr "Gelişmiş Ayarları &Göster"
 #: projects/base_k3bbootimagedialog.ui:215
 #, kde-format
 msgid "Boot catalog:"
-msgstr "Önyükleme kataloğu:"
+msgstr "Ön yükleme kataloğu:"
 
 #. i18n: ectx: property (text), widget (QLineEdit, m_editBootCataloge)
 #: projects/base_k3bbootimagedialog.ui:225
@@ -6558,7 +6558,7 @@ msgstr "Başlangıç Davranışı"
 #: projects/base_k3bmovixoptionswidget.ui:175
 #, kde-format
 msgid "Keyboard Layout:"
-msgstr "Klavye Düzeni:"
+msgstr "Klavye yerleşimi:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: projects/base_k3bmovixoptionswidget.ui:185
@@ -6632,7 +6632,7 @@ msgstr ""
 #: projects/base_k3bmovixoptionswidget.ui:229
 #, kde-format
 msgid "Select the layout of the keyboard"
-msgstr "Klavye düzenini seçin"
+msgstr "Klavye yerleşimini seçin"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, m_comboKeyboardLayout)
 #: projects/base_k3bmovixoptionswidget.ui:232
@@ -6641,7 +6641,7 @@ msgid ""
 "<p>The keyboard layout selected here will be used for eMovix commands such "
 "as controlling the media player."
 msgstr ""
-"<p>Burada seçili olan klavye düzeni ortam çaları denetlemek gibi eMovix "
+"<p>Burada seçili olan klavye yerleşimi, ortamçaları denetlemek gibi eMovix "
 "komutları için kullanılır."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
@@ -7070,7 +7070,7 @@ msgstr "Dönüştürülecek parça yok"
 #: projects/k3bbootimagedialog.cpp:36
 #, kde-format
 msgid "Boot Images"
-msgstr "Önyükleme Kalıpları"
+msgstr "Ön Yükleme Kalıpları"
 
 #: projects/k3bbootimagedialog.cpp:83
 #, kde-format
@@ -7085,7 +7085,7 @@ msgstr "Gelişmiş Ayarları Göster"
 #: projects/k3bbootimagedialog.cpp:94
 #, kde-format
 msgid "Please Choose Boot Image"
-msgstr "Lütfen Önyükleme (Boot) Kalıbı Seçin"
+msgstr "Ön Yükleme (Boot) Kalıbı Seç"
 
 #: projects/k3bbootimagedialog.cpp:102
 #, kde-format
@@ -7895,7 +7895,7 @@ msgstr "Önceki oturumdan aktarılan ögeleri kaldır"
 #: projects/k3bdataviewimpl.cpp:150
 #, kde-format
 msgid "&Edit Boot Images..."
-msgstr "Önyükleme Kalıplarını Dü&zenle…"
+msgstr "Ön Yükleme Kalıplarını Dü&zenle…"
 
 #: projects/k3bdataviewimpl.cpp:151
 #, kde-format
@@ -7924,7 +7924,7 @@ msgstr ""
 #: projects/k3bdataviewimpl.cpp:375
 #, kde-format
 msgid "Edit Boot Images"
-msgstr "Önyükleme Kalıplarını Düzenle"
+msgstr "Ön Yükleme Kalıplarını Düzenle"
 
 #: projects/k3bfillstatusdisplay.cpp:187
 #, kde-format
