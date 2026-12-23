@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: k3b\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:56+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -5690,7 +5690,7 @@ msgstr "Neimportēt iepriekšējo sesiju"
 #: projects/base_k3badvanceddataimagesettings.ui:310
 #, kde-format
 msgid "Do not cache inodes"
-msgstr "Neveidot inodu kešatmiņu"
+msgstr "Neveidot i-mezglu kešatmiņu"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: projects/base_k3baudiocdtextallfieldsdialog.ui:18
