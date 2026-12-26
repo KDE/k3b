@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: libk3b\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-10 22:15+0000\n"
-"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -1196,7 +1196,7 @@ msgstr "Raksta ISO 9660 diska tēlu"
 msgid "Cannot write %1 media using %2. Falling back to default application."
 msgstr ""
 "Neizdevās rakstīt „%1“ datu nesēju, izmantojot „%2“. Atgriežas pie "
-"noklusējuma programmas."
+"noklusējuma lietotnes."
 
 #: jobs/k3bmetawriter.cpp:310
 #, kde-format
@@ -1710,7 +1710,7 @@ msgid ""
 "The following files could not be found. Do you want to remove them from the "
 "project and continue without adding them to the image?"
 msgstr ""
-"Neizdevās atrast šīs datnes. Vai vēlaties tās izņemt no projekta un "
+"Neizdevās atrast šīs datnes. Vai vēlaties tās noņemt no projekta un "
 "turpināt, nepievienojot diska tēlam?"
 
 #: projects/audiocd/k3baudiojob.cpp:168
@@ -1728,7 +1728,7 @@ msgstr "Brīdinājums"
 #: projects/mixedcd/k3bmixedjob.cpp:182
 #, kde-format
 msgid "Remove missing files and continue"
-msgstr "Izņemt trūkstošās datnes un turpināt"
+msgstr "Noņemt trūkstošās datnes un turpināt"
 
 #: projects/audiocd/k3baudiojob.cpp:170
 #: projects/datacd/k3bdatapreparationjob.cpp:164

@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: k3b\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:56+0000\n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.05.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -269,12 +269,12 @@ msgid ""
 "<p>K3b comes with a selection of predefined external applications that "
 "depends on the installed applications."
 msgstr ""
-"<p>Šo lodziņu varat izmantot, lai sagatavotu ārējas komandrindas programmas "
-"kā audio kodētājus. „K3b“ tās var izmantot audio datu kodēšanai (celiņi no "
-"audio CD vai nosaukumi no audio projekta) uz formātiem, kas parasti nav "
-"atbalstīti (t.i., neeksistē kodēšanas spraudnis).\n"
-"<p>„K3b“ jau sākotnēji piedāvā iepriekšdefinētu ārējo programmu izvēli, kas "
-"ir atkarīga no ieinstalētajām programmām."
+"<p>Šo dialoglodziņu varat izmantot, lai sagatavotu ārējas komandrindas "
+"lietotnes kā audio kodētājus. „K3b“ tās var izmantot audio datu kodēšanai "
+"(celiņi no audio CD vai nosaukumi no audio projekta) uz formātiem, kas "
+"parasti nav atbalstīti (t.i., neeksistē kodēšanas spraudnis).\n"
+"<p>„K3b“ jau sākotnēji piedāvā iepriekšdefinētu ārējo lietotņu izvēli, kas "
+"ir atkarīga no instalētajām lietotnēm."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: ../plugins/encoder/external/base_k3bexternalencoderconfigwidget.ui:32
@@ -308,7 +308,7 @@ msgstr "Komanda"
 #: projects/k3bmovixview.cpp:60 projects/k3bvcdview.cpp:57
 #, kde-format
 msgid "Remove"
-msgstr "Izņemt"
+msgstr "Noņemt"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonEdit)
 #: ../plugins/encoder/external/base_k3bexternalencoderconfigwidget.ui:88
@@ -362,8 +362,8 @@ msgid ""
 "<b>%y</b> - Release Year"
 msgstr ""
 "Ierakstiet komandu, ko izmantot audio datu kodēšanai. Komandai jāspēj "
-"nolasīt neapstrādātus „little endian“ (skatīt <em>Apmest baitu kārtību</em>) "
-"16 bitu stereo audio kadrus no standarta ievades.\n"
+"nolasīt neapstrādātus „little endian“ (skatīt <em>Apmainīt baitu secību</"
+"em>) 16 bitu stereo audio kadrus no standarta ievades.\n"
 "<p>„K3b“ aizstās šīs virknes:<br>\n"
 "<b>%f</b> — gala datnes nosaukums. Tā ir vieta, kur komandai jāraksta tās "
 "izvade.<br>\n"
@@ -392,7 +392,7 @@ msgstr "Opcijas"
 #: ../plugins/encoder/external/base_k3bexternalencodereditdialog.ui:109
 #, kde-format
 msgid "Swap the byte order of the input data"
-msgstr "Apmest ievades datu baitu kārtību"
+msgstr "Apmainīt ievades datu baitu secību"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_checkSwapByteOrder)
 #: ../plugins/encoder/external/base_k3bexternalencodereditdialog.ui:113
@@ -403,16 +403,16 @@ msgid ""
 "<p>If the resulting audio file sounds bad it is highly likely that the byte "
 "order is wrong and this option has to be checked."
 msgstr ""
-"<p>Ja šī opcija ir ieslēgta, „K3b“ apmetīs ievades datu baitu kārtību. Līdz "
+"<p>Ja šī opcija ir ieslēgta, „K3b“ apmainīs ievades datu baitu secību. Līdz "
 "ar to komandai jāspēj nolasīt „big endian“ audio kadri.\n"
-"<p>Ja iegūtā skaņas datne skan slikti, ļoti iespējams, ka baitu kārtība ir "
+"<p>Ja iegūtā skaņas datne skan slikti, ļoti iespējams, ka baitu secība ir "
 "nepareiza un ir jāatzīmē šī opcija."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkSwapByteOrder)
 #: ../plugins/encoder/external/base_k3bexternalencodereditdialog.ui:116
 #, kde-format
 msgid "Swap &Byte Order"
-msgstr "Apmest &baitu kārtību"
+msgstr "Apmainīt &baitu secību"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, m_checkWriteWaveHeader)
 #: ../plugins/encoder/external/base_k3bexternalencodereditdialog.ui:123
@@ -428,7 +428,7 @@ msgid ""
 "case the encoder application cannot read plain raw audio data."
 msgstr ""
 "<p>Ja šī opcija ir atzīmēta, „K3b“ ierakstīs „wave“ galveni. Tas ir noderīgi "
-"gadījumā, ja kodētājprogramma nespēj nolasīt neapstrādātus audio datus."
+"gadījumā, ja kodētāja lietotne nespēj nolasīt neapstrādātus audio datus."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkWriteWaveHeader)
 #: ../plugins/encoder/external/base_k3bexternalencodereditdialog.ui:129
@@ -439,7 +439,7 @@ msgstr "Rakstīt „&wave“ galveni"
 #: ../plugins/encoder/external/k3bexternalencoder.cpp:172
 #, kde-format
 msgid "Command failed: %1"
-msgstr "Komanda neizpildījās: %1"
+msgstr "Komanda neizdevās: %1"
 
 #: ../plugins/encoder/external/k3bexternalencoder.cpp:201
 #, kde-format
@@ -544,7 +544,7 @@ msgstr "maza datne"
 #: ../plugins/encoder/lame/base_k3blameencodersettingswidget.ui:172
 #, kde-format
 msgid "Manua&l settings:"
-msgstr "&Pašrocīgi iestatījumi:"
+msgstr "Manuā&lie iestatījumi:"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonManualSettings)
 #: ../plugins/encoder/lame/base_k3blameencodersettingswidget.ui:239
@@ -591,8 +591,8 @@ msgid ""
 "<p><b>This setting has no influence on the size of the resulting file.</b>"
 msgstr ""
 "<p>Bitu pārraides ātrumam, protams, ir noteicošā ietekme uz kvalitāti. Jo "
-"augstāks ir bitu ātrums, jo labāka ir kvalitāte. Tomēr bitu ātrumam ir "
-"iespējams arī izvēlēties algoritmus, lai noteiktu labākos mēroga faktorus un "
+"augstāks ir bitu ātrums, jo labāka ir kvalitāte. Tomēr pie noteikta bitu "
+"ātruma var izvēlēties algoritmus, lai noteiktu labākos mēroga faktorus un "
 "Hafmaņa (Huffman) kodējumu (trokšņa formēšanu).\n"
 "<p>Kvalitāte palielinās no 0 līdz 9, bet kodēšana kļūst lēnāka.\n"
 "<p>9 izmanto lēnāko, bet labāko iespējamo versiju no visiem algoritmiem.\n"
@@ -636,7 +636,7 @@ msgstr "Atzīmēt kā oriģinālu"
 #: ../plugins/encoder/lame/base_k3blameencodersettingswidget.ui:392
 #, kde-format
 msgid "Enforce strict ISO compliance"
-msgstr "Uzspiest striktu ISO savietojamību"
+msgstr "Nodrošināt stingru atbilstību ISO"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_checkISO)
 #: ../plugins/encoder/lame/base_k3blameencodersettingswidget.ui:396
@@ -651,14 +651,14 @@ msgstr ""
 "<p>Ja šī opcija ir atzīmēta, LAME uzspiedīs 7680 bitu ierobežojumu kopējam "
 "kadra izmēram.<br>\n"
 "Tā rezultāts būs izniekoti biti augsta bitu pārraides ātruma kodējumos, bet "
-"no otras puses — būs ievērota strikta ISO savietojamība. Tā var būt svarīga "
+"no otras puses — tiks nodrošināta stingra ISO atbilstība. Tā var būt svarīga "
 "aparatūras atskaņotājiem."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkISO)
 #: ../plugins/encoder/lame/base_k3blameencodersettingswidget.ui:399
 #, kde-format
 msgid "Strict ISO compliance"
-msgstr "Strikta ISO savietojamība"
+msgstr "Stingra atbilstība ISO"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, m_checkError)
 #: ../plugins/encoder/lame/base_k3blameencodersettingswidget.ui:406
@@ -675,10 +675,11 @@ msgid ""
 "MP3 stream to be detected; however, it takes 16 bits per frame that would "
 "otherwise be used for encoding, thus slightly reducing the sound quality."
 msgstr ""
-"<p>Ja šī opcija ir atzīmēta, katram kadram tiks pievienots cikliskā "
-"atkārtošanās pārbaude (CRC), ļaujot atklāt pārraižu kļūdas, kas var rasties "
-"MP3 straumē. Tomēr tā katrā kadrā aizņem 16 bitus, kuri citā gadījumā tiktu "
-"izmantoti kodēšanai, tādējādi nedaudz pazeminot skaņas kvalitāti."
+"<p>Ja šī opcija ir atzīmēta, katram kadram tiks pievienots cikliskās "
+"redundances pārbaudes (CRC) kods, ļaujot atklāt pārraižu kļūdas, kas var "
+"rasties MP3 straumē. Tomēr tā katrā kadrā aizņem 16 bitus, kuri citā "
+"gadījumā tiktu izmantoti kodēšanai, tādējādi nedaudz pazeminot skaņas "
+"kvalitāti."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkError)
 #: ../plugins/encoder/lame/base_k3blameencodersettingswidget.ui:412
@@ -810,7 +811,7 @@ msgstr "Mainīgs bitu ātrums (%1)"
 #: ../plugins/encoder/lame/k3blamemanualsettingsdialog.cpp:12
 #, kde-format
 msgid "(Lame) Manual Quality Settings"
-msgstr "(„Lame“) Pašrocīgi kvalitātes iestatījumi"
+msgstr "(„Lame“) Manuālie kvalitātes iestatījumi"
 
 #: ../plugins/encoder/lame/k3blametyes.h:69
 msgid "Low quality (56 kbps)"
@@ -822,15 +823,15 @@ msgstr "Zema kvalitāte (90 kbps)"
 
 #: ../plugins/encoder/lame/k3blametyes.h:72
 msgid "Portable (average 115 kbps)"
-msgstr "Pārnēsājamam (vidēji 115 kbps)"
+msgstr "Pārnēsājamām ierīcēm (vidēji 115 kbps)"
 
 #: ../plugins/encoder/lame/k3blametyes.h:73
 msgid "Portable (average 130 kbps)"
-msgstr "Pārnēsājamam (vidēji 130 kbps)"
+msgstr "Pārnēsājamām ierīcēm (vidēji 130 kbps)"
 
 #: ../plugins/encoder/lame/k3blametyes.h:74
 msgid "Portable (average 160 kbps)"
-msgstr "Pārnēsājamam (vidēji 160 kbps)"
+msgstr "Pārnēsājamām ierīcēm (vidēji 160 kbps)"
 
 #: ../plugins/encoder/lame/k3blametyes.h:76
 msgid "HiFi (average 175 kbps)"
@@ -862,7 +863,7 @@ msgstr "Datnes kvalitāte"
 #: ../plugins/encoder/ogg/base_k3boggvorbisencodersettingswidget.ui:29
 #, kde-format
 msgid "Controls the quality of the encoded files"
-msgstr "Kontrolē kodēto datņu kvalitāti"
+msgstr "Nosaka kodēto datņu kvalitāti"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, m_radioQualityLevel)
 #: ../plugins/encoder/ogg/base_k3boggvorbisencodersettingswidget.ui:32
@@ -877,14 +878,14 @@ msgid ""
 "better fidelity than .mp3 compression at 128kbps. <p><em>This explanation "
 "was copied from the www.vorbis.com FAQ.</em>"
 msgstr ""
-"<p>Vorbis audio vislabāk ir nemērīt kilobitos sekundē, bet gan skalā no −1 "
-"līdz 10 („kvalitāte“).<p>Kvalitāte „−1“ ir aptuvena 45 kbps, „5“ — 160 kbps, "
-"bet „10“ — 400 kbps. Vairākums cilvēku, kas vēlas CD kvalitātei pietuvinātu "
-"audio, kodē kvalitātē „5“ vai, ar bezzudumu stereo — „6“. Noklusētais "
-"iestatījums ir „3“, kura rezultātā ar apmēram 110 kbps iegūst datni ar "
-"mazāku izmēru un ievērojami labāku precizitāti nekā MP3 kompresijā ar bitu "
-"pārraides ātrumu 128 kbps. <p><em>Šis skaidrojums ir ņemts no www.vorbis.com "
-"BUJ.</em>"
+"<p>Vorbis audio kvalitāti vislabāk mērīt nevis kilobitos sekundē, bet gan "
+"skalā no −1 līdz 10 („kvalitāte“).<p>Kvalitāte „−1“ aptuveni atbilst vidēji "
+"45 kbps, „5“ — 160 kbps, bet „10“ — 400 kbps. Vairākums cilvēku, kas vēlas "
+"CD kvalitātei pietuvinātu audio, kodē kvalitātē „5“ vai, ar bezzudumu stereo "
+"— „6“. Noklusējuma iestatījums ir „3“, kura rezultātā ar apmēram 110 kbps "
+"iegūst datni ar mazāku izmēru un ievērojami labāku precizitāti nekā MP3 "
+"kompresijā ar bitu pārraides ātrumu 128 kbps. <p><em>Šis skaidrojums ir "
+"ņemts no www.vorbis.com BUJ.</em>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_radioQualityLevel)
 #: ../plugins/encoder/ogg/base_k3boggvorbisencodersettingswidget.ui:35
@@ -896,7 +897,7 @@ msgstr "&Kvalitātes līmenis:"
 #: ../plugins/encoder/ogg/base_k3boggvorbisencodersettingswidget.ui:169
 #, kde-format
 msgid "M&anual settings:"
-msgstr "P&ašrocīgi iestatījumi:"
+msgstr "M&anuālie iestatījumi:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkBitrateUpper)
 #: ../plugins/encoder/ogg/base_k3boggvorbisencodersettingswidget.ui:209
@@ -929,7 +930,7 @@ msgstr "&Nominālais bitu ātrums:"
 #: ../plugins/encoder/ogg/k3boggvorbisencoderconfigwidget.cpp:56
 #, kde-format
 msgid "Controls the quality of the encoded files."
-msgstr "Kontrolē kodēto datņu kvalitāti."
+msgstr "Nosaka kodēto datņu kvalitāti."
 
 #: ../plugins/encoder/ogg/k3boggvorbisencoderconfigwidget.cpp:57
 #, kde-format
@@ -943,13 +944,13 @@ msgid ""
 "than .mp3 compression at 128kbps.<p><em>This explanation is based on the one "
 "from the www.vorbis.com FAQ.</em>"
 msgstr ""
-"<p>„Vorbis“ audio vislabāk ir nemērīt kilobitos sekundē, bet gan skalā no −1 "
-"līdz 10 („kvalitāte“).<p>Kvalitāte „−1“ ir aptuvena 45 kbps, „5“ — 160 kbps, "
-"bet „10“ — 400 kbps. Vairākums cilvēku, kas vēlas CD kvalitātei tuvu audio, "
-"kodē kvalitātē „5“ vai ar bezzudumu stereo — „6“. Noklusētais iestatījums ir "
-"„3“, kura rezultātā ar apmēram 110 kbps iegūst datni ar mazāku izmēru un "
+"<p>„Vorbis“ audio kvalitāti vislabāk mērīt nevis kilobitos sekundē, bet gan "
+"skalā no −1 līdz 10 („kvalitāte“).<p>Kvalitāte „−1“ aptuveni atbilst vidēji "
+"45 kbps, „5“ — 160 kbps, bet „10“ — 400 kbps. Vairākums cilvēku, kas vēlas "
+"CD kvalitātei tuvu audio, kodē kvalitātē „5“ vai ar bezzudumu stereo — „6“. "
+"Kvalitāte „3“ ar apmēram 110 kbps iegūst datni ar mazāku izmēru un "
 "ievērojami labāku precizitāti nekā MP3 kompresijā ar bitu ātrumu 128 kbps. "
-"<p><em>Šis skaidrojums ir ņemts no www.vorbis.com BUJ.</em>"
+"<p><em>Šis skaidrojums ir balstīts uz www.vorbis.com BUJ.</em>"
 
 #: ../plugins/encoder/ogg/k3boggvorbisencoderconfigwidget.cpp:105
 #, kde-format
@@ -960,7 +961,7 @@ msgstr "(mērķētais VBR %1)"
 #: ../plugins/encoder/sox/base_k3bsoxencoderconfigwidget.ui:22
 #, kde-format
 msgid "Manual settings (used for all file types)"
-msgstr "Pašrocīgie iestatījumi (lietoti visiem datņu tipiem)"
+msgstr "Manuālie iestatījumi (lietoti visiem datņu tipiem)"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: ../plugins/encoder/sox/base_k3bsoxencoderconfigwidget.ui:49
@@ -1260,7 +1261,7 @@ msgid ""
 "special strings <em>%a</em> (Artist), <em>%n</em> (Track number), and <em>"
 "%t</em> (Title) are supported."
 msgstr ""
-"<qt>Šis norāda, kā datnes ir jāpārdēvē. Pašreiz tiek atbalstītas tikai "
+"<qt>Šeit norāda, kā datnes ir jāpārdēvē. Pašreiz tiek atbalstītas tikai "
 "speciālās virknes <em>%a</em> (izpildītājs), <em>%n</em> (celiņa numurs) un "
 "<em>%t</em> (nosaukums)."
 
@@ -1273,7 +1274,7 @@ msgstr "Pārdēvēt audio datnes"
 #: ../plugins/project/audiometainforenamer/k3baudiometainforenamerplugin.cpp:166
 #, kde-format
 msgid "Based on meta info"
-msgstr "Balstoties metadatos"
+msgstr "Balstoties uz metadatiem"
 
 #: ../plugins/project/audiometainforenamer/k3baudiometainforenamerplugin.cpp:186
 #, kde-format
@@ -1298,7 +1299,7 @@ msgstr "Pabeigts."
 #: ../plugins/project/audiometainforenamer/k3baudiometainforenamerplugin.cpp:383
 #, kde-format
 msgid "Rename audio files based on their meta info."
-msgstr "Pārdēvēt audio datnes, balstoties to metadatos."
+msgstr "Pārdēvēt audio datnes, balstoties uz to metadatiem."
 
 #: ../plugins/project/audioprojectcddb/k3baudioprojectcddbplugin.cpp:42
 #: ../plugins/project/audioprojectcddb/k3baudioprojectcddbplugin.cpp:68
@@ -1309,7 +1310,7 @@ msgstr "Vaicāt CDDB"
 #: ../plugins/project/audioprojectcddb/k3baudioprojectcddbplugin.cpp:43
 #, kde-format
 msgid "Query a CDDB entry for the current audio project."
-msgstr "Vaicāt pašreizējā audio projekta CDDB ierakstam."
+msgstr "Vaicāt CDDB ierakstu pašreizējam audio projektam."
 
 #: ../plugins/project/audioprojectcddb/k3baudioprojectcddbplugin.cpp:64
 #, kde-format
@@ -1355,7 +1356,7 @@ msgstr "Saglabā pašreizējo projektu"
 #: k3b.cpp:299
 #, kde-format
 msgid "Saves the current project to a new URL"
-msgstr "Saglabā pašreizējo projektu jaunā URL"
+msgstr "Saglabā pašreizējo projektu ar jaunu URL"
 
 #: k3b.cpp:302
 #, kde-format
@@ -1375,7 +1376,7 @@ msgstr "Aizver pašreizējo projektu"
 #: k3b.cpp:312
 #, kde-format
 msgid "Close All"
-msgstr "Aizvērt visu"
+msgstr "Aizvērt visus"
 
 #: k3b.cpp:313
 #, kde-format
@@ -1385,7 +1386,7 @@ msgstr "Aizver visus atvērtos projektus"
 #: k3b.cpp:319
 #, kde-format
 msgid "Quits the application"
-msgstr "Iziet no programmas"
+msgstr "Aizver lietotni"
 
 #: k3b.cpp:322
 #, kde-format
@@ -1500,7 +1501,7 @@ msgstr "Formatēt"
 #: k3b.cpp:395 k3bdevicemenu.cpp:76
 #, kde-format
 msgid "Open the rewritable disk formatting/erasing dialog"
-msgstr "Atver pārrakstāmā diska formatēšanas/dzēšanas lodziņu"
+msgstr "Atver pārrakstāmā diska formatēšanas/dzēšanas dialoglodziņu"
 
 #: k3b.cpp:400
 #, kde-format
@@ -1526,7 +1527,7 @@ msgstr "Kopēt"
 #: k3b.cpp:408 k3bdevicemenu.cpp:74
 #, kde-format
 msgid "Open the media copy dialog"
-msgstr "Atver nesēju kopēšanas dialogu"
+msgstr "Atver nesēju kopēšanas dialoglodziņu"
 
 #: k3b.cpp:413 k3bdevicemenu.cpp:70
 #, kde-format
@@ -1546,7 +1547,7 @@ msgstr "Kopēt video DVD..."
 #: k3b.cpp:420
 #, kde-format
 msgid "Transcode Video DVD titles"
-msgstr "Pārkodē video DVD ierakstus"
+msgstr "Pārkodē video DVD nosaukumus"
 
 #: k3b.cpp:425 k3bdevicemenu.cpp:72
 #, kde-format
@@ -1809,17 +1810,17 @@ msgid ""
 "and the spinning noise is intrusive.<p>Be aware that this has no influence "
 "on K3b since it will change the reading speed again when copying CDs or DVDs."
 msgstr ""
-"<p>Lūdzu, ievadiet vēlamo <b>%1</b> lasīšanas ātrumu. Šis ātrums tiks "
-"lietots pašreiz piemontētajam datu nesējam.<p>Tas ir īpaši noderīgi, lai "
-"samazinātu dziņa ātrumu, skatoties filmas, kuras tiek nolasītas tieši no tā, "
-"tādējādi samazinot traucējošo diska rotācijas troksni.<p>Ievērojiet, ka tam "
-"nav ietekmes uz „K3b“, jo tas pēc vajadzības nomainīs lasīšanas ātrumu, kad "
-"tiks kopēti CD vai DVD diski."
+"<p>Ievadiet vēlamo <b>%1</b> lasīšanas ātrumu. Šis ātrums tiks lietots "
+"pašreiz piemontētajam datu nesējam.<p>Tas ir īpaši noderīgi, lai samazinātu "
+"dziņa ātrumu, skatoties filmas, kuras tiek nolasītas tieši no tā, tādējādi "
+"samazinot traucējošo diska rotācijas troksni.<p>Ievērojiet, ka tam nav "
+"ietekmes uz „K3b“, jo tas pēc vajadzības nomainīs lasīšanas ātrumu, kad tiks "
+"kopēti CD vai DVD diski."
 
 #: k3bappdevicemanager.cpp:296
 #, kde-format
 msgid "Setting the read speed failed."
-msgstr "Lasīšanas ātruma iestatīšanas neizdevās."
+msgstr "Lasīšanas ātruma iestatīšana neizdevās."
 
 #: k3bapplication.cpp:138
 #, kde-format
@@ -1829,8 +1830,7 @@ msgstr "„K3b“ ir aizņemts"
 #: k3bapplication.cpp:139
 #, kde-format
 msgid "K3b is currently busy and cannot start any other operations."
-msgstr ""
-"„K3b“ pašreiz ir aizņemtā stāvoklī un nevar uzsākt jebkādas citas darbības."
+msgstr "„K3b“ pašlaik ir aizņemts un nevar sākt citas darbības."
 
 #: k3bburnprogressdialog.cpp:30
 #, kde-format
@@ -1896,13 +1896,13 @@ msgid ""
 msgstr ""
 "<p><b>Datu režīms</b><p>Datu celiņu var ierakstīt divos dažādos režīmos:</"
 "p><p><b>Automātiski</b><br>Ļauj „K3b“ izvēlēties piemērotāko datu režīmu.</"
-"p><p><b>Mode1</b><br>Šis ir <em>oriģinālais</em> rakstīšanas režīms, kas ir "
-"ieviests standartā <em>Yellow Book</em>. Tas ir vēlamais režīms, ierakstot "
-"„tīrus“ datu CD diskus.</p><p><b>Mode2</b><br>Jeb precīzāk, <em>XA Mode 2 "
-"Form1</em>, tomēr, tā kā citi režīmi tiek izmantoti reti, tas tiek dēvēts "
-"par <em>Mode2</em>.</p><p><b>Svarīgi:</b> Nejauciet dažādus režīmus vienā "
-"CD. Dažiem vecākiem dziņiem var rasties problēmas, nolasot 1. režīma "
-"daudzsesiju CD diskus."
+"p><p><b>1. režīms</b><br>Šis ir <em>oriģinālais</em> rakstīšanas režīms, kas "
+"ir ieviests standartā <em>Yellow Book</em>. Tas ir vēlamais režīms, "
+"ierakstot „tīrus“ datu CD diskus.</p><p><b>2. režīms</b><br>Jeb precīzāk, "
+"<em>XA Mode 2 Form1</em>, tomēr, tā kā citi režīmi tiek izmantoti reti, tas "
+"tiek dēvēts par <em>2. režīmu</em>.</p><p><b>Svarīgi:</b> Nejauciet dažādus "
+"režīmus vienā CD. Dažiem vecākiem dziņiem var rasties problēmas, nolasot 1. "
+"režīma daudzsesiju CD diskus."
 
 #: k3bdebuggingoutputdialog.cpp:36
 #, kde-format
@@ -1917,7 +1917,7 @@ msgstr "Saglabāt datnē"
 #: k3bdebuggingoutputdialog.cpp:50
 #, kde-format
 msgid "Copy to clipboard"
-msgstr "Kopēt uz starpliktuvi"
+msgstr "Kopēt starpliktuvē"
 
 #: k3bdebuggingoutputdialog.cpp:84 misc/k3bmediacopydialog.cpp:290
 #: misc/k3bmediacopydialog.cpp:299 projects/k3bdataburndialog.cpp:169
@@ -2096,7 +2096,7 @@ msgstr "Atribūti"
 #: k3bdiskinfoview.cpp:265
 #, kde-format
 msgid "First-Last Sector"
-msgstr "Pirmais un pēdējais sektors"
+msgstr "Pirmais–pēdējais sektors"
 
 #: k3bdiskinfoview.cpp:267 rip/k3baudioprojectconvertingdialog.cpp:118
 #: rip/k3baudiorippingdialog.cpp:134 rip/k3baudiotrackmodel.cpp:160
@@ -2411,7 +2411,7 @@ msgstr "Rādīt grāmatzīmes"
 #: k3binteractiondialog.cpp:70
 #, kde-format
 msgid "Load default settings"
-msgstr "Ielādēt noklusētos iestatījumus"
+msgstr "Ielādēt noklusējuma iestatījumus"
 
 #: k3binteractiondialog.cpp:71
 #, kde-format
@@ -2436,7 +2436,7 @@ msgstr "Sākt uzdevumu"
 #: k3binteractiondialog.cpp:189
 #, kde-format
 msgid "Load default or saved settings"
-msgstr "Ielādēt noklusētos vai saglabātos iestatījumus"
+msgstr "Ielādēt noklusējuma vai saglabātos iestatījumus"
 
 #: k3binteractiondialog.cpp:190
 #, kde-format
@@ -2449,7 +2449,7 @@ msgid ""
 "<p>Load a set of settings either from the default K3b settings, settings "
 "saved before, or the last used ones."
 msgstr ""
-"<p>Ielādēt iestatījumu kopu vai nu no noklusētajiem „K3b“ iestatījumiem, "
+"<p>Ielādēt iestatījumu kopu vai nu no „K3b“ noklusējuma iestatījumiem, "
 "iepriekš saglabātajiem iestatījumiem vai arī pēdējiem izmantotajiem."
 
 #: k3binteractiondialog.cpp:196
@@ -2459,9 +2459,9 @@ msgid ""
 "loaded with the <em>Load saved settings</em> button.<p><b>The K3b defaults "
 "are not overwritten by this.</b>"
 msgstr ""
-"<p>Saglabā pašreizējos darbību lodziņa iestatījumus.<p>Šos iestatījumus "
-"varat ielādēt ar pogu <em>Ielādēt saglabātos iestatījumus</em>. Šādā "
-"gadījumā „K3b“ nepārrakstīs noklusētos iestatījumus.<p>"
+"<p>Saglabā pašreizējos darbību dialoglodziņa iestatījumus.<p>Šos "
+"iestatījumus varat ielādēt ar pogu <em>Ielādēt saglabātos iestatījumus</em>."
+"<p><b>„K3b“ noklusējuma iestatījumi ar šo netiek pārrakstīti.</b>"
 
 #: k3bjobprogressdialog.cpp:208
 #, kde-format
@@ -2589,8 +2589,7 @@ msgstr "www"
 msgid ""
 "<p>Do you really want K3b to kill the following processes: <em>%1</em>?</p>"
 msgstr ""
-"<p>Vai tiešām vēlaties, lai „K3b“ nogalina sekojošus procesus: <em>%1</em>?</"
-"p>"
+"<p>Vai tiešām vēlaties, lai „K3b“ nogalina šos procesus: <em>%1</em>?</p>"
 
 #: k3blsofwrapperdialog.cpp:106
 #, kde-format
@@ -2610,7 +2609,7 @@ msgstr "Datu nesēja izvēle"
 #: k3bmediaselectiondialog.cpp:30
 #, kde-format
 msgid "Please select a medium:"
-msgstr "Lūdzu, izvēlieties datu nesēju:"
+msgstr "Izvēlieties datu nesēju:"
 
 #: k3bmediumdelegate.cpp:134
 #, kde-format
@@ -2687,9 +2686,9 @@ msgstr "Nav informācijas"
 #, kde-format
 msgid "One file in %2"
 msgid_plural "%1 files in %2"
-msgstr[0] "%1 datne %2"
-msgstr[1] "%1 datnes %2"
-msgstr[2] "%1 datņu %2"
+msgstr[0] "%1 datne, %2"
+msgstr[1] "%1 datnes, %2"
+msgstr[2] "%1 datņu, %2"
 
 #: k3bstatusbarmanager.cpp:157
 #, kde-format
@@ -2805,7 +2804,7 @@ msgstr ""
 #: k3bsystemproblemdialog.cpp:304
 #, kde-format
 msgid "Insufficient permissions for %1 executable: %2"
-msgstr "Nepietiekamas atļaujas „%1“ izpildei: %2"
+msgstr "Nepietiekamas atļaujas izpildāmajai datnei „%1“: %2"
 
 #: k3bsystemproblemdialog.cpp:202 k3bsystemproblemdialog.cpp:209
 #, kde-format
@@ -2820,9 +2819,9 @@ msgid ""
 "Permissions. If K3b's default value is set make sure you are member of "
 "\"%1\" group."
 msgstr ""
-"Pārbaudiet atļaujas, ejot uz Iestatījumi —> Konfigurēt „K3b“... —> "
-"Programmas —> Atļaujas. Ja „K3b“ noklusējuma vērtība ir noteikta, "
-"pārliecinieties, ka esat daļa no „%1“ grupas."
+"Pārbaudiet atļaujas: „Iestatījumi“ -> „Konfigurēt K3b...“ -> „Programmas“ -> "
+"„Atļaujas“. Ja iestatīta „K3b“ noklusējuma vērtība, pārliecinieties, ka esat "
+"grupā „%1“."
 
 #: k3bsystemproblemdialog.cpp:208 k3bsystemproblemdialog.cpp:270
 #: k3bsystemproblemdialog.cpp:292 k3bsystemproblemdialog.cpp:314
@@ -2861,7 +2860,8 @@ msgstr "Instalējiet jaunāku „cdrtools“ versiju."
 #, kde-format
 msgid "%1 will be run with root privileges on kernel >= 2.6.8"
 msgstr ""
-"Ja kodola versija >= 2.6.8, „%1“ palaidīs ar saknes lietotāja privilēģijām"
+"Ja kodola versija ir >= 2.6.8, „%1“ tiks palaists ar saknes lietotāja "
+"privilēģijām"
 
 #: k3bsystemproblemdialog.cpp:237
 #, kde-format
@@ -2869,14 +2869,14 @@ msgid ""
 "Since Linux kernel 2.6.8 %1 will not work when run suid root for security "
 "reasons anymore."
 msgstr ""
-"Kopš „Linux“ kodola 2.6.8 „%1“ vairs nedarbosies, kad tiek palaists ar „suid "
-"root“ — drošības iemeslu dēļ."
+"Kopš „Linux“ kodola 2.6.8 „%1“ drošības apsvērumu dēļ vairs nedarbojas, ja "
+"tiek palaists ar „suid root“."
 
 #: k3bsystemproblemdialog.cpp:240 k3bsystemproblemdialog.cpp:254
 #: k3bsystemproblemdialog.cpp:284
 #, kde-format
 msgid "Click \"Configure K3b...\" to solve this problem."
-msgstr "Noklikšķiniet uz „Konfigurēt „K3b“...“, lai risinātu šo problēmu."
+msgstr "Lai atrisinātu šo problēmu, noklikšķiniet uz „Konfigurēt K3b...“."
 
 #: k3bsystemproblemdialog.cpp:247 k3bsystemproblemdialog.cpp:280
 #, kde-format
@@ -2901,7 +2901,7 @@ msgstr ""
 #: k3bsystemproblemdialog.cpp:263 k3bsystemproblemdialog.cpp:271
 #, kde-format
 msgid "K3b uses cdrdao to actually write CDs."
-msgstr "„K3b“ CD disku ierakstīšanai izmanto cdrdao."
+msgstr "„K3b“ CD disku ierakstīšanai izmanto „cdrdao“."
 
 #: k3bsystemproblemdialog.cpp:272
 #, kde-format
@@ -2929,7 +2929,7 @@ msgstr ""
 #: k3bsystemproblemdialog.cpp:295
 #, kde-format
 msgid "Consider to install the libburn and cdrskin packages."
-msgstr "Apsveriet ieinstalēt „libburn“ un „scrskin“ pakotnes."
+msgstr "Apsveriet iespēju instalēt „libburn“ un „cdrskin“ pakotnes."
 
 #: k3bsystemproblemdialog.cpp:305 k3bsystemproblemdialog.cpp:315
 #, kde-format
@@ -2938,8 +2938,7 @@ msgid ""
 "able to write DVDs. Make sure to install at least version 5.10."
 msgstr ""
 "„K3b“ izmanto „growisofs“, lai ierakstītu DVD diskus. Bez šīs programmas jūs "
-"nevarēsiet ierakstīt DVD. Pārliecinieties, ka instalējiet vismaz versiju "
-"5.10."
+"nevarēsiet ierakstīt DVD. Pārliecinieties, ka instalējat vismaz versiju 5.10."
 
 #: k3bsystemproblemdialog.cpp:318 k3bsystemproblemdialog.cpp:361
 #, kde-format
@@ -2998,7 +2997,7 @@ msgstr ""
 #: k3bsystemproblemdialog.cpp:397
 #, kde-format
 msgid "Device %1 - %2 is automounted."
-msgstr "Ierīce %1 — %2 ir automontēta."
+msgstr "Ierīce %1 — %2 ir automātiski piemontēta."
 
 #: k3bsystemproblemdialog.cpp:399
 #, kde-format
@@ -3018,7 +3017,7 @@ msgid ""
 "use a user-space mounting solution like pmount or ivman."
 msgstr ""
 "Aizstājiet automontēšanas ierakstus datnē „/etc/fstab“ ar tradicionālajiem "
-"vai arī izmantojiet lietotāja režīma montēšanas risinājumus, piemērs, "
+"vai arī izmantojiet lietotāja režīma montēšanas risinājumus, piemēram, "
 "„pmount“ vai „ivman“."
 
 #: k3bsystemproblemdialog.cpp:412
@@ -3043,8 +3042,8 @@ msgid ""
 "still enable DMA on ide-scsi emulated drives."
 msgstr ""
 "Labākais un ieteicamais risinājums ir ieslēgt „ide-scsi“ (SCSI emulāciju) "
-"visām ierīcēm. Šādā gadījumā jums nebūs nekādu problēmu. Ievērojiet, ka jums "
-"joprojām varētu būt jāieslēdz DMA visiem „ide-scsi“ emulētiem dziņiem."
+"visām ierīcēm. Šādā gadījumā jums nebūs nekādu problēmu. Ievērojiet, ka DMA "
+"joprojām var ieslēgt „ide-scsi“ emulētajiem dziņiem."
 
 #: k3bsystemproblemdialog.cpp:433 k3bsystemproblemdialog.cpp:452
 #, kde-format
@@ -3070,8 +3069,8 @@ msgid ""
 "install (or select as the default) a more recent version of %1."
 msgstr ""
 "Labākais un ieteicamais risinājums ir izmantot „ide-scsi“ (SCSI emulācija) "
-"visām ierakstītājierīcēm: šādā gadījumā jums nebūs nekādu problēmu Vai arī "
-"varat instalēt (vai izvēlēties kā noklusēto) jaunāku „%1“ versiju."
+"visām ierakstītājierīcēm: šādā gadījumā jums nebūs nekādu problēmu. Vai arī "
+"varat instalēt (vai izvēlēties kā noklusējumu) jaunāku „%1“ versiju."
 
 #: k3bsystemproblemdialog.cpp:461
 #, kde-format
@@ -3097,7 +3096,7 @@ msgstr "Instalējiet jaunāku „growisofs“ versiju."
 #: k3bsystemproblemdialog.cpp:491
 #, kde-format
 msgid "No write access to device %1"
-msgstr "Nav rakstīšanas pieejas ierīcei „%1“"
+msgstr "Nav rakstīšanas piekļuves ierīcei „%1“"
 
 #: k3bsystemproblemdialog.cpp:492
 #, kde-format
@@ -3114,14 +3113,14 @@ msgid ""
 "Make sure you have write access to %1. In case you are not using devfs or "
 "udev click \"Modify Permissions...\" and setup permissions by hand."
 msgstr ""
-"Pārliecinieties, ka jums ir rakstīšanas atļauja ierīcei „%1“. Gadījumā, ja "
+"Pārliecinieties, ka jums ir rakstīšanas atļauja ierīcei „%1“. Ja "
 "neizmantojat „devfs“ vai „udev“, noklikšķiniet uz „Mainīt atļaujas...“ un "
-"iestatiet atļaujas pašrocīgi."
+"iestatiet atļaujas manuāli."
 
 #: k3bsystemproblemdialog.cpp:500
 #, kde-format
 msgid "DMA disabled on device %1 - %2"
-msgstr "DMA atslēgts ierīcei %1 — %2"
+msgstr "DMA ir izslēgts ierīcei %1 — %2"
 
 #: k3bsystemproblemdialog.cpp:501
 #, kde-format
@@ -3137,9 +3136,7 @@ msgstr ""
 #: k3bsystemproblemdialog.cpp:504
 #, kde-format
 msgid "Enable DMA temporarily as root with 'hdparm -d 1 %1'."
-msgstr ""
-"Ieslēgt DMA īslaicīgi varat kā lietotājs saknes lietotājs ar „hdparm -d 1 "
-"%1“."
+msgstr "Īslaicīgi ieslēdziet DMA kā saknes lietotājs ar „hdparm -d 1 %1“."
 
 #: k3bsystemproblemdialog.cpp:519
 #, kde-format
@@ -3154,9 +3151,8 @@ msgid ""
 "these parameters are really wanted and will not be part of some bug report."
 msgstr ""
 "Dažkārt papildus „K3b“ ģenerētajiem parametriem var rasties nepieciešamība "
-"norādīt lietotāja parametrus. Šis gluži vienkārši ir brīdinājums, lai "
-"pārliecinātos, ka šie parametri tiešām ir vēlami un neparādīsies kļūdu "
-"ziņojumā.nebūs neviena kļūdu ziņojuma sastāvā."
+"norādīt lietotāja parametrus. Šis ir tikai brīdinājums, lai pārliecinātos, "
+"ka šie parametri tiešām ir vēlami un neparādīsies kļūdu ziņojumā."
 
 #: k3bsystemproblemdialog.cpp:523
 #, kde-format
@@ -3180,8 +3176,8 @@ msgid ""
 "not include MP3 support for legal reasons."
 msgstr ""
 "„K3b“ neizdevās ielādēt vai atrast MP3 dekodētāja spraudni. Tas nozīmē, ka "
-"jūs nevarēsiet izveidot Audio CD diskus no MP3 datnēm. Daudzi „Linux“ "
-"distributīvi neiekļauj MP3 atbalstu legalitātes iemeslu dēļ."
+"jūs nevarēsiet izveidot audio CD diskus no MP3 datnēm. Daudzi „Linux“ "
+"distributīvi juridisku iemeslu dēļ neiekļauj MP3 atbalstu."
 
 #: k3bsystemproblemdialog.cpp:549
 #, kde-format
@@ -3221,8 +3217,8 @@ msgid ""
 "are set. Normally the distribution setup tools take care of this."
 msgstr ""
 "Lai pareizi iestatītu lokāles rakstzīmju kopu, pārliecinieties, ka ir "
-"iestatīti vides mainīgie LC_*. Parasti par to parūpējas distribūciju "
-"uzstādīšanas rīki."
+"iestatīti vides mainīgie LC_*. Parasti par to parūpējas distributīva "
+"iestatīšanas rīki."
 
 #: k3bsystemproblemdialog.cpp:582
 #, kde-format
@@ -3235,8 +3231,8 @@ msgid ""
 "It is not recommended to run K3b under the root user account. This "
 "introduces unnecessary security risks."
 msgstr ""
-"Nav ieteicams palaist „K3b“ no saknes lietotāja konta. Tas palielina "
-"nevajadzīgus drošības riskus."
+"Nav ieteicams palaist „K3b“ no saknes lietotāja konta. Tas rada nevajadzīgus "
+"drošības riskus."
 
 #: k3bsystemproblemdialog.cpp:585
 #, kde-format
@@ -3244,13 +3240,13 @@ msgid ""
 "Run K3b from a proper user account and setup the device and external tool "
 "permissions appropriately."
 msgstr ""
-"Palaidiet „K3b“ no atbilstoša lietotāja konta un uzstādiet piemērotas "
+"Palaidiet „K3b“ no atbilstoša lietotāja konta un iestatiet piemērotas "
 "atļaujas ierīcēm un ārējām programmām."
 
 #: k3bsystemproblemdialog.cpp:587
 #, kde-format
 msgid "The latter can be done via \"Configure K3b...\"."
-msgstr "Pēdējais var tikt paveikts ar „Konfigurēt „K3b“...“."
+msgstr "To var izdarīt ar „Konfigurēt K3b...“."
 
 #: k3bsystemproblemdialog.cpp:617
 #, kde-format
@@ -3280,7 +3276,7 @@ msgid ""
 "space."
 msgstr ""
 "<p>Šī ir mape, kurā „K3b“ saglabās <em>tēlu datnes</em>. <p>Pārliecinieties, "
-"ka tā atrodas uz diska nodalījuma ar pietiekami daudz brīvas vietas."
+"ka tā atrodas diska nodalījumā ar pietiekami daudz brīvas vietas."
 
 #: k3btempdirselectionwidget.cpp:180
 #, kde-format
@@ -3384,7 +3380,7 @@ msgstr "Ātrums:"
 #: k3bwriterselectionwidget.cpp:127
 #, kde-format
 msgid "Writing app:"
-msgstr "Rakstīšanas programma:"
+msgstr "Rakstīšanas lietotne:"
 
 #: k3bwriterselectionwidget.cpp:159
 #, kde-format
@@ -3399,7 +3395,7 @@ msgstr "Ātrums, kādā rakstīt datu nesējā"
 #: k3bwriterselectionwidget.cpp:161
 #, kde-format
 msgid "The external application to actually burn the medium"
-msgstr "Ārējā programma, kas veic ierakstīšanu datu nesējā"
+msgstr "Ārējā lietotne, kas veic ierakstīšanu datu nesējā"
 
 #: k3bwriterselectionwidget.cpp:163
 #, kde-format
@@ -3422,14 +3418,14 @@ msgid ""
 "for DVD, and 4496 KB/s for Blu-ray.</p><p><b>Caution:</b> Make sure your "
 "system is able to send the data fast enough to prevent buffer underruns."
 msgstr ""
-"<p>Izvēlieties ātrumu, kādā vēlaties ierakstīt.<p><b>Automātiski</"
-"b><br>Programma izvēlēsies maksimālo iespējamo ierakstīšanas ātrumu "
-"lietotajam datu nesējam. Šī ir ieteicamā izvēle vairākumam datu nesēju.</"
-"p><p><b>Ignorēt</b> (tikai DVD)<br>Šis ātruma izvēli atstās ierakstīšanas "
-"ierīcei. Lietojiet, ja „K3b“ nevar iestatīt rakstīšanas ātrumu.<p>1x atbilst "
-"175 KB/s CD, 1385 KB/s DVD un 4496 KB/s Blu-ray diskiem.</p><p><b>Uzmanību:</"
-"b> Pārliecinieties, ka jūsu sistēma ir spējīga nosūtīt datus pietiekami "
-"ātri, lai novērstu bufera iztukšošanos."
+"<p>Izvēlieties ātrumu, kādā vēlaties ierakstīt.<p><b>Automātiski</b><br>Tiks "
+"izvēlēts maksimālais iespējamais ierakstīšanas ātrums lietotajam datu "
+"nesējam. Šī ir ieteicamā izvēle vairākumam datu nesēju.</p><p><b>Ignorēt</b> "
+"(tikai DVD)<br>Ātruma izvēle tiks atstāta ierakstīšanas ierīcei. Lietojiet, "
+"ja „K3b“ nevar iestatīt rakstīšanas ātrumu.<p>1x atbilst 175 KB/s CD, 1385 "
+"KB/s DVD un 4496 KB/s Blu-ray diskiem.</p><p><b>Uzmanību:</b> "
+"Pārliecinieties, ka jūsu sistēma ir spējīga nosūtīt datus pietiekami ātri, "
+"lai novērstu bufera iztukšošanos."
 
 #: k3bwriterselectionwidget.cpp:177
 #, kde-format
@@ -3442,9 +3438,9 @@ msgid ""
 msgstr ""
 "<p>„K3b“ izmanto komandrindas rīkus „cdrecord“, „growisofs“ un „cdrdao“, lai "
 "ierakstītu CD vai DVD.<p>Parasti „K3b“ automātiski izvēlas piemērotāko "
-"programmu katram uzdevumam, bet dažos gadījumos viena no programmām var "
-"nedarboties ar kādu rakstītāju. Šādā gadījumā varat izvēlēties programmu "
-"pašrocīgi."
+"lietotni katram uzdevumam, bet dažos gadījumos viena no lietotnēm var "
+"nedarboties ar kādu rakstītāju. Šādā gadījumā varat izvēlēties lietotni "
+"manuāli."
 
 #: k3bwriterselectionwidget.cpp:262 projects/k3bdataurladdingdialog.cpp:394
 #: projects/k3bdataurladdingdialog.cpp:633
@@ -3460,8 +3456,7 @@ msgstr "Vairāk..."
 #: k3bwriterselectionwidget.cpp:596
 #, kde-format
 msgid "Please enter the speed that K3b should use for burning (Example: 16x)."
-msgstr ""
-"Ievadiet ātrumu, ko „K3b“ vajadzētu lietot ierakstīšanai (piemērs: 16x)."
+msgstr "Ievadiet ātrumu, kas „K3b“ jāizmanto ierakstīšanai (piemēram: 16x)."
 
 #: k3bwriterselectionwidget.cpp:599
 #, kde-format
@@ -3471,7 +3466,7 @@ msgid ""
 "medium.<p>Please enter the writing speed here and K3b will remember it for "
 "future sessions (Example: 16x)."
 msgstr ""
-"<p>„K3b“ nav spējīgs perfekti precīzi noteikt optiskā rakstītāja maksimālo "
+"<p>„K3b“ nav spējīgs precīzi noteikt optiskā rakstītāja maksimālo "
 "ierakstīšanas ātrumu. Ziņotais ierakstīšanas ātrums vienmēr ir atkarīgs no "
 "ievietotā datu nesēja.<p>Šeit ievadiet rakstīšanas ātrumu — „K3b“ to "
 "atcerēsies nākamajām sesijām (piemēram, 16x)."
@@ -3479,7 +3474,7 @@ msgstr ""
 #: k3bwriterselectionwidget.cpp:620
 #, kde-format
 msgid "Set writing speed manually"
-msgstr "Pašrocīgi iestatīt rakstīšanas ātrumu"
+msgstr "Iestatīt rakstīšanas ātrumu manuāli"
 
 #: k3bwritingmodewidget.cpp:17
 #, kde-format
@@ -3520,7 +3515,7 @@ msgid ""
 "instead of the writer device.<br>Try this if your CD writer fails to write "
 "in DAO and TAO."
 msgstr ""
-"RAW rakstīšanas režīms. Kļūdu labošanas datus izveido programmatūra nevis "
+"RAW rakstīšanas režīms. Kļūdu labošanas datus izveido programmatūra, nevis "
 "rakstīšanas ierīce.<br>Mēģiniet šo, ja jūsu CD rakstītājs nespēj ierakstīt "
 "DAO un TAO režīmā."
 
@@ -3530,7 +3525,7 @@ msgid ""
 "Incremental sequential is the default writing mode for DVD-R(W). It allows "
 "multisession DVD-R(W)s. It only applies to DVD-R(W)."
 msgstr ""
-"Pakāpeniskais sekvenciālais ir noklusētais rakstīšanas režīms DVD-R(W) "
+"Pakāpeniskais sekvenciālais ir noklusējuma rakstīšanas režīms DVD-R(W) "
 "diskiem. Tas pieļauj daudzsesiju DVD-R(W). Attiecas tikai uz DVD-R(W)."
 
 #: k3bwritingmodewidget.cpp:38
@@ -3614,7 +3609,7 @@ msgid ""
 "features an advanced user might need."
 msgstr ""
 "<p>„K3b“ ir daudzu iespēju CD/DVD/Blu-ray ierakstīšanas un kopēšanas "
-"programma.<br/>Tā atbalsta dažādus projektu tipus, kā arī optisko nesēju "
+"lietotne.<br/>Tā atbalsta dažādus projektu tipus, kā arī optisko nesēju "
 "kopēšanu, dažādu tipu tēlu ierakstīšanu un audio, video kompaktdisku un "
 "video DVD disku kopēšanu.<br/>Tās ērtā saskarne ir mērķēta uz visām "
 "lietotāju auditorijām, mēģinot būt pēc iespējas vienkārša iesācējiem, bet "
@@ -3679,7 +3674,7 @@ msgstr "Montel Laurent"
 #: main.cpp:41
 #, kde-format
 msgid "Initial port to KDE Platform 4"
-msgstr "Sākotnējā pārnešana uz KDE4 platformu"
+msgstr "Sākotnējā pārnešana uz KDE 4 platformu"
 
 #: main.cpp:42
 #, kde-format
@@ -3729,7 +3724,7 @@ msgstr "Christoph Thielecke"
 #: main.cpp:52
 #, kde-format
 msgid "For extensive testing and the first German translation."
-msgstr "Par padziļināti testēšanu un pirmo vācu tulkojumu."
+msgstr "Par plašo testēšanu un pirmo vācu tulkojumu."
 
 #: main.cpp:54
 #, kde-format
@@ -3918,12 +3913,12 @@ msgstr "Izveidot jaunu video DVD projektu un pievienot visas dotās datnes"
 #: main.cpp:109
 #, kde-format
 msgid "Open the project burn dialog for the current project"
-msgstr "Atvērt projekta ierakstīšanas lodziņu pašreizējam projektam"
+msgstr "Atvērt projekta ierakstīšanas dialoglodziņu pašreizējam projektam"
 
 #: main.cpp:110
 #, kde-format
 msgid "Open the copy dialog, optionally specify the source device"
-msgstr "Atvērt kopēšanas lodziņu, norādīt izejas ierīci (neobligāti)"
+msgstr "Atvērt kopēšanas dialoglodziņu; pēc izvēles norādīt avota ierīci"
 
 #: main.cpp:111
 #, kde-format
@@ -3943,7 +3938,7 @@ msgstr "Digitāli izvilkt audio celiņus (+kodēšana)"
 #: main.cpp:114
 #, kde-format
 msgid "Rip Video DVD Titles (+transcoding)"
-msgstr "Kopēt video DVD ierakstus (+pārkodēšana)"
+msgstr "Kopēt video DVD nosaukumus (+pārkodēšana)"
 
 #: main.cpp:115
 #, kde-format
@@ -3991,7 +3986,7 @@ msgstr "Datnes izmērs:"
 #: misc/k3bimagewritingdialog.cpp:178
 #, kde-format
 msgid "%1 (different than declared volume size)"
-msgstr "%1 (atšķirīgs no deklarētā sējuma izmēra)"
+msgstr "%1 (atšķiras no deklarētā sējuma izmēra)"
 
 #: misc/k3bimagewritingdialog.cpp:245 misc/k3bimagewritingdialog.cpp:468
 #, kde-format
@@ -4151,10 +4146,10 @@ msgstr ""
 "b><br/>Audio „cue“ tēli ir īpašs „cue/bin“ tēla veids, kas satur audio CD "
 "tēlu. Īstos audio datus var kodēt, izmantojot jebkuru audio formātu, ko "
 "atbalsta „K3b“. Audio „cue“ datnes var arī importēt „K3b“ audio projektos, "
-"kas ļauj mainīt celiņu kārtību un tos pievienot vai izņemt.<p><b>„Cdrecord“ "
+"kas ļauj mainīt celiņu secību un tos pievienot vai izņemt.<p><b>„Cdrecord“ "
 "klona tēli</b><br/>„K3b“ izveido „cdrecord“ klona tēlu no vienas sesijas "
-"kompaktdiska, kad to kopē klona režīmā. Šos tēlus var izmantot daudzas "
-"reizes.<p><b>„Cdrdao“ TOC datnes</b><br/>„K3b“ atbalsta „cdrdao“ formāta, "
+"kompaktdiska, kad to kopē klona režīmā. Šos tēlus šeit var izmantot "
+"atkārtoti.<p><b>„Cdrdao“ TOC datnes</b><br/>„K3b“ atbalsta „cdrdao“ formāta, "
 "„toc“ datņu, ierakstīšanu."
 
 #: misc/k3bimagewritingdialog.cpp:706
@@ -4176,8 +4171,7 @@ msgstr "Brīdinājums"
 #: misc/k3bimagewritingdialog.cpp:866
 #, kde-format
 msgid "Type of image file is not recognizable. Do you want to burn it anyway?"
-msgstr ""
-"Diska tēla datnes tips nav atpazīts. Vai vēlaties to tik un tā rakstīt?"
+msgstr "Diska tēla datnes tips nav atpazīts. Vai tomēr to ierakstīt?"
 
 #: misc/k3bimagewritingdialog.cpp:867
 #, kde-format
@@ -4222,7 +4216,7 @@ msgstr "Aprēķināšana neizdevās"
 #: misc/k3bimagewritingdialog.cpp:1085
 #, kde-format
 msgid "Copy checksum to clipboard"
-msgstr "Kopēt kontrolsummu uz starpliktuvi"
+msgstr "Kopēt kontrolsummu starpliktuvē"
 
 #: misc/k3bimagewritingdialog.cpp:1086
 #, kde-format
@@ -4237,7 +4231,7 @@ msgstr "MD5 kontrolsummas pārbaude"
 #: misc/k3bimagewritingdialog.cpp:1094
 #, kde-format
 msgid "Please insert the MD5 Sum to compare:"
-msgstr "Lūdzu, ievietojiet MD5 kontrolsummu, ar ko salīdzināt:"
+msgstr "Ievadiet MD5 kontrolsummu, ar ko salīdzināt:"
 
 #: misc/k3bimagewritingdialog.cpp:1100
 #, kde-format
@@ -4359,9 +4353,9 @@ msgid ""
 "Disable it if your CD drive has problems with reading CD-Text or you want to "
 "stick to CDDB info."
 msgstr ""
-"<p>Ja šī opcija ir atzīmēta, „K3b“ izejas diskā meklēs “CD-Text“. Atslēdziet "
-"to, ja jūsu diskdzinim rodas problēmas, nolasot „CD-Text“ vai arī, ja "
-"vēlaties izmantot CDDB informāciju."
+"<p>Ja šī opcija ir atzīmēta, „K3b“ izejas diskā meklēs „CD-Text“. Atslēdziet "
+"to, ja jūsu diskdzinim rodas problēmas nolasīt „CD-Text“ vai arī ja vēlaties "
+"izmantot CDDB informāciju."
 
 #: misc/k3bmediacopydialog.cpp:216
 #, kde-format
@@ -4383,7 +4377,7 @@ msgstr ""
 "<p>Šis ir parastais kopēšanas režīms DVD, „Blu-ray“ un vairākumam CD nesēju "
 "tipiem. Tas ļauj kopēt audio kompaktdiskus, daudzu un vienas sesijas datu "
 "nesējus un „Enhanced Audio CD“ (audio kompaktdisks, kas satur papildu datu "
-"sesiju). <p>Video CD diskiem, izmantojiet CD klonēšanas režīmu."
+"sesiju). <p>Video CD diskiem izmantojiet CD klonēšanas režīmu."
 
 #: misc/k3bmediacopydialog.cpp:226
 #, kde-format
@@ -4393,9 +4387,9 @@ msgid ""
 "used to copy Video CDs or CDs which contain erroneous sectors.<p><b>Caution:"
 "</b> Only single session CDs can be cloned."
 msgstr ""
-"<p>CD klonēšanas režīmā „K3b“ veic CD „jēlo“ kopēšanu. Tas nozīmē, ka tas "
-"kompaktdisku kopē bitu pa bitam, neskatoties uz no saturu. To var izmantot, "
-"lai kopētu video diskus, vai arī diskus, kuri satur kļūdainus sektorus."
+"<p>CD klonēšanas režīmā „K3b“ veic CD „jēlo“ kopēšanu. Tas nozīmē, ka saturs "
+"netiek ņemts vērā — kompaktdisks tiek vienkārši kopēts bitu pa bitam. To var "
+"izmantot, lai kopētu video CD vai arī diskus, kuri satur kļūdainus sektorus."
 "<p><b>Uzmanību:</b> klonēšanu var veikt tikai ar vienas sesijas "
 "kompaktdiskiem."
 
@@ -4404,7 +4398,8 @@ msgstr ""
 msgid ""
 "There does not seem to be enough free space in the temporary folder. Write "
 "anyway?"
-msgstr "Pagaidu mapē nav pietiekami daudz brīvas vietas. Vai tomēr rakstīt?"
+msgstr ""
+"Šķiet, ka pagaidu mapē nav pietiekami daudz brīvas vietas. Vai tomēr rakstīt?"
 
 #: misc/k3bmediacopydialog.cpp:543
 #, kde-format
@@ -4464,13 +4459,13 @@ msgid ""
 "just needs to be overwritten. The same applies to DVD-RW in restricted "
 "overwrite mode."
 msgstr ""
-"<p>Ja ir atzīmēta šī opcija, „K3b“ formatēs DVD-RW pat, ja tie ir tukši. Tā "
-"var tikt izmantota arī, lai piespiestu „K3b“ formatēt DVD+RW, BD-RE vai DVD-"
-"RW ierobežotās pārrakstīšanas režīmā.<p><b>Uzmanību:</b> nav ieteicams DVD "
-"formatēt bieži, jo tie jau pēc 10—20 formatēšanas reizēm var kļūt nederīgi. "
-"<p>DVD+RW un BD-RE nesējus jāformatē tikai vienreiz. Pēc tam tos tikai "
-"jāpārraksta. Tas pats attiecas arī uz DVD-RW ierobežotās pārrakstīšanas "
-"režīmā."
+"<p>Ja ir atzīmēta šī opcija, „K3b“ formatēs DVD-RW pat tad, ja tas ir tukšs. "
+"Tā var tikt izmantota arī, lai piespiestu „K3b“ formatēt DVD+RW, BD-RE vai "
+"DVD-RW ierobežotās pārrakstīšanas režīmā.<p><b>Uzmanību:</b> nav ieteicams "
+"DVD formatēt bieži, jo tie jau pēc 10—20 formatēšanas reizēm var kļūt "
+"nederīgi. <p>DVD+RW un BD-RE nesēji jāformatē tikai vienreiz. Pēc tam tie "
+"tikai jāpārraksta. Tas pats attiecas arī uz DVD-RW ierobežotās "
+"pārrakstīšanas režīmā."
 
 #: misc/k3bmediaformattingdialog.cpp:91
 #, kde-format
@@ -4514,7 +4509,7 @@ msgstr "Izejot j&autāt, vai saglabāt projektus"
 #: option/base_k3bmiscoptiontab.ui:38
 #, kde-format
 msgid "Default Temporary Directory:"
-msgstr "Noklusētā pagaidu mape:"
+msgstr "Noklusējuma pagaidu mape:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, m_editTempDir)
 #: option/base_k3bmiscoptiontab.ui:48
@@ -4530,9 +4525,9 @@ msgid ""
 "temporary files such as iso images or decoded audio files.<p>Be aware that "
 "the temporary directory may also be changed in every project burn dialog."
 msgstr ""
-"<p>Šī ir noklusētā pagaidu mape. Tā ir vieta, kurā „K3b“ glabās pagaidu "
-"datnes, tādus kā „iso“ tēli vai dekodētās audio datnes.<p>Ievērojiet, ka "
-"pagaidu mapi var izmainīt arī katrā projekta ierakstīšanas lodziņā."
+"<p>Šī ir noklusējuma pagaidu mape. Tā ir vieta, kurā „K3b“ glabās pagaidu "
+"datnes, piemēram, „iso“ tēli vai dekodētās audio datnes.<p>Ievērojiet, ka "
+"pagaidu mapi var izmainīt arī katrā projekta ierakstīšanas dialoglodziņā."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox3)
 #: option/base_k3bmiscoptiontab.ui:63
@@ -4599,7 +4594,7 @@ msgid ""
 "<p>If this option is checked K3b will hide the main window while displaying "
 "the progress dialog."
 msgstr ""
-"<p>Ja ir atzīmēta šī opcija, „K3b“ progresa lodziņa attēlošanas laikā "
+"<p>Ja ir atzīmēta šī opcija, „K3b“ progresa dialoglodziņa attēlošanas laikā "
 "paslēps galveno logu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkHideMainWindowWhileWriting)
@@ -4624,7 +4619,7 @@ msgstr "Rādīt sākuma ekrānu"
 #: option/base_k3bmiscoptiontab.ui:124
 #, kde-format
 msgid "Do not close action dialogs after finishing the process"
-msgstr "Neaizvērt darbību lodziņus pēc procesa pabeigšanas"
+msgstr "Neaizvērt darbību dialoglodziņus pēc procesa pabeigšanas"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_checkKeepDialogsOpen)
 #: option/base_k3bmiscoptiontab.ui:127
@@ -4634,27 +4629,27 @@ msgid ""
 "CD Copy dialog after the process has been finished. It will be kept open to "
 "start a new process, for instance, copying another CD."
 msgstr ""
-"<p>Ja ir atzīmēta šī opcija, „K3b“ neaizvērs darbību lodziņus (piemēram, CD "
-"kopēšanas lodziņu) pēc ieraksta procesa pabeigšanas. Tas tiks atstāts "
-"atvērts, lai varētu sākt jaunu procesu, piemēram, kopēt citu CD."
+"<p>Ja ir atzīmēta šī opcija, „K3b“ neaizvērs darbību dialoglodziņus "
+"(piemēram, CD kopēšanas dialoglodziņu) pēc ieraksta procesa pabeigšanas. Tas "
+"tiks atstāts atvērts, lai varētu sākt jaunu procesu, piemēram, kopēt citu CD."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkKeepDialogsOpen)
 #: option/base_k3bmiscoptiontab.ui:130
 #, kde-format
 msgid "&Keep action dialogs open"
-msgstr "Paturēt &darbību dialogu atvērtu"
+msgstr "Paturēt &darbību dialoglodziņus atvērtus"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_3)
 #: option/base_k3bmiscoptiontab.ui:139
 #, kde-format
 msgid "&Default action dialog settings:"
-msgstr "&Noklusētie darbību lodziņa iestatījumi:"
+msgstr "&Noklusējuma darbību dialoglodziņa iestatījumi:"
 
 #. i18n: ectx: property (toolTip), widget (K3b::IntMapComboBox, m_comboActionDialogSettings)
 #: option/base_k3bmiscoptiontab.ui:152
 #, kde-format
 msgid "Settings to load when opening an action dialog"
-msgstr "Pēc darbību lodziņa atvēršanas ielādējamie iestatījumi."
+msgstr "Iestatījumi, ko ielādēt, atverot darbību dialoglodziņu"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonConfigure)
 #: option/base_k3bpluginoptiontab.ui:21
@@ -4697,7 +4692,7 @@ msgstr "Nav izvēlēts neviens motīvs"
 #: option/base_k3bthemeoptiontab.ui:119
 #, kde-format
 msgid "Get New Themes..."
-msgstr "Iegūt jaunu motīvu..."
+msgstr "Iegūt jaunus motīvus..."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonInstallTheme)
 #: option/base_k3bthemeoptiontab.ui:126
@@ -4709,7 +4704,7 @@ msgstr "Instalēt jaunu motīvu..."
 #: option/base_k3bthemeoptiontab.ui:136
 #, kde-format
 msgid "Remove Theme"
-msgstr "Izdzēst motīvu"
+msgstr "Noņemt motīvu"
 
 #: option/k3badvancedoptiontab.cpp:48
 #, kde-format
@@ -4729,7 +4724,7 @@ msgstr "Pi&espiest nedrošas operācijas"
 #: option/k3badvancedoptiontab.cpp:54
 #, kde-format
 msgid "&Manual writing buffer size"
-msgstr "Pašrocīgs rakstīšanas bufera iz&mērs"
+msgstr "Manuāls rakstīšanas bufera iz&mērs"
 
 #: option/k3badvancedoptiontab.cpp:58 projects/k3bfillstatusdisplay.cpp:585
 #, kde-format
@@ -4759,7 +4754,7 @@ msgstr "Automātiski izdzēst CD-RW un DVD-RW diskus"
 #: option/k3badvancedoptiontab.cpp:90
 #, kde-format
 msgid "Allow burning more than the official media capacities"
-msgstr "Ļauj ierakstīt virs oficiālās nesēja ietilpības"
+msgstr "Ļaut ierakstīt vairāk par oficiālo nesēja ietilpību"
 
 #: option/k3badvancedoptiontab.cpp:91
 #, kde-format
@@ -4784,7 +4779,8 @@ msgstr "Neizgrūst datu nesēju pēc pabeigta ierakstīšanas/kopēšanas proces
 #, kde-format
 msgid "Force K3b to continue some operations otherwise deemed as unsafe"
 msgstr ""
-"Piespiest „K3b“ turpināt dažas darbības, ko parasti uzskatītu kā nedrošas"
+"Piespiest „K3b“ turpināt dažas darbības, kas citādi tiktu uzskatītas par "
+"nedrošām"
 
 #: option/k3badvancedoptiontab.cpp:96
 #, kde-format
@@ -4797,7 +4793,7 @@ msgid ""
 "actions.</b>"
 msgstr ""
 "<p>Ja ir atzīmēta šī opcija, programma parādīs papildu lietotāja saskarnes "
-"elementus, kas ļauj ietekmēt „K3b“ uzvedību. Tajā skaitā arī pašrocīgu "
+"elementus, kas ļauj ietekmēt „K3b“ uzvedību. Tajā skaitā arī manuālu "
 "ierakstīšanas rīka izvēli. (Izvēlieties starp „cdrecord“ un „cdrdao“, kad "
 "ierakstāt CD, vai starp „cdrecord“ un „growisofs“, kad ierakstāt DVD/"
 "BD.)<p><b>Ievērojiet, ka „K3b“ neatbalsta visus iespējamos rīkus visos "
@@ -4844,7 +4840,7 @@ msgid ""
 "specified will be used for both CD and DVD burning."
 msgstr ""
 "<p>„K3b“ ierakstīšanas laikā izmanto programmatūras buferi, lai nepieļautu "
-"atstarpes datu straumē augstas sistēmas noslodzes dēļ. Noklusētie izmēri ir "
+"atstarpes datu straumē augstas sistēmas noslodzes dēļ. Noklusējuma izmēri ir "
 "%1 MB CD un %2 MB DVD diskiem.<p>Ja ir atzīmēta šī opcija, norādīto vērtību "
 "izmantos gan CD, gan DVD ierakstīšanai."
 
@@ -4893,7 +4889,7 @@ msgstr "Atsvaidzināt"
 #: option/k3bdevicewidget.cpp:58
 #, kde-format
 msgid "Rescan the devices"
-msgstr "Pārskenēt visas ierīces"
+msgstr "Pārskenēt ierīces"
 
 #: option/k3bdevicewidget.cpp:114
 #, kde-format
@@ -4983,9 +4979,7 @@ msgstr "Pievienot"
 #: option/k3bdevicewidget.cpp:266
 #, kde-format
 msgid "Please relogin to apply the changes."
-msgstr ""
-"Lūdzu, izrakstieties un vēlreiz ierakstieties darbvirsmā, lai izmaiņas "
-"stātos spēkā."
+msgstr "Lai izmaiņas stātos spēkā, izrakstieties un pierakstieties vēlreiz."
 
 #: option/k3bdevicewidget.cpp:269
 #, kde-format
@@ -5018,8 +5012,9 @@ msgid ""
 "Specify the paths to the external programs that K3b needs to work properly, "
 "or press \"Refresh\" to let K3b search for the programs."
 msgstr ""
-"Norādiet ceļus uz ārējām programmām, kuras K3b ir nepieciešamas, lai pareizi "
-"darbotos, vai nospiediet \"Atsvaidzināt\", lai ļautu K3b sameklēt programmas."
+"Norādiet ceļus uz ārējām programmām, kuras „K3b“ ir nepieciešamas, lai "
+"pareizi darbotos, vai nospiediet „Atsvaidzināt“, lai „K3b“ pats sameklētu "
+"programmas."
 
 #: option/k3bexternalbinparamsmodel.cpp:159
 #: option/k3bexternalbinpermissionmodel.cpp:286
@@ -5055,9 +5050,10 @@ msgid ""
 "one as the <em>default</em>, which will be used to do the work. If you want "
 "to change the default, check desired version on the list."
 msgstr ""
-"<p>Ja K3b atrod vairāk nekā vienu instalētu programmas versiju, viena tiks "
-"izvēlēta kā <em>noklusētā</em>, kura tad tiks izmantota darba veikšanai. Ja "
-"vēlaties mainīt noklusēto, izvēlieties vēlamo versiju sarakstā."
+"<p>Ja „K3b“ atrod vairāk nekā vienu instalētu programmas versiju, viena tiks "
+"izvēlēta kā <em>noklusējuma</em> versija, kas tiks izmantota darba "
+"veikšanai. Ja vēlaties mainīt noklusējumu, izvēlieties vēlamo versiju "
+"sarakstā."
 
 #: option/k3bexternalbinwidget.cpp:81 option/k3boptiondialog.cpp:153
 #, kde-format
@@ -5090,8 +5086,8 @@ msgid ""
 "<qt><b>Hint:</b> to force K3b to use another than the default name for the "
 "executable specify it in the search path.</qt>"
 msgstr ""
-"<qt><b>Ieteikums:</b> lai piespiestu K3b izmantot no noklusētā atšķirīgu "
-"izpildfaila nosaukumu, norādiet to meklēšanas ceļā.</qt>"
+"<qt><b>Ieteikums:</b> lai piespiestu „K3b“ izmantot no noklusējuma atšķirīgu "
+"izpilddatnes nosaukumu, norādiet to meklēšanas ceļā.</qt>"
 
 #: option/k3bexternalbinwidget.cpp:135
 #, kde-format
@@ -5101,7 +5097,7 @@ msgstr "Meklēšanas ceļš"
 #: option/k3bexternalbinwidget.cpp:238
 #, kde-format
 msgid "Following programs could not be updated:"
-msgstr "Sekojošas programmas neizdevās atjaunināt:"
+msgstr "Šīs programmas neizdevās atjaunināt:"
 
 #: option/k3bexternalbinwidget.cpp:248
 #, kde-format
@@ -5111,7 +5107,7 @@ msgstr "Neizdevās izpildīt darbību<br/>%1"
 #: option/k3bexternalbinwidget.cpp:261
 #, kde-format
 msgid "Authorization denied"
-msgstr "Autorizācijas ir liegta"
+msgstr "Autorizācija ir liegta"
 
 #: option/k3bexternalbinwidget.cpp:264
 #, kde-format
@@ -5146,12 +5142,12 @@ msgstr "Nezināms autorizācijas statuss %1"
 #: option/k3bmiscoptiontab.cpp:38
 #, kde-format
 msgid "Default Settings"
-msgstr "Noklusētie iestatījumi"
+msgstr "Noklusējuma iestatījumi"
 
 #: option/k3bmiscoptiontab.cpp:39
 #, kde-format
 msgid "Load the K3b Defaults at dialog startup."
-msgstr "Palaižot logu, ielādēt „K3b“ noklusējumus."
+msgstr "Atverot dialoglodziņu, ielādēt „K3b“ noklusējumus."
 
 #: option/k3bmiscoptiontab.cpp:41
 #, kde-format
@@ -5161,7 +5157,7 @@ msgstr "Saglabātie iestatījumi"
 #: option/k3bmiscoptiontab.cpp:42
 #, kde-format
 msgid "Load the settings saved by the user at dialog startup."
-msgstr "Logam palaižoties, ielādēt iestatījumus, kurus saglabājis lietotājs."
+msgstr "Atverot dialoglodziņu, ielādēt lietotāja saglabātos iestatījumus."
 
 #: option/k3bmiscoptiontab.cpp:44
 #, kde-format
@@ -5171,7 +5167,7 @@ msgstr "Pēdējie izmantotie iestatījumi"
 #: option/k3bmiscoptiontab.cpp:45
 #, kde-format
 msgid "Load the last used settings at dialog startup."
-msgstr "Logam palaižoties, ielādēt pēdējos izmantotos iestatījumus."
+msgstr "Atverot dialoglodziņu, ielādēt pēdējos izmantotos iestatījumus."
 
 #: option/k3bmiscoptiontab.cpp:46
 #, kde-format
@@ -5179,8 +5175,9 @@ msgid ""
 "K3b handles three sets of settings in action dialogs (action dialogs include "
 "the CD Copy dialog or the Audio CD project dialog):"
 msgstr ""
-"„K3b“ darbību logos rīkojas ar trim iestatījumu kopām (darbību logi ir, "
-"piemēram, CD kopēšanas vai audio CD projekta dialogs):"
+"„K3b“ darbību dialoglodziņos rīkojas ar trim iestatījumu kopām (darbību "
+"dialoglodziņi ir, piemēram, CD kopēšanas vai audio CD projekta "
+"dialoglodziņš):"
 
 #: option/k3bmiscoptiontab.cpp:49
 #, kde-format
@@ -5188,8 +5185,8 @@ msgid ""
 "One of these sets is loaded once an action dialog is opened. This setting "
 "defines which set it will be."
 msgstr ""
-"Viena no šīm kopām ielādējas, kad atverat darbību lodziņu. Šis iestatījums "
-"nosaka, kura kopa tā būs."
+"Viena no šīm kopām ielādējas, kad atverat darbību dialoglodziņu. Šis "
+"iestatījums nosaka, kura kopa tā būs."
 
 #: option/k3bmiscoptiontab.cpp:106
 #, kde-format
@@ -5244,7 +5241,7 @@ msgstr "Optiskās ierīces"
 #: option/k3boptiondialog.cpp:154
 #, kde-format
 msgid "Setup External Programs"
-msgstr "Ārējo programmu uzstādīšana"
+msgstr "Ārējo programmu iestatīšana"
 
 #: option/k3boptiondialog.cpp:163
 #, kde-format
@@ -5333,7 +5330,7 @@ msgstr ""
 #: option/k3bthemeoptiontab.cpp:175
 #, kde-format
 msgid "The file is not a valid K3b theme archive."
-msgstr "Datne nav derīga „K3b“ motīva arhīvs."
+msgstr "Datne nav derīgs „K3b“ motīva arhīvs."
 
 #: option/k3bthemeoptiontab.cpp:184
 #, kde-format
@@ -5351,8 +5348,8 @@ msgid ""
 "<qt>Are you sure you want to remove the <strong>%1</strong> theme?"
 "<br><br>This will delete the files installed by this theme.</qt>"
 msgstr ""
-"<qt>Vai tiešām vēlaties noņemt motīvu <strong>%1</strong>? <br><br>Programma "
-"dzēsīs visas šī motīva instalētās datnes.</qt>"
+"<qt>Vai tiešām vēlaties noņemt motīvu <strong>%1</strong>?<br><br>Tiks "
+"izdzēstas šī motīva instalētās datnes.</qt>"
 
 #: option/k3bthemeoptiontab.cpp:209
 #, kde-format
@@ -5395,7 +5392,7 @@ msgstr ""
 "datņu nosaukumi u.c.). Tas izmanto uz ISO 8859 vai UTF-16 balstītas "
 "rakstzīmes un pieļauj 255 oktetus.\n"
 "<p>„Rock Ridge“ paplašinājumi atrodas katras ISO 9660 mapes ieraksta beigās. "
-"Tas padara „Rock Ridge“ cieši integrētu ISO 9660 kokā.\n"
+"Tādējādi „Rock Ridge“ koks ir cieši saistīts ar ISO 9660 koku.\n"
 "<p><b>Ļoti ieteicams izmantot „Rock Ridge“ paplašinājumus katrā datu CD vai "
 "DVD.</b>"
 
@@ -5465,8 +5462,8 @@ msgid ""
 "<p>The UDF (<em><b>U</b>niversal <b>D</b>isk <b>F</b>ormat</em>) is mainly "
 "used for DVDs."
 msgstr ""
-"<p>Ja ir atzīmēta šī opcija, „K3b“ papildu ISO 9660 izveidos UDF datņu "
-"sistēmu.\n"
+"<p>Ja ir atzīmēta šī opcija, „K3b“ papildus ISO 9660 datņu sistēmai izveidos "
+"UDF datņu sistēmu.\n"
 "<p>UDF (<em><b>U</b>niversal <b>D</b>isk <b>F</b>ormat</em>) galvenokārt "
 "izmanto DVD diskiem."
 
@@ -5496,15 +5493,15 @@ msgstr ""
 "<p>Ja ir atzīmēta šī opcija, visām datnēm beigu datņu sistēmā būs tieši "
 "tādas pašas atļaujas, kādas ir izejas datnēm. (Pretējā gadījumā visām datnēm "
 "atļaujas būs vienādas un tās piederēs saknes lietotājam).\n"
-"<p>Tas galvenokārt ir noderīgi rezerves kopiju veidošanai.<p><b>Uzmanību:</"
-"b> citās datņu sistēmās atļaujām var nebūt nekādas nozīmes: piemēram, ja "
+"<p>Tas galvenokārt ir noderīgi dublējumu veidošanai.<p><b>Uzmanību:</b> "
+"citās datņu sistēmās atļaujām var nebūt nekādas nozīmes: piemēram, ja "
 "lietotājs, kam pieder datne uz CD vai DVD, nepastāv."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkPreservePermissions)
 #: projects/base_k3badvanceddataimagesettings.ui:87
 #, kde-format
 msgid "Preserve file permissions (bac&kup)"
-msgstr "Saglabāt datņu atļaujas (rezerves &kopijām)"
+msgstr "Saglabāt datņu atļaujas (&dublējumiem)"
 
 #. i18n: ectx: property (whatsThis), widget (QGroupBox, groupBox_3)
 #: projects/base_k3badvanceddataimagesettings.ui:110
@@ -5609,13 +5606,13 @@ msgid ""
 msgstr ""
 "<p>Iestatīt ISO 9660 saderības līmeni.\n"
 "<ul>\n"
-"<li>1. līmenis: datni var saturēt tikai vienu sekciju, bet datņu nosaukumi "
-"drīkst saturēt tikai 8.3 sistēmas rakstzīmes.</li>\n"
+"<li>1. līmenis: datne var saturēt tikai vienu sekciju, un datņu nosaukumi ir "
+"ierobežoti līdz 8.3 rakstzīmēm.</li>\n"
 "<li>2. līmenis: datnes var saturēt tikai vienu sekciju.</li>\n"
 "<li>3. līmenis: ierobežojumu nav.</li>\n"
 "</ul>\n"
 "<p>Visos ISO 9660 līmeņos datņu nosaukumi drīkst saturēt tikai lielos "
-"burtus, skaitļus un apakšsvītru (_). Maksimālais datnes nosaukuma garums ir "
+"burtus, ciparus un apakšsvītru (_). Maksimālais datnes nosaukuma garums ir "
 "31 rakstzīme, mapju zarošanās līmenis ir 8, bet maksimālais ceļa garums ir "
 "255 rakstzīmes. (Šos ierobežojumus var pārkāpt, izmantojot papildu ISO 9660 "
 "iespējas, ko piedāvā „K3b“.)"
@@ -5812,8 +5809,8 @@ msgstr ""
 "vai diska nosaukumu.\n"
 "<p>„CD-Text“ ir audio CD paplašinājums, ko ieviesa „Sony“.\n"
 "<p>„CD-Text“ var izmantot tikai kompaktdisku atskaņotājos, kas atbalsta šo "
-"paplašinājumu (visbiežāk, automobiļos esošie kompaktdisku atskaņotāji), un, "
-"protams, programmatūra, piemēram, „K3b“.\n"
+"paplašinājumu (visbiežāk automobiļos esošie kompaktdisku atskaņotāji), un, "
+"protams, programmatūrā, piemēram, „K3b“.\n"
 "<p>Tā kā ar „CD-Text“ papildināti audio kompaktdiski darbosies jebkurā „Hifi "
 "CD“ vai DVD atskaņotājā pat tad, ja tas „CD-Text“ speciāli neatbalsta, šī "
 "paplašinājuma ieslēgšana nekad par ļaunu nenāks (tikai neaizmirstiet "
@@ -5921,25 +5918,26 @@ msgstr ""
 "celiņa daļa, kas iezīmēta kā pēcstarplaiks, tiek skaitīta atpakaļgaitā.\n"
 "<p>Šis iestatījums vairākumam lietotāju ir nenozīmīgs, jo mūsdienu CD "
 "rakstītāji pēcstarplaikā var ievietot jebkādus audio datus, ja ierakstu veic "
-"DAO režīmā\n"
-"<p><i>Citās CD ierakstīšanas programmās pēcstarplaiku dēvē arī par "
-"starplaiku. 2. celiņa starplaiks ir tas pats, kas 1. celiņa pēcstarplaiks.\n"
+"DAO režīmā.\n"
+"<p><i>Citās CD ierakstīšanas lietotnēs pēcstarplaiku dēvē arī par "
+"pirmsstarplaiku. 2. celiņa pirmsstarplaiks ir tas pats, kas 1. celiņa "
+"pēcstarplaiks.\n"
 "<p><b>Pēcstarplaika izmainīšana nemaina celiņa ilgumu.</b>\n"
 "<p><b>Ierakstot TAO režīmā (nav ieteicams audio kompaktdiskiem), "
-"pēcstarplaiks, visticamāk, būs klusums, bet dažos rakstītājos uzspiests uz 2 "
-"sekundēm.</b>"
+"pēcstarplaiks, visticamāk, būs klusums, bet dažos rakstītājos piespiedu "
+"kārtā būs 2 sekundes.</b>"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: projects/base_k3bbootimagedialog.ui:26
 #, kde-format
 msgid "Boot images:"
-msgstr "Sāknēšanās disku tēli:"
+msgstr "Sāknēšanas tēli:"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, m_buttonNew)
 #: projects/base_k3bbootimagedialog.ui:36
 #, kde-format
 msgid "Add new boot image"
-msgstr "Pievienot jaunu sāknēšanās diska tēlu"
+msgstr "Pievienot jaunu sāknēšanas tēlu"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonNew)
 #: projects/base_k3bbootimagedialog.ui:39
@@ -5951,7 +5949,7 @@ msgstr "Jau&ns..."
 #: projects/base_k3bbootimagedialog.ui:46
 #, kde-format
 msgid "Remove selected boot image"
-msgstr "Izņemt izvēlēto sāknēšanās tēlu"
+msgstr "Noņemt izvēlēto sāknēšanas tēlu"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonDelete)
 #: projects/base_k3bbootimagedialog.ui:49
@@ -6005,13 +6003,13 @@ msgstr "Nesāknēties no emulētas disketes/cietā diska"
 #: projects/base_k3bbootimagedialog.ui:119
 #, kde-format
 msgid "No boot image"
-msgstr "Nav sāknēšanās tēla"
+msgstr "Nav sāknēšanas tēla"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkInfoTable)
 #: projects/base_k3bbootimagedialog.ui:126
 #, kde-format
 msgid "Boot-info-table"
-msgstr "Sāknēšanās informācijas tabula"
+msgstr "Sāknēšanas informācijas tabula"
 
 #. i18n: ectx: property (text), widget (QLineEdit, m_editLoadSegment)
 #. i18n: ectx: property (text), widget (QLineEdit, m_editLoadSize)
@@ -6025,13 +6023,13 @@ msgstr "0"
 #: projects/base_k3bbootimagedialog.ui:158
 #, kde-format
 msgid "Boot load segment:"
-msgstr "Sāknēšanās ielādes segments:"
+msgstr "Sāknēšanas ielādes segments:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: projects/base_k3bbootimagedialog.ui:171
 #, kde-format
 msgid "Boot load size:"
-msgstr "Sāknēšanās ielādes izmērs:"
+msgstr "Sāknēšanas ielādes izmērs:"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_buttonToggleOptions)
 #: projects/base_k3bbootimagedialog.ui:188
@@ -6043,7 +6041,7 @@ msgstr "Rādīt papildu &opcijas"
 #: projects/base_k3bbootimagedialog.ui:215
 #, kde-format
 msgid "Boot catalog:"
-msgstr "Sāknēšanās katalogs:"
+msgstr "Sāknēšanas katalogs:"
 
 #. i18n: ectx: property (text), widget (QLineEdit, m_editBootCataloge)
 #: projects/base_k3bbootimagedialog.ui:225
@@ -6136,7 +6134,7 @@ msgstr ""
 "Varat mainīt veidu, kā notiks simbolisko saišu apstrāde „K3b“ projektā.\n"
 "\n"
 "<p><b>Bez izmaiņām</b><br>\n"
-"Simboliskās saites tiek izmantotas tādas, kādas tās pievienojat projektam.\n"
+"Simboliskās saites tiek izmantotas tādas, kādas tās pievienotas projektam.\n"
 "\n"
 "<p><b>Izmest bojātas simboliskās saites</b><br>\n"
 "„K3b“ izmetīs visas simboliskās saites, kas nenorāda uz nevienu datni "
@@ -6144,18 +6142,18 @@ msgstr ""
 "myhome/testfile“.\n"
 "\n"
 "<p><b>Izmest visas simboliskās saites</b><br>\n"
-"K3b izdzēsīs visas projektam pievienotās simboliskās saites — rezultējošā "
+"„K3b“ izmetīs visas projektam pievienotās simboliskās saites — rezultējošā "
 "datņu sistēma nesaturēs simboliskās saites.\n"
 "\n"
 "<p><b>Sekot simboliskajām saitēm</b><br>\n"
 "Katra simboliskā saite projektā tiks aizstāta ar datnes, uz kuru tā norāda, "
 "saturu. Tādējādi rezultējošā datņu sistēma nesaturēs simboliskās saites."
 "<br>\n"
-"Ievērojiet, ka gadījumā, ja Rock Ridge paplašinājumi ir atslēgti (kas nav "
-"ieteicams), simboliskajām saitēm sekots tiek vienmēr, jo ISO9660 neatbalsta "
+"Ievērojiet, ka gadījumā, ja „Rock Ridge“ paplašinājumi ir atslēgti (kas nav "
+"ieteicams), simboliskajām saitēm sekots tiek vienmēr, jo ISO 9660 neatbalsta "
 "simboliskās saites.\n"
 "\n"
-"<p><b>Uzmanību:</b> simboliskajām saitēm ir nepieciešami Rock Ridge "
+"<p><b>Uzmanību:</b> simboliskajām saitēm ir nepieciešami „Rock Ridge“ "
 "paplašinājumi."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, m_comboSymlinkHandling)
@@ -6219,12 +6217,12 @@ msgstr ""
 "<p><b>Bez izmaiņām</b><br>\n"
 "Ja ir atzīmēta šī opcija, „K3b“ atstās nemainītas visas atstarpes datņu "
 "nosaukumos.\n"
-"<p><b>Izņemt</b><br>\n"
-"Ja ir atzīmēta šī opcija, „K3b“ izņems visas atstarpes no visiem datņu "
+"<p><b>Noņemt</b><br>\n"
+"Ja ir atzīmēta šī opcija, „K3b“ noņems visas atstarpes no visiem datņu "
 "nosaukumiem.<br>\n"
 "Piemērs: „my good file.ext“ pārvēršas par „mygoodfile.ext“\n"
-"<p><b>Paplašinātā izņemšana</b><br>\n"
-"Ja ir atzīmēta šī opcija, „K3b“ izņems visas atstarpes no visiem datņu "
+"<p><b>Paplašinātā noņemšana</b><br>\n"
+"Ja ir atzīmēta šī opcija, „K3b“ noņems visas atstarpes no visiem datņu "
 "nosaukumiem un padarīs visus atstarpei sekojošos mazos burtus par lielajiem."
 "<br>\n"
 "Piemērs: „my good file.ext“ pārvēršas par „myGoodFile.ext“\n"
@@ -6237,13 +6235,13 @@ msgstr ""
 #: projects/base_k3bdataimagesettings.ui:169
 #, kde-format
 msgid "Strip"
-msgstr "Izņemt"
+msgstr "Noņemt"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, m_comboSpaceHandling)
 #: projects/base_k3bdataimagesettings.ui:174
 #, kde-format
 msgid "Extended Strip"
-msgstr "Paplašinātā izņemšana"
+msgstr "Paplašinātā noņemšana"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, m_comboSpaceHandling)
 #: projects/base_k3bdataimagesettings.ui:179
@@ -6285,7 +6283,7 @@ msgstr "Bibliogrāfiskā datne:"
 #: projects/base_k3bdatavolumedescdialog.ui:31
 #, kde-format
 msgid "Appli&cation:"
-msgstr "&Programma:"
+msgstr "&Lietotne:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: projects/base_k3bdatavolumedescdialog.ui:51
@@ -6411,7 +6409,7 @@ msgstr "Atskaņot &datnes nejaušā kārtībā"
 #: projects/base_k3bmovixoptionswidget.ui:69
 #, kde-format
 msgid "Do not use DMA for media access"
-msgstr "Piekļuvei datu nesējiem neizmantot DMA "
+msgstr "Piekļuvei datu nesējiem neizmantot DMA"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_checkNoDma)
 #: projects/base_k3bmovixoptionswidget.ui:72
@@ -6421,9 +6419,9 @@ msgid ""
 "for accessing the drive. This will slow down reading from the CD/DVD but may "
 "be necessary on some systems that do not support DMA.</p>"
 msgstr ""
-"<p>Ja ir atzīmēta šī opcija, izveidotajiem „eMovix“ CD/DVD neizmantos DMA "
-"piekļūšanai diskdzinim. Tas palēninās nolasīšanu no CD/DVD, bet var būt "
-"nepieciešams uz dažām sistēmām, kuras neatbalsta DMA.</p>"
+"<p>Ja ir atzīmēta šī opcija, izveidotais „eMovix“ CD/DVD piekļuvei "
+"diskdzinim neizmantos DMA. Tas palēninās nolasīšanu no CD/DVD, bet var būt "
+"nepieciešams dažās sistēmās, kuras neatbalsta DMA.</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkNoDma)
 #: projects/base_k3bmovixoptionswidget.ui:75
@@ -6435,9 +6433,7 @@ msgstr "&Neizmantot DMA"
 #: projects/base_k3bmovixoptionswidget.ui:84
 #, kde-format
 msgid "MPlayer options you want to be sure MPlayer will not use"
-msgstr ""
-"„MPlayer“ opcijas, par kurām vēlaties būt pārliecināts, ka tās netiks "
-"izmantotas"
+msgstr "„MPlayer“ opcijas, kuras noteikti nedrīkst izmantot"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, m_editUnwantedMplayerOptions)
 #: projects/base_k3bmovixoptionswidget.ui:89
@@ -6479,7 +6475,7 @@ msgstr "Papildu „MPlayer“ opcijas:"
 #: projects/base_k3bmovixoptionswidget.ui:118
 #, kde-format
 msgid "Loop playlist:"
-msgstr "Ciklot atskaņošanas sarakstu:"
+msgstr "Atkārtot atskaņošanas sarakstu:"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, m_spinLoop)
 #: projects/base_k3bmovixoptionswidget.ui:128
@@ -6504,7 +6500,7 @@ msgstr " reize(-es)"
 #: projects/base_k3bmovixoptionswidget.ui:144
 #, kde-format
 msgid "Audio Player Background:"
-msgstr "Audio atskaņotāja aizmugursistēma:"
+msgstr "Audio atskaņotāja fons:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, m_comboAudioBackground)
 #: projects/base_k3bmovixoptionswidget.ui:154
@@ -6538,7 +6534,7 @@ msgstr ""
 #: projects/base_k3bmovixoptionswidget.ui:169
 #, kde-format
 msgid "Startup Behavior"
-msgstr "Izturēšanās palaižot"
+msgstr "Darbība palaišanas laikā"
 
 #. i18n: ectx: property (text), widget (QLabel, m_labelKeyboardLayout)
 #: projects/base_k3bmovixoptionswidget.ui:175
@@ -6550,7 +6546,7 @@ msgstr "Tastatūras izkārtojums:"
 #: projects/base_k3bmovixoptionswidget.ui:185
 #, kde-format
 msgid "eMovix boot message language:"
-msgstr "„eMovix“ sāknēšanās ziņojuma valoda:"
+msgstr "„eMovix“ sāknēšanas ziņojumu valoda:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, m_comboBootMessageLanguage)
 #: projects/base_k3bmovixoptionswidget.ui:195
@@ -6562,13 +6558,13 @@ msgstr "Izvēlieties „eMovix“ palīdzības ekrānu valodu"
 #: projects/base_k3bmovixoptionswidget.ui:202
 #, kde-format
 msgid "Default boot label:"
-msgstr "Noklusētā sāknēšanās etiķete:"
+msgstr "Noklusējuma sāknēšanas etiķete:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, m_comboDefaultBootLabel)
 #: projects/base_k3bmovixoptionswidget.ui:212
 #, kde-format
 msgid "Select the default Linux kernel configuration"
-msgstr "Izvēlieties noklusēto „Linux“ kodola konfigurāciju"
+msgstr "Izvēlieties noklusējuma „Linux“ kodola konfigurāciju"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, m_comboDefaultBootLabel)
 #: projects/base_k3bmovixoptionswidget.ui:222
@@ -6594,10 +6590,10 @@ msgid ""
 "<p>The <b>floppy</b> label makes eMovix boot from the local floppy drive "
 "instead of the medium."
 msgstr ""
-"<p><b>„eMovix“ sāknēšanās etiķetes</b>\n"
-"<p>„eMovix“ piedāvā dažādas sāknēšanās konfigurācijas, kuras varat "
-"izvēlēties sāknēšanās laikā ar sāknēšanās etiķetes palīdzību (līdzīgi kā "
-"„Lilo“ vai „Grub“). Daudzās atšķirīgās sāknēšanās konfigurācijas galvenokārt "
+"<p><b>„eMovix“ sāknēšanas etiķetes</b>\n"
+"<p>„eMovix“ piedāvā dažādas sāknēšanas konfigurācijas, kuras varat "
+"izvēlēties sāknēšanas laikā ar sāknēšanas etiķetes palīdzību (līdzīgi kā "
+"„Lilo“ vai „Grub“). Daudzās atšķirīgās sāknēšanas konfigurācijas galvenokārt "
 "ietekmē video izvadi.\n"
 "<p><b>„Default“ ('noklusējuma')</b>, <b>movix</b> vai <b>MoviX</b> etiķetes "
 "palaiž vispārīgo „Vesa“ video draiveri.\n"
@@ -6619,7 +6615,7 @@ msgstr ""
 #: projects/base_k3bmovixoptionswidget.ui:229
 #, kde-format
 msgid "Select the layout of the keyboard"
-msgstr "Atlasiet tastatūras izvietojumu"
+msgstr "Atlasiet tastatūras izkārtojumu"
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, m_comboKeyboardLayout)
 #: projects/base_k3bmovixoptionswidget.ui:232
@@ -6628,14 +6624,14 @@ msgid ""
 "<p>The keyboard layout selected here will be used for eMovix commands such "
 "as controlling the media player."
 msgstr ""
-"<p>Šeit norādīto tastatūras izvietojumu izmantos „eMovix“ komandām, "
+"<p>Šeit norādīto tastatūras izkārtojumu izmantos „eMovix“ komandām, "
 "piemēram, multivides atskaņotāja vadībai."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
 #: projects/base_k3bmovixoptionswidget.ui:248
 #, kde-format
 msgid "Behavior After Playing"
-msgstr "Izturēšanās pēc atskaņošanas"
+msgstr "Darbība pēc atskaņošanas"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, m_checkEject)
 #: projects/base_k3bmovixoptionswidget.ui:254
@@ -6753,9 +6749,9 @@ msgstr ""
 "noklusējuma tie ir 2 sekunžu ilgi un satur vienīgi klusumu. DAO režīmā ir "
 "iespējams izveidot garākus starplaikus, kas satur arī skaņu. Šajā gadījumā "
 "pirmais starplaiks saturēs pilnu pirmo celiņu.<p>Lai noklausītos pirmo "
-"celiņu, jums vajadzēs CD sākumā iet atpakaļ. Izmēģiniet — tas ir visai "
-"uzjautrinoši.<p><b>Šī iespēja ir pieejama tikai DAO režīmā, kad ierakstu "
-"veicat ar „cdrdao“."
+"celiņu, no CD sākuma jātin atpakaļ. Izmēģiniet — tas ir visai uzjautrinoši."
+"<p><b>Šī iespēja ir pieejama tikai DAO režīmā, kad ierakstu veicat ar "
+"„cdrdao“."
 
 #: projects/k3baudioburndialog.cpp:119 projects/k3baudioburndialog.cpp:120
 #, kde-format
@@ -6770,13 +6766,12 @@ msgstr "Kopēt tikai audio"
 #: projects/k3baudioburndialog.cpp:122
 #, kde-format
 msgid "Use the 'Rip Audio' tab to optionally adjust the path of the audio."
-msgstr ""
-"Lietojiet „Kopēt audio“, lai pēc vajadzības izmainītu audio atrašanās ceļu."
+msgstr "Lietojiet cilni „Kopēt audio“, lai pēc vajadzības mainītu audio ceļu."
 
 #: projects/k3baudioburndialog.cpp:123
 #, kde-format
 msgid "Wri&te Rip Audio files to:"
-msgstr "Raks&tīt kopētas audio datnes uz:"
+msgstr "Raks&tīt kopētās audio datnes uz:"
 
 #: projects/k3baudioburndialog.cpp:283 projects/k3bmixedburndialog.cpp:284
 #, kde-format
@@ -6833,12 +6828,12 @@ msgid ""
 msgstr ""
 "Velciet aiz izceltā apgabala malām, lai definētu audio avota daļu, ko "
 "vēlaties iekļaut audio kompaktdiska celiņā. Varat izmantot arī ievades "
-"logus, lai pieregulētu izvēli."
+"logus, lai precizētu izvēli."
 
 #: projects/k3baudiodatasourceeditwidget.cpp:92
 #, kde-format
 msgid "Used part of the audio source"
-msgstr "Lietota daļa no audio avota"
+msgstr "Izmantotā audio avota daļa"
 
 #: projects/k3baudioprojectmodel.cpp:292 rip/k3baudiotrackmodel.cpp:154
 #, kde-format
@@ -6913,9 +6908,9 @@ msgid ""
 "You may manually convert these audio files to wave using another application "
 "supporting the audio format and then add the wave files to the K3b project."
 msgstr ""
-"Varat pašrocīgi pārveidot šīs audio datnes uz „wave“, izmantojot citu "
-"programmu, kas atbalsta to formātu, bet pēc tam pievienot „wave“ datnes "
-"„K3b“ projektam."
+"Varat manuāli pārveidot šīs audio datnes uz „wave“, izmantojot citu "
+"lietotni, kas atbalsta to formātu, bet pēc tam pievienot „wave“ datnes „K3b“ "
+"projektam."
 
 #: projects/k3baudiotrackaddingdialog.cpp:92
 #: projects/k3bdataurladdingdialog.cpp:126
@@ -6986,7 +6981,7 @@ msgstr "Sadalīt šeit"
 #: projects/k3baudiotracksplitdialog.cpp:97
 #, kde-format
 msgid "Remove part"
-msgstr "Izņemt daļu"
+msgstr "Noņemt daļu"
 
 #: projects/k3baudioviewimpl.cpp:76
 #, kde-format
@@ -7058,7 +7053,7 @@ msgstr "Nav celiņu, ko pārveidot"
 #: projects/k3bbootimagedialog.cpp:36
 #, kde-format
 msgid "Boot Images"
-msgstr "Sāknēšanās tēli"
+msgstr "Sāknēšanas tēli"
 
 #: projects/k3bbootimagedialog.cpp:83
 #, kde-format
@@ -7073,7 +7068,7 @@ msgstr "Rādīt papildu opcijas"
 #: projects/k3bbootimagedialog.cpp:94
 #, kde-format
 msgid "Please Choose Boot Image"
-msgstr "Izvēlieties sāknēšanās tēlu"
+msgstr "Izvēlieties sāknēšanas tēlu"
 
 #: projects/k3bbootimagedialog.cpp:102
 #, kde-format
@@ -7089,19 +7084,19 @@ msgid ""
 "Internet</a>."
 msgstr ""
 "<p>Datne, ko izvēlējāties, nav disketes tēls (diskešu tēlu izmēri ir 1200 "
-"KB, 1440 KB vai 2880 KB). Varat izmantot sāknēšanās tēlus ar citu izmēru, "
-"emulējot cieto disku vai pilnībā izslēdzot emulāciju. <p>Ja neesat pazīstams "
-"ar terminu „cietā diska emulācija“, jūs, visticamāk, šeit vēlaties izmantot "
-"disketes tēlu. Disketes tēlu varat izveidoti tieši, to izvelkot to no īstas "
+"KB, 1440 KB vai 2880 KB). Varat izmantot sāknēšanas tēlus ar citu izmēru, "
+"emulējot cieto disku vai pilnībā izslēdzot emulāciju. <p>Ja tādi termini kā "
+"„cietā diska emulācija“ jums nav pazīstami, šeit, visticamāk, jāizmanto "
+"disketes tēls. Disketes tēlu varat izveidot, tieši izvelkot to no īstas "
 "disketes:<pre>dd if=/dev/floppy of=/tmp/floppy.img</pre>, vai arī lietojot "
-"kādu no daudzajiem sāknēšanās diskešu ģeneratoriem, kurus varat atrast <a "
+"kādu no daudzajiem sāknēšanas diskešu ģeneratoriem, kurus varat atrast <a "
 "href=\"https://www.google.com/search?q=linux+boot"
 "+floppy&ie=UTF-8&oe=UTF-8\">internetā</a>."
 
 #: projects/k3bbootimagedialog.cpp:111
 #, kde-format
 msgid "No Floppy image selected"
-msgstr "Nav atrasts disketes tēls"
+msgstr "Nav izvēlēts disketes tēls"
 
 #: projects/k3bbootimagedialog.cpp:112
 #, kde-format
@@ -7222,7 +7217,7 @@ msgid ""
 "Presets which allow for a quick selection of the most frequently used "
 "settings."
 msgstr ""
-"<p><b>Datņu sistēmu sagataves</b><p>„K3b“ piedāvā šos datņu sistēmu "
+"<p><b>Datņu sistēmu sagataves</b><p>„K3b“ piedāvā šīs datņu sistēmu "
 "sagataves ātrai biežāk lietoto iestatījumu izvēlei."
 
 #: projects/k3bdataimagesettingswidget.cpp:146
@@ -7244,10 +7239,10 @@ msgid ""
 "Rock Ridge extensions. Be aware that the file name length is restricted to "
 "103 characters."
 msgstr ""
-"Papildu iestatījumiem „Linux/Unix“ sistēmās datņu sistēma satur „Joliet“ "
-"koku, kas ļauj izmantot garus datņu nosaukumus „Windows“ sistēmās, kas "
-"neatbalsta „Rock Ridge“ paplašinājumus. Ievērojiet, ka datņu nosaukumu "
-"garums nedrīkst pārsniegt 103 simbolus."
+"Papildus „Linux/Unix“ iestatījumiem datņu sistēma satur „Joliet“ koku, kas "
+"ļauj izmantot garus datņu nosaukumus „Windows“ sistēmās, kas neatbalsta "
+"„Rock Ridge“ paplašinājumus. Ievērojiet, ka datņu nosaukumu garums nedrīkst "
+"pārsniegt 103 rakstzīmes."
 
 #: projects/k3bdataimagesettingswidget.cpp:154
 #, kde-format
@@ -7266,8 +7261,8 @@ msgid ""
 "permissions are supported."
 msgstr ""
 "Datņu sistēma ir optimizēta savietojamībai ar vecām sistēmām. Tas nozīmē, ka "
-"datņu nosaukumi drīkst saturēt tikai 8.3 sistēmas rakstzīmes un ka netiek "
-"atbalstītas simboliskās saites vai datņu atļaujas."
+"datņu nosaukumi ir ierobežoti līdz 8.3 rakstzīmēm un ka netiek atbalstītas "
+"simboliskās saites vai datņu atļaujas."
 
 #: projects/k3bdataimagesettingswidget.cpp:212
 #, kde-format
@@ -7311,8 +7306,8 @@ msgstr ""
 "<p>Ievērojiet, ka izslēgt „Rock Ridge“ paplašinājumus nav ieteicams. "
 "Ieslēdzot „Rock Ridge“, būs daudz ieguvumu un tikpat kā nekādi zaudējumi "
 "(izņemot nelielu papildu vietas patēriņu).<p>Bez „Rock Ridge“ "
-"paplašinājumiem simboliskās saites nav atbalstītas un ar tām programma "
-"apiesies tā, it kā opcija „Sekot simboliskajām saitēm“ būtu ieslēgta."
+"paplašinājumiem simboliskās saites nav atbalstītas un tām vienmēr tiks "
+"sekots tā, it kā opcija „Sekot simboliskajām saitēm“ būtu ieslēgta."
 
 #: projects/k3bdataimagesettingswidget.cpp:243
 #, kde-format
@@ -7363,12 +7358,12 @@ msgstr ""
 "<p><b>Daudzsesiju režīms</b><p><b>Automātiski</b><br>Ļaut „K3b“ izlemt, kādu "
 "režīmu izmantot. Lēmuma pamatā ir projekta izmērs (vai tas aizpilda visu "
 "datu nesēju) un ievietotā nesēja stāvoklis (papildināms vai nē). "
-"<p><b>Daudzsesiju režīms ir izslēgts</b><br>Izveidot vienas sesijas CD vai "
+"<p><b>Daudzsesiju režīms ir izslēgts</b><br>Izveido vienas sesijas CD vai "
 "DVD un slēdz disku.<p><b>Sākt daudzsesiju ierakstu</b><br>Sāk daudzsesiju CD "
 "vai DVD ierakstu un neslēdz disku, ļaujot vēlāk pievienot papildu sesijas."
 "<p><b>Turpināt daudzsesiju ierakstu</b><br>Turpina papildināmu datu "
 "kompaktdisku (piemēram, režīmā <em>Sākt daudzsesiju ierakstu</em> izveidoto) "
-"un ļauj pievieno vēl vienu sesiju, neslēdzot disku, ļaujot vēlāk pievienot "
+"un pievieno vēl vienu sesiju, neslēdzot disku, lai vēlāk varētu pievienot "
 "papildu sesijas.<p><b>Pabeigt daudzsesiju ierakstu</b><br>Turpina "
 "papildināmu datu kompaktdisku (piemēram, režīmā <em>Sākt daudzsesiju "
 "ierakstu</em> izveidoto), pievieno vēl vienu sesiju un slēdz disku.<p><em>DVD"
@@ -7501,12 +7496,12 @@ msgstr "Vietējās saites mērķis:"
 #: projects/k3bdatapropertiesdialog.cpp:120
 #, kde-format
 msgid "Hide on RockRidge"
-msgstr "„Rock Rridge“ sistēmā slēpt"
+msgstr "Slēpt „Rock Ridge“ sistēmā"
 
 #: projects/k3bdatapropertiesdialog.cpp:121
 #, kde-format
 msgid "Hide on Joliet"
-msgstr "„Joliet“ sistēmā slēpt"
+msgstr "Slēpt „Joliet“ sistēmā"
 
 #: projects/k3bdatapropertiesdialog.cpp:133
 #, kde-format
@@ -7540,7 +7535,7 @@ msgstr ""
 "<p>Ja šī opcija ir atzīmēta, datne vai mape (ar visu tās saturu) ISO 9660 un "
 "„Rock Ridge“ datņu sistēmā tiks paslēpta.</p><p>Tas var noderēt, piemēram, "
 "ja rodas vajadzība rādīt vienu README datni „Rock Ridge“ sistēmā, bet otru — "
-"„Joliet“. Paslēpšanas ir paveicama kā README.joliet „Rock Ridge“ un kā "
+"„Joliet“. To var panākt, paslēpjot README.joliet „Rock Ridge“ sistēmā un "
 "README.rr — „Joliet“ datņu sistēmā.</p>"
 
 #: projects/k3bdatapropertiesdialog.cpp:162
@@ -7555,8 +7550,8 @@ msgstr ""
 "<p>Ja ir atzīmēta šī opcija, datne vai mape (ar visu tās saturu) „Joliet“ "
 "datņu sistēmā būs paslēpta.</p><p>Tas var noderēt, piemēram, ja rodas "
 "vajadzība rādīt vienu README datni „Rock Ridge“ datņu sistēmā, bet otru — "
-"„Joliet“. Paslēpšanu varat veikt kā README.joliet „Rock Ridge“ un README.rr "
-"— „Joliet“ datņu sistēmā.</p>"
+"„Joliet“. To var panākt, paslēpjot README.joliet „Rock Ridge“ sistēmā un "
+"README.rr — „Joliet“ datņu sistēmā.</p>"
 
 #: projects/k3bdatapropertiesdialog.cpp:169
 #, kde-format
@@ -7570,9 +7565,9 @@ msgid ""
 msgstr ""
 "<p>Šī vērtība maina datņu fizisko kārtību ISO 9660 datņu sistēmā. Lielāks "
 "svars nozīmē, ka datnes novietojums būs tuvāk tēla (un diska) sākumam.<p>Šī "
-"opcija var būt noderīga, lai optimizētu datu izvietojumu uz datu nesēja."
+"opcija var būt noderīga, lai optimizētu datu izvietojumu datu nesējā."
 "<p><b>Uzmanību:</b> šī opcija nemaina kārtību, kādā ISO 9660 mapē parādās "
-"datņu nosaukumi. Tā maina tikai kārtību, kādā datnes ieraksta tēlā."
+"datņu nosaukumi. Tā maina tikai secību, kādā datņu dati tiek ierakstīti tēlā."
 
 #: projects/k3bdatapropertiesdialog.cpp:200
 #: projects/k3bmovixprojectmodel.cpp:265
@@ -7703,7 +7698,7 @@ msgstr "Aizstāt esošo datni"
 #: projects/k3bdataurladdingdialog.cpp:630
 #, kde-format
 msgid "Replace All"
-msgstr "Aizstāt visus"
+msgstr "Aizstāt visas"
 
 #: projects/k3bdataurladdingdialog.cpp:393
 #: projects/k3bdataurladdingdialog.cpp:632
@@ -7721,7 +7716,7 @@ msgstr "Paturēt esošo datni"
 #: projects/k3bdataurladdingdialog.cpp:636
 #, kde-format
 msgid "Ignore All"
-msgstr "Ignorēt visus"
+msgstr "Ignorēt visas"
 
 #: projects/k3bdataurladdingdialog.cpp:399
 #: projects/k3bdataurladdingdialog.cpp:638
@@ -7757,7 +7752,7 @@ msgid ""
 "and choose to add the link to the project.</b>"
 msgstr ""
 "<p>„%1“ ir simboliskā saite uz mapi „%2“.<p>Ja plānojat iestatīt „K3b“ tā, "
-"lai tas seko simboliskajām saitēm, jums vajadzētu to izdarīt tagad, jo pēc "
+"lai tas sekotu simboliskajām saitēm, jums vajadzētu to izdarīt tagad, jo pēc "
 "tam to izdarīt nebūs iespējams — saites uz mapēm „K3b“ projekta iekšienē "
 "nevar atrisināt.<p><b>Ja neplānojat ieslēgt opciju <em>sekot simboliskajām "
 "saitēm</em>, varat droši ignorēt šo brīdinājumu un pievienot saiti projektam."
@@ -7815,8 +7810,8 @@ msgid ""
 "Do you also want to add system files (FIFOs, sockets, device files, and "
 "broken symlinks)?"
 msgstr ""
-"Vai vēlaties pievienot arī sistēmas datnes (FIFO, ligzdu, ierīču un bezmērķa "
-"simbolisko saišu datnes)?"
+"Vai vēlaties pievienot arī sistēmas datnes (FIFO, ligzdas, ierīču datnes un "
+"bojātas simboliskās saites)?"
 
 #: projects/k3bdataurladdingdialog.cpp:786
 #, kde-format
@@ -7831,7 +7826,7 @@ msgstr "Lai ierakstītu datnes, kas lielākas par %1, izmantojiet %2"
 #: projects/k3bdataurladdingdialog.cpp:818
 #, kde-format
 msgid "Some filenames had to be modified due to limitations in mkisofs"
-msgstr "Daži datnes nosaukumi bija jāmaina „mkisofs“ ierobežojumu dēļ"
+msgstr "Dažu datņu nosaukumi bija jāmaina „mkisofs“ ierobežojumu dēļ"
 
 #: projects/k3bdataurladdingdialog.cpp:822
 #, kde-format
@@ -7839,8 +7834,8 @@ msgid ""
 "The following filenames have an invalid encoding. You may fix this with the "
 "convmv tool"
 msgstr ""
-"Sekojošiem datņu nosaukumiem ir nederīgs kodējums. Varat to salabot ar "
-"„convmv“ rīku"
+"Šiem datņu nosaukumiem ir nederīgs kodējums. Varat to salabot ar „convmv“ "
+"rīku"
 
 #: projects/k3bdataview.cpp:116 projects/k3bmixedview.cpp:127
 #: projects/k3bview.cpp:82
@@ -7856,7 +7851,7 @@ msgstr "Jauna mape..."
 #: projects/k3bdataviewimpl.cpp:124
 #, kde-format
 msgid "Parent Folder"
-msgstr "Vecāka mape"
+msgstr "Vecākmape"
 
 #: projects/k3bdataviewimpl.cpp:135
 #, kde-format
@@ -7871,7 +7866,7 @@ msgstr "&Importēt sesiju..."
 #: projects/k3bdataviewimpl.cpp:140
 #, kde-format
 msgid "Import a previously burned session into the current project"
-msgstr "Importēt iepriekš ierakstītu sesiju pašreizējā sesijā"
+msgstr "Importēt iepriekš ierakstītu sesiju pašreizējā projektā"
 
 #: projects/k3bdataviewimpl.cpp:144
 #, kde-format
@@ -7881,17 +7876,17 @@ msgstr "N&otīrīt importēto sesiju"
 #: projects/k3bdataviewimpl.cpp:145
 #, kde-format
 msgid "Remove the imported items from a previous session"
-msgstr "Izņemt importētās vienības no iepriekšējās sesijas"
+msgstr "Noņemt importētās vienības no iepriekšējās sesijas"
 
 #: projects/k3bdataviewimpl.cpp:150
 #, kde-format
 msgid "&Edit Boot Images..."
-msgstr "R&ediģēt sāknēšanās tēlus..."
+msgstr "R&ediģēt sāknēšanas tēlus..."
 
 #: projects/k3bdataviewimpl.cpp:151
 #, kde-format
 msgid "Modify the bootable settings of the current project"
-msgstr "Mainīt pašreizējā projekta sāknēšanās iestatījumus"
+msgstr "Mainīt pašreizējā projekta sāknēšanas iestatījumus"
 
 #: projects/k3bdataviewimpl.cpp:214 projects/k3bdataviewimpl.cpp:217
 #: projects/k3bdataviewimpl.cpp:222 projects/k3bdataviewimpl.cpp:226
@@ -7902,7 +7897,7 @@ msgstr "Jauna mape"
 #: projects/k3bdataviewimpl.cpp:215
 #, kde-format
 msgid "Please insert the name for the new folder:"
-msgstr "Ierakstiet jaunās mapes nosaukumu:"
+msgstr "Ievadiet jaunās mapes nosaukumu:"
 
 #: projects/k3bdataviewimpl.cpp:223
 #, kde-format
@@ -7914,7 +7909,7 @@ msgstr "Datne ar šādu nosaukumu jau pastāv. Ievadiet jaunu mapes nosaukumu:"
 #: projects/k3bdataviewimpl.cpp:375
 #, kde-format
 msgid "Edit Boot Images"
-msgstr "Rediģēt sāknēšanās tēlus"
+msgstr "Rediģēt sāknēšanas tēlus"
 
 #: projects/k3bfillstatusdisplay.cpp:187
 #, kde-format
@@ -7976,7 +7971,7 @@ msgstr "Saglabāt lietotāja noklusējumus"
 #: projects/k3bfillstatusdisplay.cpp:458
 #, kde-format
 msgid "Why 4.4 instead of 4.7?"
-msgstr "Kādēļ 4,4, bet ne 4,7?"
+msgstr "Kādēļ 4,4, nevis 4,7?"
 
 #: projects/k3bfillstatusdisplay.cpp:462
 #, kde-format
@@ -8018,9 +8013,9 @@ msgid ""
 msgstr ""
 "<p><b>Kādēļ „K3b“ piedāvā 4,4 GB un 8,0 GB, nevis 4,7 un 8,5, kā rakstīts uz "
 "datu nesēja?</b><p>Vienslāņa DVD nesējam ietilpība ir apmēram 4,4 GB, kas ir "
-"vienāds ar 4,4*1024<sup>3</sup> baitiem. Nesēju ražotāji rēķinot izmanto "
-"1000, nevis 1024 reklamēšanas priekšrocību dēļ.<br>Rēķinot šādi, iznāk: "
-"4,4*1024<sup>3</sup>/1000<sup>3</sup> = 4,7 GB."
+"vienāds ar 4,4*1024<sup>3</sup> baitiem. Nesēju ražotāji reklāmas nolūkos "
+"rēķina ar 1000, nevis 1024.<br>Rēķinot šādi, iznāk: 4,4*1024<sup>3</"
+"sup>/1000<sup>3</sup> = 4,7 GB."
 
 #: projects/k3bfillstatusdisplay.cpp:584
 #, kde-format
@@ -8061,7 +8056,7 @@ msgstr "Nav atrasts derīgs datu nesējs."
 #: projects/k3bfillstatusdisplay.cpp:855
 #, kde-format
 msgid "Right click for media sizes"
-msgstr "Izdariet labo klikšķi, lai redzētu datu nesēju izmērus"
+msgstr "Noklikšķiniet ar labo pogu, lai redzētu datu nesēju izmērus"
 
 #: projects/k3bmixedburndialog.cpp:52
 #, kde-format
@@ -8129,10 +8124,10 @@ msgid ""
 "problems with some older hifi audio CD players that try to play the data "
 "track."
 msgstr ""
-"<b>Uzmanību:</b> pēdējos divus režīmus varat izmantot tikai CD diskiem, "
-"kurus neatskaņos „hifi“ audio kompaktdisku atskaņotājā.<br>Tas varētu "
-"izraisīt problēmas ar dažiem vecākiem „hifi“ audio CD atskaņotājiem, jo tie "
-"var mēģināt atskaņot datu celiņu."
+"<b>Uzmanību:</b> pēdējos divus režīmus vajadzētu izmantot tikai CD diskiem, "
+"kurus, visticamāk, neatskaņos „hifi“ audio kompaktdisku atskaņotājā.<br>Tas "
+"varētu izraisīt problēmas ar dažiem vecākiem „hifi“ audio CD atskaņotājiem, "
+"jo tie var mēģināt atskaņot datu celiņu."
 
 #: projects/k3bmixedview.cpp:49
 #, kde-format
@@ -8180,7 +8175,7 @@ msgstr "Neizdevās atrast derīgu „eMovix“ instalāciju."
 #: projects/k3bmovixoptionswidget.cpp:35 projects/k3bmovixoptionswidget.cpp:47
 #, kde-format
 msgid "default"
-msgstr "noklusētais"
+msgstr "noklusējums"
 
 #: projects/k3bmovixprojectmodel.cpp:291
 #, kde-format
@@ -8226,7 +8221,7 @@ msgstr "Saite"
 #: projects/k3bmovixview.cpp:63
 #, kde-format
 msgid "Remove Subtitle File"
-msgstr "Izņemt subtitru datni"
+msgstr "Noņemt subtitru datni"
 
 #: projects/k3bmovixview.cpp:66
 #, kde-format
@@ -8251,7 +8246,7 @@ msgstr "Saglabāt iestatījumus un aizvērt"
 #: projects/k3bprojectburndialog.cpp:64
 #, kde-format
 msgid "Saves the settings to the project and closes the dialog."
-msgstr "Saglabā iestatījumus projektā un aizver lodziņu."
+msgstr "Saglabā iestatījumus projektā un aizver dialoglodziņu."
 
 #: projects/k3bprojectburndialog.cpp:67
 #, kde-format
@@ -8261,7 +8256,7 @@ msgstr "Noraidīt visas izmaiņas un aizvērt"
 #: projects/k3bprojectburndialog.cpp:68
 #, kde-format
 msgid "Discards all changes made in the dialog and closes it."
-msgstr "Noraida visas lodziņā veiktās izmaiņas un to aizver."
+msgstr "Noraida visas dialoglodziņā veiktās izmaiņas un to aizver."
 
 #: projects/k3bprojectburndialog.cpp:140
 #, kde-format
@@ -8271,12 +8266,12 @@ msgstr "Sākt tēla izveidi"
 #: projects/k3bprojectburndialog.cpp:143
 #, kde-format
 msgid "Start the burning process"
-msgstr "Sākt ierakstīšanas diskā procesu"
+msgstr "Sākt ierakstīšanu"
 
 #: projects/k3bprojectburndialog.cpp:187 rip/k3bvideocdrippingdialog.cpp:143
 #, kde-format
 msgid "Image folder '%1' does not exist. Do you want K3b to create it?"
-msgstr "Tēla mape „%1“ nepastāv. Vai vēlaties, lai „K3b“ to izveido?"
+msgstr "Tēla mape „%1“ nepastāv. Vai vēlaties, lai „K3b“ to izveidotu?"
 
 #: projects/k3bprojectburndialog.cpp:188 rip/k3bvideocdrippingdialog.cpp:144
 #, kde-format
@@ -8381,7 +8376,7 @@ msgstr "Norādīt sējumu skaitu albumu komplektā"
 #: projects/k3bvcdburndialog.cpp:108
 #, kde-format
 msgid "Enable CD-i Application Support for Video CD Type 1.1 & 2.0"
-msgstr "Ieslēgt CD-i programmu atbalstu Video CD tipam 1.1 un 2.0"
+msgstr "Ieslēgt CD-i lietotņu atbalstu Video CD tipam 1.1 un 2.0"
 
 #: projects/k3bvcdburndialog.cpp:109
 #, kde-format
@@ -8428,7 +8423,7 @@ msgstr ""
 #: projects/k3bvcdburndialog.cpp:117
 #, kde-format
 msgid "This option allows customization of Gaps and Margins."
-msgstr "Šī opcija ļauj starplaiku un apmaļu pielāgošanu."
+msgstr "Šī opcija ļauj pielāgot starplaikus un apmales."
 
 #: projects/k3bvcdburndialog.cpp:118
 #, kde-format
@@ -8479,11 +8474,11 @@ msgstr ""
 "sadaļu atdalītājiem.</li></ul><p>Video CD specifikācija nosaka, ka "
 "multipleksētas MPEG-1 straumes CBR jābūt mazākam par 174300 baitiem (1394400 "
 "bitiem) sekundē, lai tās darbotos ar viena ātruma CD-ROM diskdziņiem."
-"<br>Specifikācija pieļauj divas sekojošas izšķirtspējas:<ul><li>352×240 @ "
-"29,97 Hz (NTSC SIF).</li><li>352×240 @ 23,976 Hz (FILM SIF).</li></"
-"ul><p>„CBR MPEG-1, layer II audio“ straume ir fiksēta ātruma 224 kbps ar "
-"vienu stereo vai diviem mono kanāliem.<p><b>Video bitu pārraides ātrumam "
-"ieteicams nepārsniegt 1151929,1 bps.</b>"
+"<br>Specifikācija pieļauj šādas divas izšķirtspējas:<ul><li>352×240 @ 29,97 "
+"Hz (NTSC SIF).</li><li>352×240 @ 23,976 Hz (FILM SIF).</li></ul><p>„CBR "
+"MPEG-1, layer II audio“ straume ir fiksēta ātruma 224 kbps ar vienu stereo "
+"vai diviem mono kanāliem.<p><b>Video bitu pārraides ātrumam ieteicams "
+"nepārsniegt 1151929,1 bps.</b>"
 
 #: projects/k3bvcdburndialog.cpp:136
 #, kde-format
@@ -8519,16 +8514,16 @@ msgstr ""
 "skenēšanas punkta indeksa datni. (<b>/EXT/SCANDATA.DAT</b>)</li><li>Subtitru "
 "atbalstu.</li><li>NTSC un PAL satura atbalstu.</li></ul><p>„Video CD 1.1“ "
 "specifikācijai pievienojot PAL atbalstu, pieejamas kļuva šādas izšķirtspējas:"
-"<ul><li>352×240 @ 29,97 Hz (NTSC SIF).</li><li>352×240 @23,976 Hz (FILM SIF)."
-"</li><li>352×288 @ 25 Hz (PAL SIF).</li></ul><p>Segmentu atskaņošanas "
+"<ul><li>352×240 @ 29,97 Hz (NTSC SIF).</li><li>352×240 @ 23,976 Hz (FILM "
+"SIF).</li><li>352×288 @ 25 Hz (PAL SIF).</li></ul><p>Segmentu atskaņošanas "
 "vienībām kļuva pieejami šādi audio kodējumi:<ul><li>Apvienotais stereo, "
 "stereo vai divkanālu audio straumes ar bitu pārraides ātrumu 128, 192, 224 "
 "vai 384 kbit/s.</li><li>Mono audio straumes ar bitu pārraides ātrumu 64, 96 "
 "vai 192 kbit/s.</li></ul><p>Tāpat specifikācija nodrošināja iespēju izveidot "
 "straumes, kas satur tikai audio daļu vai nekustīgus attēlus."
 "<p><b>Multipleksētas straumes bitu pārraides ātrumam vajadzētu būt mazākam "
-"par 174300 baitiem/sekundē (izņemot atsevišķām nekustīgu attēlu vienībām), "
-"lai tā darbotos ar  viena ātruma CD-ROM diskdziņiem.</b>"
+"par 174300 baitiem/sekundē (izņemot atsevišķas nekustīgu attēlu vienībām), "
+"lai tā darbotos ar viena ātruma CD-ROM diskdziņiem.</b>"
 
 #: projects/k3bvcdburndialog.cpp:154
 #, kde-format
@@ -8556,7 +8551,7 @@ msgstr ""
 "Video CD“ specifikācija. <p>2000. gada vidū šīs specifikācijas apakškopu "
 "publicēja kā <b>IEC-62107</b>.<p>Visredzamākā pārmaiņa, salīdzinot ar „Video "
 "CD 2.0“, ir pāriešana no MPEG-1 CBR uz MPEG-2 VBR video straumes kodējumu."
-"<p>Jaunās iespējas — tām pamatā ir „Video CD 2.0“ specifikācijas — ir:"
+"<p>Jaunās iespējas — tām pamatā ir „Video CD 2.0“ specifikācija — ir:"
 "<ul><li>MPEG-2 lietošana MPEG-1 vietā video straumē.</li><li>Atļauta MPEG-1 "
 "audio straumes VBR kodēšana.</li><li>Video straumes ar augstāku izšķirtspēju "
 "(skatīt tālāk).</li><li>Līdz pat četru pārklājumu grafikas un teksta "
@@ -8603,8 +8598,8 @@ msgstr ""
 "Video CD tipu,</li><li>izslēgta, tad pareizais video kompaktdiska tips "
 "jāiestata lietotājam. </li></ul><p>Ja nezināt, kurš ir pareizais video CD "
 "tips, vislabāk autonoteikšanu ir ieslēgt.</p><p>Ja vēlaties video CD tipu "
-"uzspiest, autonoteikšana jāizslēdz. Tas var noderēt dažiem DVD atskaņotājiem "
-"bez SVCD atbalsta.</p>"
+"noteikt piespiedu kārtā, autonoteikšana jāizslēdz. Tas var noderēt dažiem "
+"DVD atskaņotājiem bez SVCD atbalsta.</p>"
 
 #: projects/k3bvcdburndialog.cpp:180
 #, kde-format
@@ -8683,7 +8678,7 @@ msgid ""
 msgstr ""
 "<p>Atskaņošanas kontrole, PBC, ir pieejama „Video CD 2.0“ un „Super Video CD "
 "1.0“ disku formātiem.<p>PBC ļauj atskaņojamo vienību atskaņošanas kontroli "
-"un iespējamu sadarbību ar lietotāju ar attālinātās vadības vai kādas citas "
+"un iespējamu sadarbību ar lietotāju ar tālvadības pults vai kādas citas "
 "pieejamas ievades ierīces palīdzību."
 
 #: projects/k3bvcdburndialog.cpp:203
@@ -8692,9 +8687,8 @@ msgid ""
 "<p>Here you can specify that the folder <b>SEGMENT</b> should always be "
 "present.<p>Some DVD players need the folder to give a faultless rendition."
 msgstr ""
-"<p>Šeit varat norādīt, ka mapes <b>SEGMENT</b> klātbūtnei vienmēr jābūt "
-"obligātai.<p>Dažiem DVD atskaņotājiem šī mape ir vajadzīga, lai atskaņošana "
-"noritētu bez kļūdām."
+"<p>Šeit varat norādīt, ka mapei <b>SEGMENT</b> vienmēr jābūt.<p>Dažiem DVD "
+"atskaņotājiem šī mape ir vajadzīga, lai atskaņošana noritētu bez kļūdām."
 
 #: projects/k3bvcdburndialog.cpp:206
 #, kde-format
@@ -8721,7 +8715,7 @@ msgstr ""
 "uzskatīts par APS.<p><b>Brīdinājums:</b> atskaņošanas ierīcei sekvences "
 "galvene ir vajadzīga, lai noteiktu attēla parametrus, piemēram, izšķirtspēju "
 "un kadru frekvenci. Padarot pieļāvīgākas APS prasības, var veidoties "
-"nestrādājoši ievades punkti."
+"nedarbojošies ieejas punkti."
 
 #: projects/k3bvcdburndialog.cpp:212
 #, kde-format
@@ -8733,10 +8727,10 @@ msgid ""
 "scan information data can be updated by enabling the update scan offsets "
 "option."
 msgstr ""
-"<p>Saskaņā ar specifikāciju, „Super Video CD“ diskiem skenēšanas informācija "
+"<p>Saskaņā ar specifikāciju „Super Video CD“ diskiem skenēšanas informācija "
 "jāiekodē lietotāja datu blokos, kas atrodas visa intrakodētā attēla attēlu "
 "slānī.<p>Tā var tikt izmantota atskaņošanas ierīcēs ātrās uz priekšu/atpakaļ "
-"patīšanas ieviešanai.<p>Jau esošo skenēšanas informāciju var atjaunināt, "
+"tīšanas ieviešanai.<p>Jau esošo skenēšanas informāciju var atjaunināt, "
 "ieslēdzot skenēšanas nobīžu atjaunināšanas opciju."
 
 #: projects/k3bvcdburndialog.cpp:216
@@ -8757,7 +8751,7 @@ msgstr ""
 #: projects/k3bvcdburndialog.cpp:223
 #, kde-format
 msgid "<p>This option allows customization of Gaps and Margins."
-msgstr "<p>Šī opcija ļauj starplaiku un apmaļu pielāgošanu."
+msgstr "<p>Šī opcija ļauj pielāgot starplaikus un apmales."
 
 #: projects/k3bvcdburndialog.cpp:224
 #, kde-format
@@ -8833,7 +8827,7 @@ msgstr "Atskaņošanas kontrole (PBC)"
 #: projects/k3bvcdburndialog.cpp:255
 #, kde-format
 msgid "SEGMENT Folder must always be present"
-msgstr "Mapei SEGMENT vienmēr jābūt klātesošai."
+msgstr "Mapei SEGMENT vienmēr jābūt"
 
 #: projects/k3bvcdburndialog.cpp:256
 #, kde-format
@@ -8933,12 +8927,12 @@ msgstr "Sistēma:"
 #: projects/k3bvcdburndialog.cpp:451
 #, kde-format
 msgid "Application:"
-msgstr "Programma:"
+msgstr "Lietotne:"
 
 #: projects/k3bvcdburndialog.cpp:460
 #, kde-format
 msgid "ISO application identifier for Video CD"
-msgstr "ISO lietotnes id Video CD nesējam"
+msgstr "ISO lietotnes ID Video CD nesējam"
 
 #: projects/k3bvcdburndialog.cpp:465
 #, kde-format
@@ -9013,7 +9007,7 @@ msgstr "Datnes izmērs"
 #, kde-format
 msgctxt "Video CD Track Filename"
 msgid "Filename"
-msgstr "Dates nosaukums"
+msgstr "Datnes nosaukums"
 
 #: projects/k3bvcdtrackdialog.cpp:141
 #, kde-format
@@ -9028,27 +9022,27 @@ msgstr "%1 bit/s"
 #: projects/k3bvcdtrackdialog.cpp:238
 #, kde-format
 msgid "May also look like | << on the remote control. "
-msgstr "Var arī izskatīties kā | << uz attālinātās vadības. "
+msgstr "Var arī izskatīties kā | << tālvadības pultī. "
 
 #: projects/k3bvcdtrackdialog.cpp:239
 #, kde-format
 msgid "May also look like >> | on the remote control."
-msgstr "Var arī izskatīties kā >> | uz attālinātās vadības."
+msgstr "Var arī izskatīties kā >> | tālvadības pultī."
 
 #: projects/k3bvcdtrackdialog.cpp:240
 #, kde-format
 msgid "This key may be mapped to the STOP key."
-msgstr "Šim taustiņam jābūt piekārtotam STOP taustiņam."
+msgstr "Šis taustiņš var būt piesaistīts STOP taustiņam."
 
 #: projects/k3bvcdtrackdialog.cpp:241
 #, kde-format
 msgid "This key is usually mapped to the > or PLAY key."
-msgstr "Šis taustiņš parasti ir piekārtots > vai PLAY taustiņam."
+msgstr "Šis taustiņš parasti ir piesaistīts > vai PLAY taustiņam."
 
 #: projects/k3bvcdtrackdialog.cpp:242
 #, kde-format
 msgid "Target to be jumped to on time-out of <wait>."
-msgstr "Mērķis pārlēca uz <wait> noildzi."
+msgstr "Mērķis, uz kuru pārlēkt pēc <wait> noildzes."
 
 #: projects/k3bvcdtrackdialog.cpp:243
 #, kde-format
@@ -9058,17 +9052,17 @@ msgstr "Aizkavēt taustiņu reakciju."
 #: projects/k3bvcdtrackdialog.cpp:245
 #, kde-format
 msgid "Activate the use of numeric keys."
-msgstr "Ieslēgt numurēto taustiņu izmantošanu."
+msgstr "Ieslēgt ciparu taustiņu izmantošanu."
 
 #: projects/k3bvcdtrackdialog.cpp:246
 #, kde-format
 msgid "Overwrite default numeric keys."
-msgstr "Pārrakstīt noklusētos numurētos taustiņus."
+msgstr "Pārrakstīt noklusējuma ciparu taustiņus."
 
 #: projects/k3bvcdtrackdialog.cpp:247
 #, kde-format
 msgid "Numeric keys."
-msgstr "Numurētie taustiņi."
+msgstr "Ciparu taustiņi."
 
 #: projects/k3bvcdtrackdialog.cpp:248
 #, kde-format
@@ -9086,7 +9080,7 @@ msgid ""
 "<p>Target to be jumped to on time-out of <wait>.<p>If omitted (and <wait> is "
 "not set to an infinite time) one of the targets is selected at random."
 msgstr ""
-"<p>Mērķis, uz kuru pārlēkt <wait> noildzes gadījumā.<p>Ja nav norādīts, (un "
+"<p>Mērķis, uz kuru pārlēkt <wait> noildzes gadījumā.<p>Ja nav norādīts (un "
 "<wait> nav iestatīts uz bezgalīgi ilgu laiku), viens no mērķiem tiek "
 "izvēlēts nejauši."
 
@@ -9108,14 +9102,13 @@ msgstr ""
 msgid ""
 "These are actually pseudo keys, representing the numeric keys 0, 1, ..., 9."
 msgstr ""
-"Šie patiesībā ir pseidotaustiņi, kas attēlo numurētos taustiņus 0, 1, ..., 9."
+"Šie patiesībā ir pseidotaustiņi, kas attēlo ciparu taustiņus 0, 1, ..., 9."
 
 #: projects/k3bvcdtrackdialog.cpp:258
 #, kde-format
 msgid "<p>If numeric keys enabled, you can overwrite the default settings."
 msgstr ""
-"<p>Ja numurētie taustiņi ir ieslēgti, varat pārrakstīt noklusētos "
-"iestatījumus."
+"<p>Ja ciparu taustiņi ir ieslēgti, varat pārrakstīt noklusējuma iestatījumus."
 
 #: projects/k3bvcdtrackdialog.cpp:259
 #, kde-format
@@ -9132,9 +9125,9 @@ msgstr ""
 "nosaka, vai „atskaņojamā celiņa“ atskaņošana tiek pabeigta pirms lietotāja "
 "palaistas darbības izpildīšanas vai arī nekavējoties tiek izpildīta "
 "pārlēkšana.<p>Pēc tam, kad tiek izpildīts norādīto atkārtojumu skaits, sāk "
-"atskaitīties <wait>laiks, ja vien tas nav iestatīts uz bezgalīgi ilgu "
-"gaidīšanas laiku.<p>Ja šis elements tiek atmests, tiek izmantots noklusētais "
-"„1“, proti, „atskaņojamais celiņš“ tiek parādīts vienreiz."
+"atskaitīties <wait> laiks, ja vien tas nav iestatīts uz bezgalīgi ilgu "
+"gaidīšanas laiku.<p>Ja šis elements tiek atmests, tiek izmantota noklusējuma "
+"vērtība „1“, proti, „atskaņojamais celiņš“ tiek parādīts vienreiz."
 
 #: projects/k3bvcdtrackdialog.cpp:263
 #, kde-format
@@ -9174,7 +9167,7 @@ msgstr "Ieslēgt atskaņošanas kontroli (visam CD)"
 #: projects/k3bvcdtrackdialog.cpp:448
 #, kde-format
 msgid "Use numeric keys"
-msgstr "Lietot numurētos taustiņus"
+msgstr "Lietot ciparu taustiņus"
 
 #: projects/k3bvcdtrackdialog.cpp:450
 #, kde-format
@@ -9239,7 +9232,7 @@ msgstr "Atgriezties:"
 #: projects/k3bvcdtrackdialog.cpp:500
 #, kde-format
 msgid "Default:"
-msgstr "Noklusētais:"
+msgstr "Noklusējums:"
 
 #: projects/k3bvcdtrackdialog.cpp:521
 #, kde-format
@@ -9249,12 +9242,12 @@ msgstr "Atskaņošanas kontrole"
 #: projects/k3bvcdtrackdialog.cpp:539
 #, kde-format
 msgid "Overwrite default assignment"
-msgstr "Pārrakstīt noklusēto piesaistījumu"
+msgstr "Pārrakstīt noklusējuma piesaistījumu"
 
 #: projects/k3bvcdtrackdialog.cpp:557
 #, kde-format
 msgid "Numeric Keys"
-msgstr "Numurētie taustiņi"
+msgstr "Ciparu taustiņi"
 
 #: projects/k3bvcdtrackdialog.cpp:591 projects/k3bvcdtrackdialog.cpp:632
 #, kde-format
@@ -9330,8 +9323,8 @@ msgid ""
 "repository or download it from https://www.gnu.org/software/vcdimager/"
 msgstr ""
 "Neizdevās atrast „VcdImager“ izpilddatni. Lai izveidotu video CD diskus, "
-"jums jāinstalē „VcdImager“ >= 0.7.12. To varat atrast jūsu distribūcijas "
-"programmatūras krātuvē vai lejupielādēt no https://www.gnu.org/software/"
+"jums jāinstalē „VcdImager“ >= 0.7.12. To varat atrast sava distributīva "
+"programmatūras repozitorijā vai lejupielādēt no https://www.gnu.org/software/"
 "vcdimager/"
 
 #: projects/k3bvideodvdburndialog.cpp:37
@@ -9347,9 +9340,9 @@ msgid ""
 "yet. That means you need to already have the VTS_X_YY.VOB and VTS_X_YY.IFO "
 "files."
 msgstr ""
-"Ievērojiet, ka jums pašam jānodrošina pilnīga Video DVD datņu struktūra. "
-"„K3b“ vēl neatbalsta video pārkodēšanau un video objektu datņu sagatavošanu. "
-"Tas nozīmē, ka jums jau jābūt VTS_X_YY.VOB un VTS_X_YY.IFO datnēm."
+"Ievērojiet, ka pilnīga Video DVD datņu struktūra jānodrošina jums. „K3b“ vēl "
+"neatbalsta video pārkodēšanu un video objektu datņu sagatavošanu. Tas "
+"nozīmē, ka jums jau jābūt VTS_X_YY.VOB un VTS_X_YY.IFO datnēm."
 
 #: projects/k3bvideodvdview.cpp:56
 #, kde-format
@@ -9364,7 +9357,7 @@ msgstr "Ie&rakstīt"
 #: projects/k3bview.cpp:46
 #, kde-format
 msgid "Open the burn dialog for the current project"
-msgstr "Atvērt ierakstīšanas lodziņu pašreizējam projektam"
+msgstr "Atvērt ierakstīšanas dialoglodziņu pašreizējam projektam"
 
 #: projects/k3bview.cpp:47
 #, kde-format
@@ -9374,7 +9367,7 @@ msgstr "Ī&pašības"
 #: projects/k3bview.cpp:49
 #, kde-format
 msgid "Open the properties dialog"
-msgstr "Atvērt īpašību lodziņu"
+msgstr "Atvērt īpašību dialoglodziņu"
 
 #: projects/k3bvolumenamewidget.cpp:50
 #, kde-format
@@ -9420,7 +9413,7 @@ msgid ""
 "<p>You may use the special strings to give the playlist a unique filename."
 msgstr ""
 "<p>Ja ir atzīmēta šī opcija, „K3b“ nokopētajām datnēm izveidos atskaņošanas "
-"sarakstu, ko varat izmantot tādās programmās kā „Amarok“ vai „JuK“.\n"
+"sarakstu, ko varat izmantot tādās lietotnēs kā „Amarok“ vai „JuK“.\n"
 "<p>Varat izmantot speciālās virknes, lai atskaņošanas sarakstam būtu unikāls "
 "nosaukums."
 
@@ -9434,7 +9427,7 @@ msgstr "Izveidot „m&3u“ atskaņošanas sarakstu"
 #: rip/base_k3baudiorippingoptionwidget.ui:89
 #, kde-format
 msgid "Use relative paths instead of absolute"
-msgstr "Izmantot relatīvos nevis absolūtos ceļus"
+msgstr "Izmantot relatīvos, nevis absolūtos ceļus"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_checkPlaylistRelative)
 #: rip/base_k3baudiorippingoptionwidget.ui:95
@@ -9867,7 +9860,7 @@ msgstr "Datnes jau pastāv"
 #: rip/k3baudioprojectconvertingjob.cpp:57
 #, kde-format
 msgid "Converting Audio Tracks"
-msgstr "Pāveido audio celiņus"
+msgstr "Pārveido audio celiņus"
 
 #: rip/k3baudioprojectconvertingjob.cpp:50
 #, kde-format
@@ -9877,7 +9870,7 @@ msgstr "Pārveido audio celiņus no „%1“"
 #: rip/k3baudioprojectconvertingjob.cpp:58
 #, kde-format
 msgid "Starting audio conversion."
-msgstr "Sāk audio pārveidošanu"
+msgstr "Sāk audio pārveidošanu."
 
 #: rip/k3baudioprojectconvertingjob.cpp:85
 #, kde-format
@@ -9897,7 +9890,7 @@ msgstr "Veiksmīgi pārveidots %1. celiņš."
 #: rip/k3baudioripjob.cpp:93
 #, kde-format
 msgid "Error while initializing audio ripping."
-msgstr "Kļūda inicializējot audio kopēšanu."
+msgstr "Kļūda, inicializējot audio kopēšanu."
 
 #: rip/k3baudioripjob.cpp:135
 #, kde-format
@@ -9986,9 +9979,9 @@ msgid ""
 "data from the cd. After that K3b will either skip the sector if the "
 "<em>Ignore Read Errors</em> option is enabled or stop the process."
 msgstr ""
-"<p>Šis norāda audio datu maksimālo atkārtoto nolasīšanas reižu skaitu. Pēc "
-"tā „K3b“ vai nu izlaidīs sektoru, ja opcija <em>Ignorēt lasīšanas kļūdas</"
-"em> ir ieslēgta, vai arī apturēs procesu."
+"<p>Tas norāda, cik reižu maksimāli mēģināt nolasīt audio datu sektoru no CD. "
+"Pēc tam „K3b“ vai nu izlaidīs sektoru, ja opcija <em>Ignorēt lasīšanas "
+"kļūdas</em> ir ieslēgta, vai arī apturēs procesu."
 
 #: rip/k3baudiorippingdialog.cpp:205
 #, kde-format
@@ -10007,9 +10000,9 @@ msgid ""
 msgstr ""
 "<p>Ja šī opcija ir atzīmēta, „K3b“ starplaikos nekopēs audio datus. Vairums "
 "audio celiņu satur tukšu starplaiku, kas nepieder pašam celiņam.</p><p>Lai "
-"gan gandrīz visas kopēšanas programmatūras noklusējums ir iekļaut "
-"starplaikus, saprātīgāk būtu tos ignorēt. Jebkurā gadījumā, izveidojot „K3b“ "
-"audio projektu, starplaiki tiks reģenerēti.</p>"
+"gan gandrīz visa kopēšanas programmatūra pēc noklusējuma iekļauj starplaikus "
+"lielākajai daļai CD, saprātīgāk ir tos ignorēt. Jebkurā gadījumā, izveidojot "
+"„K3b“ audio projektu, starplaiki tiks reģenerēti.</p>"
 
 #: rip/k3baudiorippingdialog.cpp:359
 #, kde-format
@@ -10072,7 +10065,7 @@ msgstr "%{albumartist} - %{albumtitle}"
 #: rip/k3bcddbpatternwidget.cpp:51
 #, kde-format
 msgid "playlists/%{albumartist}/%{albumtitle}"
-msgstr "repertuāri/%{albumartist}/%{albumtitle}"
+msgstr "atskaņošanas-saraksti/%{albumartist}/%{albumtitle}"
 
 #: rip/k3bcddbpatternwidget.cpp:118
 #, kde-format
@@ -10130,7 +10123,7 @@ msgid ""
 "same characters as the special strings, which means that the X in @X{...} "
 "can be one character out of [atnycgATCd]."
 msgstr ""
-"<p><b>Nosacījumu iekļaušana:</b><p>šie paraugi padara iespējamu teksta "
+"<p><b>Nosacījumu iekļaušana:</b><p>Šie paraugi padara iespējamu teksta "
 "iekļaušanu atkarībā no CDDB ierakstu vērtības. Varat izvēlēties iekļaut vai "
 "izlaist tekstus tikai tad, ja kāds no ierakstiem ir tukšs vai tam ir "
 "specifiska vērtība. Piemēri:<ul><li>@T{TEKSTS} iekļaus TEKSTU, ja ir "
@@ -10163,7 +10156,7 @@ msgstr[2] "%1 celiņu"
 #: rip/k3bmassaudioencodingjob.cpp:264
 #, kde-format
 msgid "Removed partial file '%1'."
-msgstr "Dzēsa daļēju datni „%1“."
+msgstr "Izdzēsta daļēja datne „%1“."
 
 #: rip/k3bmassaudioencodingjob.cpp:329 rip/k3bmassaudioencodingjob.cpp:454
 #, kde-format
@@ -10173,7 +10166,7 @@ msgstr "Neizdevās atvērt „%1“ rakstīšanai."
 #: rip/k3bmassaudioencodingjob.cpp:368
 #, kde-format
 msgid "Error while encoding track %1."
-msgstr "Kļūda kodējot celiņu %1."
+msgstr "Kļūda, kodējot %1. celiņu."
 
 #: rip/k3bmassaudioencodingjob.cpp:404
 #, kde-format
@@ -10193,7 +10186,7 @@ msgstr "%1. celiņš"
 #: rip/k3bvideocdrip.cpp:51
 #, kde-format
 msgid "Job canceled by user."
-msgstr "Lietotājs atsauca darbu."
+msgstr "Lietotājs atcēla darbu."
 
 #: rip/k3bvideocdrip.cpp:80
 #, kde-format
@@ -10218,8 +10211,8 @@ msgid ""
 "You can find this on your distribution’s software repository or download it "
 "from https://www.gnu.org/software/vcdimager/"
 msgstr ""
-"Varat to atrast jūsu distribūcijas programmatūras krātuvē vai lejupielādēt "
-"no https://www.gnu.org/software/vcdimager/"
+"Varat to atrast sava distributīva programmatūras repozitorijā vai "
+"lejupielādēt no https://www.gnu.org/software/vcdimager/"
 
 #: rip/k3bvideocdrip.cpp:100
 #, kde-format
@@ -10232,7 +10225,7 @@ msgid ""
 "You can find this on your distribution disks or download it from http://www."
 "vcdimager.org"
 msgstr ""
-"Varat to atrast savas distribūcijas diskos vai lejupielādēt no http://www."
+"Varat to atrast sava distributīva diskos vai lejupielādēt no http://www."
 "vcdimager.org"
 
 #: rip/k3bvideocdrip.cpp:108
@@ -10278,7 +10271,7 @@ msgstr "Nosūtiet man e-pastu ar pēdējo izvadi..."
 #: rip/k3bvideocdrip.cpp:266
 #, kde-format
 msgid "%1 did not exit cleanly."
-msgstr "%1 neizgāja tīri."
+msgstr "%1 nebeidza darbu korekti."
 
 #: rip/k3bvideocdrip.cpp:280
 #, kde-format
@@ -10377,7 +10370,7 @@ msgstr ""
 #: rip/k3bvideocdrippingdialog.cpp:124
 #, kde-format
 msgid "Assume a 2336-byte sector mode"
-msgstr "Par režīmu pieņemt 2336 baitu sektoru režīmu"
+msgstr "Pieņemt 2336 baitu sektoru režīmu"
 
 #: rip/k3bvideocdrippingdialog.cpp:125
 #, kde-format
@@ -10386,9 +10379,9 @@ msgid ""
 "This indicates to `vcdxrip' to assume a 2336-byte sector mode for image file."
 "</p><b>Note: This option is slated to disappear.</b>"
 msgstr ""
-"<p>Šai opcijai jēga ir tikai tad, ja lasāt no BIN CD diska tēla. Tā "
-"norāda„vcdxrip“, lai tēla datnei pieņem 2336 baitu sektoru režīmu. </"
-"p><b>Piezīme: šī opcija ir izsvītrojamo sarakstā.</b>"
+"<p>Šai opcijai jēga ir tikai tad, ja lasāt no BIN CD diska tēla. Tā norāda "
+"„vcdxrip“, ka tēla datnei jāpieņem 2336 baitu sektoru režīmu. </"
+"p><b>Piezīme: šo opciju paredzēts izņemt.</b>"
 
 #: rip/k3bvideocdrippingdialog.cpp:128
 #, kde-format
@@ -10407,7 +10400,7 @@ msgstr ""
 "<p>Šī opcija izveido XML apraksta datni ar visu video CD informāciju. </"
 "p><p>Šī datne vienmēr saturēs visu informāciju.</p><p>Piemērs: ja izvelkat "
 "tikai sekvences, apraksta datne saturēs arī informāciju datnēm un segmentiem."
-"</p><p>Datnes nosaukums ir tāds pats, kāds video CD nosaukums, ar "
+"</p><p>Datnes nosaukums ir tāds pats, kā video CD nosaukums, ar "
 "paplašinājumu „.xml“. Noklusējums ir „VIDEOCD.xml“.</p>"
 
 #: rip/k3bvideocdrippingdialog.cpp:164
@@ -10438,7 +10431,7 @@ msgstr "Video CD DATA celiņš"
 #: rip/k3bvideocdview.cpp:270
 #, kde-format
 msgid "Sequence-%1"
-msgstr "Sekvence-%1"
+msgstr "Sekvence %1"
 
 #: rip/k3bvideocdview.cpp:275 rip/k3bvideocdview.cpp:318
 #: rip/k3bvideocdview.cpp:430
@@ -10567,7 +10560,7 @@ msgstr "Datņu nosau&kšana"
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:415
 #, kde-format
 msgid "Replace all &blanks with:"
-msgstr "Ai&zvietot visas atstarpes ar:"
+msgstr "Ai&zstāt visas atstarpes ar:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, m_checkTwoPassEncoding)
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:463
@@ -10593,7 +10586,7 @@ msgstr ""
 "mainīgu bitu ātrumu.\n"
 "<p>Ja nav atzīmēta šī opcija, „K3b“ video datnes izveidos ar nemainīgu bitu "
 "pārraides ātrumu un zemāku kvalitāti.\n"
-"<p>Divkārtējai kodēšanai būs nepieciešams arī divkārt ilgs laiks."
+"<p>Divkārtējai kodēšanai būs nepieciešams arī divreiz ilgāks laiks."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkTwoPassEncoding)
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:471
@@ -10611,7 +10604,7 @@ msgstr "Alt+2"
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:484
 #, kde-format
 msgid "Automatically detect the black borders of the video"
-msgstr "Automātiski noteikt video melnās robežas"
+msgstr "Automātiski noteikt video melnās malas"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_checkAutoClipping)
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:489
@@ -10629,9 +10622,9 @@ msgstr ""
 "<p>Vairākums video DVD disku ir kodēti aploksnes formātā, proti, ar melnām "
 "joslām augšā un apakšā (un dažkārt sānos), lai piespiestu video iekļauties "
 "kādā no malu attiecībām, ko atbalsta video DVD standarts.\n"
-"<em>Ja ir atzīmēta šī opcija, „K3b“ automātiski noteiks un noņems šīs joslas "
-"no beigu video.\n"
-"</em>Lai gan šī metode ir ļoti uzticama, var rasties problēmas, ja izejas "
+"<p>Ja ir atzīmēta šī opcija, „K3b“ automātiski noteiks un noņems šīs joslas "
+"no iegūtā video.\n"
+"<p>Lai gan šī metode ir ļoti uzticama, var rasties problēmas, ja izejas "
 "materiāls ir ļoti īss vai tumšs."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkAutoClipping)
@@ -10644,7 +10637,7 @@ msgstr "Automātiska &video apgriešana"
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:502
 #, kde-format
 msgid "Change the sample rate of the audio stream to 44.1 KHz"
-msgstr "Mainīt audio straumes diskretizācijas frekvenci uz 44,1 KHz"
+msgstr "Mainīt audio straumes diskretizācijas frekvenci uz 44,1 kHz"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_checkAudioResampling)
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:506
@@ -10666,7 +10659,7 @@ msgstr ""
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:509
 #, kde-format
 msgid "Resample Audio to &44.1 KHz"
-msgstr "Pārveidot audio diskretizācijas frekvenci uz &44,1 KHz"
+msgstr "Pārveidot audio diskretizācijas frekvenci uz &44,1 kHz"
 
 #. i18n: ectx: property (shortcut), widget (QCheckBox, m_checkAudioResampling)
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:512
@@ -10747,14 +10740,14 @@ msgid ""
 "streams need to be in AC3 format. Please select another audio codec or "
 "choose AC3 audio streams for all ripped titles."
 msgstr ""
-"<p>Kad izmanto <em>AC3 pass-through</em> audio kodeku, visām izvēlētajām "
-"audio straumēm jābūt AC3 formātā. Izvēlieties citu audio kodeku vai "
-"izvēlieties AC3 audio straumes visiem pārkopētajiem celiņiem."
+"<p>Izmantojot <em>AC3 caurizejas</em> audio kodeku, visām izvēlētajām audio "
+"straumēm jābūt AC3 formātā. Izvēlieties citu audio kodeku vai izvēlieties "
+"AC3 audio straumes visiem kopētajiem nosaukumiem."
 
 #: rip/videodvd/k3bvideodvdrippingdialog.cpp:497
 #, kde-format
 msgid "AC3 Pass-through"
-msgstr "AC3 kopēšana"
+msgstr "AC3 caurizeja"
 
 #: rip/videodvd/k3bvideodvdrippingjob.cpp:103
 #, kde-format
@@ -10772,17 +10765,17 @@ msgstr[2] "Pārkodē %1 nosaukumu uz %2/%3"
 #: rip/videodvd/k3bvideodvdrippingjob.cpp:138
 #, kde-format
 msgid "Successfully ripped title %1 to '%2'"
-msgstr "Celiņš „%1“ veiksmīgi pārkopēts uz „%2“"
+msgstr "%1. nosaukums veiksmīgi nokopēts uz „%2“"
 
 #: rip/videodvd/k3bvideodvdrippingjob.cpp:143
 #, kde-format
 msgid "Failed to rip title %1"
-msgstr "Neizdevās pārkopēt celiņu „%1“"
+msgstr "Neizdevās nokopēt %1. nosaukumu"
 
 #: rip/videodvd/k3bvideodvdrippingjob.cpp:173
 #, kde-format
 msgid "Determined clipping values for title %1"
-msgstr "Noteiktas apgriešanas vērtības celiņam „%1“"
+msgstr "Noteiktas apgriešanas vērtības %1. nosaukumam"
 
 #: rip/videodvd/k3bvideodvdrippingjob.cpp:174
 #, kde-format
@@ -10797,12 +10790,12 @@ msgstr "No kreisās: %1, no labās: %2"
 #: rip/videodvd/k3bvideodvdrippingjob.cpp:182
 #, kde-format
 msgid "Insane clipping values. No clipping will be done at all."
-msgstr "Neprātīgas apgriešanas vērtības. Apgriešana netiks veikta."
+msgstr "Neiespējamas apgriešanas vērtības. Apgriešana netiks veikta."
 
 #: rip/videodvd/k3bvideodvdrippingjob.cpp:192
 #, kde-format
 msgid "Failed to determine clipping values for title %1"
-msgstr "Neizdevās noteikt apgriešanas vērtības nosaukumam %1"
+msgstr "Neizdevās noteikt apgriešanas vērtības %1. nosaukumam"
 
 #: rip/videodvd/k3bvideodvdrippingview.cpp:79
 #, kde-format
@@ -10815,8 +10808,8 @@ msgid ""
 "Shows plain Video DVD vob files from the DVD (including decryption) for "
 "further processing with another application"
 msgstr ""
-"Rāda video „DVD vob“ datnes no DVD (ieskaitot aprakstu) tālākai apstrādei ar "
-"citu programmu"
+"Rāda vienkāršas Video DVD „vob“ datnes no DVD (ieskaitot atšifrēšanu) "
+"tālākai apstrādei ar citu lietotni"
 
 #: rip/videodvd/k3bvideodvdrippingview.cpp:165
 #, kde-format
@@ -10835,7 +10828,7 @@ msgid ""
 "ripping will not work if the device is mounted. Please unmount manually."
 msgstr ""
 "„K3b“ neizdevās atmontēt ierīci „%1“, kas satur datu nesēju „%2“. Video DVD "
-"kopēšana nedarbosies, ja ierīce ir piemontēta. Lūdzu, atmontējiet pašrocīgi."
+"kopēšana nedarbosies, ja ierīce ir piemontēta. Atmontējiet manuāli."
 
 #: rip/videodvd/k3bvideodvdrippingview.cpp:247
 #, kde-format
@@ -10890,7 +10883,7 @@ msgstr "Neizdevās nolasīt Video DVD saturu."
 #: rip/videodvd/k3bvideodvdrippingview.cpp:343
 #, kde-format
 msgid "Open the Video DVD ripping dialog"
-msgstr "Atvērt Video DVD kopēšanas dialogu"
+msgstr "Atvērt Video DVD kopēšanas dialoglodziņu"
 
 #: rip/videodvd/k3bvideodvdrippingview.cpp:345
 #, kde-format
@@ -10904,7 +10897,7 @@ msgid ""
 msgstr ""
 "<p>Kopē atsevišķus nosaukumus no „Video DVD“ kompresētā formātā, piemēram, "
 "XviD. Izvēļņu struktūras pilnībā ignorē. <p>Ja plānojat no DVD kopēt „Video "
-"DVD vob“ datnes (ieskaitot šifrējumu) tālākai apstrādei citā programmā, "
+"DVD vob“ datnes (ieskaitot atšifrēšanu) tālākai apstrādei citā lietotnē, "
 "izmantojiet pogu „Rādīt datnes“.<p>Ja vēlaties izveidot visa „Video DVD“ "
 "kopiju, ieskaitot visas izvēlnes un „ekstras“, ieteicams izmantot „K3b“ "
 "kopēšanas rīku."
@@ -11055,14 +11048,14 @@ msgstr "MPEG2"
 #, kde-format
 msgid "%1 chapter"
 msgid_plural "%1 chapters"
-msgstr[0] "%1 daļa"
-msgstr[1] "%1 daļas"
-msgstr[2] "%1 daļu"
+msgstr[0] "%1 nodaļa"
+msgstr[1] "%1 nodaļas"
+msgstr[2] "%1 nodaļu"
 
 #: rip/videodvd/k3bvideodvdtitlemodel.cpp:260
 #, kde-format
 msgid "letterboxed"
-msgstr "vēstule"
+msgstr "aploksnes formāts"
 
 #: rip/videodvd/k3bvideodvdtitlemodel.cpp:262
 #, kde-format
@@ -11135,14 +11128,11 @@ msgstr "Apakšattēls"
 #~ msgstr "Windows Media v2"
 
 #, fuzzy
-#~| msgctxt "@info %1 is a duration formatted using KLocale::formatLocaleTime"
-#~| msgid "Elapsed time: %1"
 #~ msgctxt "@info %1 is a duration formatted using QLocale::toString"
 #~ msgid "Elapsed time: %1"
 #~ msgstr "Pavadītais laiks: %1"
 
 #, fuzzy
-#~| msgid "Check the programs whose permissions you want to be changed:"
 #~ msgid ""
 #~ "The Permissions helper was not enabled during build.\n"
 #~ "Check the programs whose permissions should be changed:"
@@ -11152,7 +11142,6 @@ msgstr "Apakšattēls"
 #~ msgstr "MPEG 1 Layer III"
 
 #, fuzzy
-#~| msgid "Install the cdrtools package which contains cdrecord."
 #~ msgid "Install the libburn package which contains cdrskin"
 #~ msgstr "Instalējiet cdrtools pakotni, kura satur cdrecord."
 
@@ -11163,7 +11152,6 @@ msgstr "Apakšattēls"
 #~ msgstr "Pārrakstīt"
 
 #, fuzzy
-#~| msgid "M&anual settings:"
 #~ msgid "Manual settings:"
 #~ msgstr "P&ašrocīgi iestatījumi:"
 
