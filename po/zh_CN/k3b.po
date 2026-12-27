@@ -2483,19 +2483,19 @@ msgstr "您真的想停止当前正在进行的操作吗？"
 #: k3bjobprogressdialog.cpp:487
 #, kde-format
 msgid "Confirm Stop Operation"
-msgstr ""
+msgstr "确认停止操作"
 
 #: k3bjobprogressdialog.cpp:488
 #, kde-format
 msgctxt "@action:button to stop the operation"
 msgid "Stop operation"
-msgstr ""
+msgstr "停止操作"
 
 #: k3bjobprogressdialog.cpp:490
 #, kde-format
 msgctxt "@action:button to continue the operation"
 msgid "Continue operation"
-msgstr ""
+msgstr "继续操作"
 
 #: k3bjobprogressdialog.cpp:561
 #, kde-format
@@ -3927,7 +3927,7 @@ msgstr "图片文件"
 #: misc/k3bimagewritingdialog.cpp:450
 #, kde-format
 msgid "ISO 9660 Image Files"
-msgstr ""
+msgstr "ISO 9660 镜像文件"
 
 #: misc/k3bimagewritingdialog.cpp:451
 #, kde-format
@@ -4590,7 +4590,7 @@ msgstr "其他"
 #: option/k3badvancedoptiontab.cpp:70
 #, kde-format
 msgid "Do not &eject medium after read/write process"
-msgstr ""
+msgstr "读/写过程后不弹出介质"
 
 #: option/k3badvancedoptiontab.cpp:72
 #, kde-format
@@ -4617,7 +4617,7 @@ msgstr "不询问而直接擦除 CD-RW 和 DVD-RW"
 #: option/k3badvancedoptiontab.cpp:93
 #, kde-format
 msgid "Do not eject the medium after a completed burn/rip process"
-msgstr ""
+msgstr "刻录/抓取完成后不弹出光盘"
 
 #: option/k3badvancedoptiontab.cpp:94
 #, kde-format
@@ -4689,6 +4689,9 @@ msgid ""
 "reloaded. Otherwise the system will not detect the changes and still treat "
 "it as an empty medium."
 msgstr ""
+"<p>如果勾选这个选项，K3b 在刻录/提取完成后不会弹出光盘。这在你启动刻录/提取后"
+"离开电脑时非常有用，可以避免托盘一直打开。<p>请注意，在 Linux 系统上，新刻录"
+"的光盘需要重新加载。否则系统将无法检测到更改，仍会将其视为空光盘。"
 
 #: option/k3badvancedoptiontab.cpp:131
 #, kde-format
@@ -4924,42 +4927,42 @@ msgstr "无法更新下列程序："
 #: option/k3bexternalbinwidget.cpp:248
 #, kde-format
 msgid "Unable to execute the action<br/>%1"
-msgstr ""
+msgstr "无法执行操作<br/>%1"
 
 #: option/k3bexternalbinwidget.cpp:261
 #, kde-format
 msgid "Authorization denied"
-msgstr ""
+msgstr "授权被拒绝"
 
 #: option/k3bexternalbinwidget.cpp:264
 #, kde-format
 msgid "An error occurred"
-msgstr ""
+msgstr "发生了一个错误"
 
 #: option/k3bexternalbinwidget.cpp:267
 #, kde-format
 msgid "Invalid action"
-msgstr ""
+msgstr "无效操作"
 
 #: option/k3bexternalbinwidget.cpp:270
 #, kde-format
 msgid "Authorization granted"
-msgstr ""
+msgstr "已授权"
 
 #: option/k3bexternalbinwidget.cpp:273
 #, kde-format
 msgid "Authentication required"
-msgstr ""
+msgstr "需要认证"
 
 #: option/k3bexternalbinwidget.cpp:276
 #, kde-format
 msgid "User cancelled the authentication"
-msgstr ""
+msgstr "用户取消了身份验证"
 
 #: option/k3bexternalbinwidget.cpp:279
 #, kde-format
 msgid "Unknown authorization status %1"
-msgstr ""
+msgstr "未知授权状态 %1"
 
 #: option/k3bmiscoptiontab.cpp:38
 #, kde-format
@@ -8214,6 +8217,12 @@ msgid ""
 "li><li><b>/SVCD/SEARCH.DAT</b> is optional instead of being mandatory.</li></"
 "ul>"
 msgstr ""
+"<p>这实际上只是IEC-62107中定义的Super Video CD 1.0格式的一种小变体，用于与市"
+"场上现有产品的兼容性。<p>它与Super Video CD 1.0格式在以下项目上有所不同："
+"<ul><li><b>/SVCD/INFO.SVD</b>中的系统配置文件标签字段设置为<b>1</b>而不是"
+"<b>0</b>。</li><li><b>/SVCD/INFO.SVD</b>中的系统识别字段值设置为<b>HQ-VCD</b>"
+"而不是<b>SUPERVCD</b>。</li><li><b>/EXT/SCANDATA.DAT</b>是强制性的，而不是可"
+"选的。</li><li><b>/SVCD/SEARCH.DAT</b>是可选的，而不是强制的。</li></ul>"
 
 #: projects/k3bvcdburndialog.cpp:174
 #, kde-format
@@ -8225,6 +8234,10 @@ msgid ""
 "must turn Autodetect OFF. This is useful for some standalone DVD players "
 "without SVCD support.</p>"
 msgstr ""
+"<p>如果自动检测为：</p><ul><li>开启，则 K3b 会自动设置正确的视频光盘类型。</"
+"li><li>关闭，则需要用户手动设置正确的视频光盘类型。</li></ul><p>如果您不确定"
+"正确的视频光盘类型，最好将自动检测开启。</p><p>如果您想强制设置视频光盘类型，"
+"则必须关闭自动检测。这对某些不支持 SVCD 的独立 DVD 播放器很有用。</p>"
 
 #: projects/k3bvcdburndialog.cpp:180
 #, kde-format
@@ -8234,6 +8247,9 @@ msgid ""
 "b> instead of <b>\"ENTRYVCD\"</b> for the file <b>\"/SVCD/ENTRY.SVD\"</b>.</"
 "li></ul>"
 msgstr ""
+"<ul><li>将 SVCD 上的 <b>\"/MPEG2\"</b> 文件夹重命名为（不合规的）\"/MPEGAV"
+"\"。</li><li>允许在文件 <b>\"/SVCD/ENTRY.SVD\"</b> 中使用（已废弃的）签名 <b>"
+"\"ENTRYSVD\"</b>，而不是 <b>\"ENTRYVCD\"</b>。</li></ul>"
 
 #: projects/k3bvcdburndialog.cpp:182
 #, kde-format
@@ -8243,6 +8259,9 @@ msgid ""
 "specification.</li></ul><p><b>The differences are most exposed on SVCDs "
 "containing more than one video track.</b>"
 msgstr ""
+"<ul><li>允许使用（已废弃的）中国版 <b>\"/SVCD/TRACKS.SVD\"</b> 格式，该格式"
+"与 <b>IEC-62107</b> 规范中定义的格式不同。</li></ul><p><b>在包含多个视频轨的 "
+"SVCD 上，这种差异最为明显。</b>"
 
 #: projects/k3bvcdburndialog.cpp:185
 #, kde-format
@@ -8251,6 +8270,8 @@ msgid ""
 "media.<p><b>You may want use this option for images longer than 80 minutes</"
 "b>"
 msgstr ""
+"<p>尽管大多数设备在处理这种不符合规范的媒体时都会出现问题。<p><b>对于时长超"
+"过 80 分钟的镜像，您可能需要使用此选项</b>"
 
 #: projects/k3bvcdburndialog.cpp:188
 #, kde-format
@@ -8262,6 +8283,10 @@ msgid ""
 "end-user</li></ul><p>The program runs on CD-i players equipped with the "
 "CDRTOS 1.1(.1) operating system and a Digital Video extension cartridge."
 msgstr ""
+"<p>为了允许在 CD-i 播放器上播放 Video-CD，Video-CD 标准要求必须存在一个 CD-i "
+"应用程序。<p>该程序旨在：<ul><li>提供标准 PSD 中定义的完整播放控制</li><li>对"
+"终端用户来说非常易于使用和学习</li></ul><p>该程序运行在配备了 CDRTOS 1.1(.1) "
+"操作系统和数字视频扩展卡的 CD-i 播放器上。"
 
 #: projects/k3bvcdburndialog.cpp:194
 #, kde-format
@@ -8271,6 +8296,8 @@ msgid ""
 "VCD application.<p>You can adapt the color and/or the shape of the cursor "
 "and lots more."
 msgstr ""
+"<p>配置参数仅适用于 Video CD 2.0<p>引擎在原样使用时运行良好。<p>你可以选择配"
+"置 VCD 应用程序。<p>你可以调整光标的颜色和/或形状，还有更多功能。"
 
 #: projects/k3bvcdburndialog.cpp:200 projects/k3bvcdtrackdialog.cpp:255
 #, kde-format
@@ -8280,6 +8307,8 @@ msgid ""
 "possibility of interaction with the user through the remote control or some "
 "other input device available."
 msgstr ""
+"<p>播放控制（PBC）适用于 Video CD 2.0 和 Super Video CD 1.0 光盘格式。<p>PBC "
+"允许控制播放项的播放，并支持通过遥控器或其他可用输入设备与用户进行交互。"
 
 #: projects/k3bvcdburndialog.cpp:203
 #, kde-format
@@ -8287,6 +8316,8 @@ msgid ""
 "<p>Here you can specify that the folder <b>SEGMENT</b> should always be "
 "present.<p>Some DVD players need the folder to give a faultless rendition."
 msgstr ""
+"<p>您可以在此指定始终包含 <b>SEGMENT</b> 文件夹。<p>某些 DVD 播放器需要此文件"
+"夹才能实现完美播放。"
 
 #: projects/k3bvcdburndialog.cpp:206
 #, kde-format
@@ -8303,6 +8334,12 @@ msgid ""
 "display parameters, such as display resolution and frame rate, relaxing the "
 "aps requirement may lead to non-working entry points."
 msgstr ""
+"<p>一个接入点扇区 APS，是一个 VCD/SVCD 上的 MPEG视频扇区，适合直接跳转到跳"
+"跃。<p>入境点和可扫描性需要APS。 APS必须满足在每个I帧之前先加上一个GOP头部的"
+"要求，该头部必须先有一个序列头。<p>这3个项目的启动代码必须包含在相同的 MPEG "
+"包/扇区中。 因此形成了所谓的接入点部门。<p>通过启用放宽的app 选项可以放宽这一"
+"要求，即含有I帧的每个部门都将被视为APS。<p><b>警告:</b> 播放设备需要序列头来"
+"找出显示参数， 如显示分辨率和帧率，放松ap要求可能导致不起作用的入境点。"
 
 #: projects/k3bvcdburndialog.cpp:212
 #, kde-format
@@ -8314,6 +8351,9 @@ msgid ""
 "scan information data can be updated by enabling the update scan offsets "
 "option."
 msgstr ""
+"<p>根据规范，Super Video CD 必须将所有帧内编码图像（intra coded picture）图像"
+"层中的扫描信息数据编码到用户数据块中。<p>播放设备可利用此数据实现快进和快退扫"
+"描。<p>通过启用“更新扫描偏移”选项，可以更新已有的扫描信息数据。"
 
 #: projects/k3bvcdburndialog.cpp:216
 #, kde-format
@@ -8345,6 +8385,11 @@ msgid ""
 "ahead issues when reading the last MPEG track if this parameter is set too "
 "low.<p>Allowed value content: [0..300]. Default: 150."
 msgstr ""
+"<p>此选项允许设置在引出区（lead-out）开始前添加的空扇区数量，即后间隙（post-"
+"gap）扇区的数量。<p>ECMA-130 规范要求引出区之前的最后一个数据轨至少包含 150 "
+"个扇区的后间隙，此数值也是该参数的默认值。<p>如果此参数设置过低，某些操作系统"
+"在读取最后一个 MPEG 轨时可能会因预读（read-ahead）问题而遇到 I/O 错误。<p>允"
+"许的值范围：[0..300]。默认值：150。"
 
 #: projects/k3bvcdburndialog.cpp:229
 #, kde-format
@@ -8353,6 +8398,8 @@ msgid ""
 "specification requires the pre-gaps to be at least 150 sectors long."
 "<p>Allowed value content: [0..300]. Default: 150."
 msgstr ""
+"<p>用于全局设置所有轨道的前间隙（pre-gap）扇区数。<p>规范要求前间隙至少为 "
+"150 个扇区。<p>允许的值范围：[0..300]。默认值：150。"
 
 #: projects/k3bvcdburndialog.cpp:233
 #, kde-format
@@ -8363,6 +8410,10 @@ msgid ""
 "<p>Allowed value content: [0..150]. Default: 30 for Video CD 1.0/1.1/2.0, "
 "otherwise (i.e. Super Video CD 1.0 and HQ-VCD 1.0) 0."
 msgstr ""
+"边缘（Margins）用于补偿 CD-ROM 介质上扇区寻址不准确的问题。有趣的是，在 "
+"Super Video CD 中已经废弃了此设定。<p>对于 Video CD 1.0/1.1/2.0，此边缘长度应"
+"至少为 15 个扇区。<p>允许的值范围：[0..150]。默认值：Video CD 1.0/1.1/2.0 为 "
+"30，其他情况（即 Super Video CD 1.0 和 HQ-VCD 1.0）为 0。"
 
 #: projects/k3bvcdburndialog.cpp:237
 #, kde-format
@@ -8373,6 +8424,10 @@ msgid ""
 "<p>Allowed value content: [0..150]. Default: 45 for Video CD 1.0/1.1/2.0, "
 "otherwise 0."
 msgstr ""
+"<p>边缘（Margins）用于补偿 CD-ROM 介质上扇区寻址不准确的问题。有趣的是，在 "
+"Super Video CD 中已经废弃了此设定。<p>对于 Video CD 1.0/1.1/2.0，此边缘长度应"
+"至少为 15 个扇区。<p>允许的值范围：[0..150]。默认值：Video CD 1.0/1.1/2.0 为 "
+"45，其他情况为 0。"
 
 #: projects/k3bvcdburndialog.cpp:252
 #, kde-format
@@ -8640,6 +8695,8 @@ msgid ""
 "<p>Target to be jumped to on time-out of <wait>.<p>If omitted (and <wait> is "
 "not set to an infinite time) one of the targets is selected at random."
 msgstr ""
+"<p><wait> 超时后要跳转到的目标。<p>如果省略（且 <wait> 未设置为无限时间），则"
+"会在目标中随机选择一个。"
 
 #: projects/k3bvcdtrackdialog.cpp:253
 #, kde-format
@@ -8649,6 +8706,9 @@ msgid ""
 "setting for a play item consisting of one still picture and no audio is to "
 "loop once and have a delayed reactivity."
 msgstr ""
+"<p>当响应性（reactivity）设置为“延迟”（delayed）时，建议所引用的“播放"
+"轨”（play track）时长不超过 5 秒。<p>对于由单张静止图像且无音频组成的播放项，"
+"建议设置为循环一次并采用延迟响应性。"
 
 #: projects/k3bvcdtrackdialog.cpp:257
 #, kde-format
@@ -8672,6 +8732,10 @@ msgid ""
 "is omitted, a default of `1' is used, i.e. the 'play track' will be "
 "displayed once."
 msgstr ""
+"<p>“播放轨”（play track）的重复播放次数。<p>响应性（reactivity）属性控制在执"
+"行用户触发的操作或立即跳转之前，是否要等待“播放轨”播放完毕（即延迟响应）。<p>"
+"在指定的重复次数完成后，<wait> 时间将开始倒计时，除非将其设置为无限等待时间。"
+"<p>如果省略此元素，则使用默认值 `1'，即“播放轨”将只播放一次。"
 
 #: projects/k3bvcdtrackdialog.cpp:263
 #, kde-format
@@ -8679,6 +8743,8 @@ msgid ""
 "Time in seconds to wait after playback of 'play track' before triggering the "
 "<timeout> action (unless the user triggers some action before time ran up)."
 msgstr ""
+"“播放轨”播放完毕后，触发 <timeout> 操作前等待的时间（秒）（除非用户在时间耗尽"
+"前触发了其他操作）。"
 
 #: projects/k3bvcdtrackdialog.cpp:304
 #, kde-format
@@ -8978,6 +9044,10 @@ msgid ""
 "in the\n"
 "playlist will look something like: <em>cool/track1.ogg</em>."
 msgstr ""
+"<p>如果选中此选项，播放列表中的条目将相对于其所在位置。\n"
+"<p>示例：如果您的播放列表位于 <em>/home/myself/music</em> 中，\n"
+"而您的音频文件位于 <em>/home/myself/music/cool</em> 中；那么\n"
+"播放列表中的条目将类似于：<em>cool/track1.ogg</em>。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkPlaylistRelative)
 #: rip/base_k3baudiorippingoptionwidget.ui:98
@@ -9001,6 +9071,10 @@ msgid ""
 "<p>This might be useful to rip a live album or a radio play.\n"
 "<p><b>Caution:</b> The file will have the name made from playlist pattern."
 msgstr ""
+"<p>如果选中此选项，无论抓取了多少音轨，K3b 都只会创建\n"
+"一个音频文件。此文件将按顺序包含所有音轨。\n"
+"<p>这在抓取现场专辑或广播剧时非常有用。\n"
+"<p><b>注意：</b>该文件的名称将根据播放列表模式生成。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkSingleFile)
 #: rip/base_k3baudiorippingoptionwidget.ui:117
@@ -9501,6 +9575,8 @@ msgid ""
 "data from the cd. After that K3b will either skip the sector if the "
 "<em>Ignore Read Errors</em> option is enabled or stop the process."
 msgstr ""
+"<p>这指定了从 CD 读取音频数据扇区的最大重试次数。超过该次数后，如果启用了<em>"
+"忽略读取错误</em>选项，K3b 将跳过该扇区，否则将停止处理过程。"
 
 #: rip/k3baudiorippingdialog.cpp:205
 #, kde-format
@@ -9517,6 +9593,10 @@ msgid ""
 "In any case, when creating a K3b audio project, the pregaps will be "
 "regenerated.</p>"
 msgstr ""
+"<p>如果选中此选项，K3b 将不会抓取预留空白（pregaps）中的音频数据。大多数音轨"
+"都包含一个不属于音轨本身的空预留空白。</p><p>虽然几乎所有抓取软件对于大多数 "
+"CD 的默认行为都是包含预留空白，但忽略它们更有意义。无论如何，在创建 K3b 音频"
+"项目时，预留空白将会被重新生成。</p>"
 
 #: rip/k3baudiorippingdialog.cpp:359
 #, kde-format
@@ -9559,7 +9639,7 @@ msgstr "%A - %T/%n - !a='%A'{%a - }%t"
 #: rip/k3bcddbpatternwidget.cpp:45
 #, kde-format
 msgid "%{albumartist} - %{albumtitle}/%{number} - %{artist} - %{title}"
-msgstr ""
+msgstr "%{albumartist} - %{albumtitle}/%{number} - %{artist} - %{title}"
 
 #: rip/k3bcddbpatternwidget.cpp:46
 #, kde-format
@@ -9601,6 +9681,20 @@ msgid ""
 "tr><tr><td>%e</td><td>file extension (if left out, it is added "
 "automatically)</td><td>%{e} or %{ext}</td></tr></table>"
 msgstr ""
+"<p><b>模式特殊字符串：</b><p>以下字符串在每个音轨名称中将被替换为它们各自的含"
+"义。<br><em>提示：</em>%A 和 %a 仅在原声带（soundtracks）或合辑"
+"（compilations）中有所不同。<p><table border=\"0\"><tr><td></td><td><em>含义"
+"</em></td><td><em>替代写法</em></td></tr><tr><td>%a</td><td>音轨艺术家</"
+"td><td>%{a} 或 %{artist}</td></tr><tr><td>%t</td><td>音轨标题</td><td>%{t} "
+"或 %{title}</td></tr><tr><td>%n</td><td>音轨编号</td><td>%{n} 或 %{number}</"
+"td></tr><tr><td>%y</td><td>CD 年份</td><td>%{y} 或 %{year}</td></tr><tr><td>"
+"%c</td><td>扩展音轨信息</td><td>%{c} 或 %{comment}</td></tr><tr><td>%g</"
+"td><td>CD 流派</td><td>%{g} 或 %{genre}</td></tr><tr><td>%A</td><td>专辑艺术"
+"家</td><td>%{A} 或 %{albumartist}</td></tr><tr><td>%T</td><td>专辑标题</"
+"td><td>%{T} 或 %{albumtitle}</td></tr><tr><td>%C</td><td>扩展 CD 信息</"
+"td><td>%{C} 或 %{albumcomment}</td></tr><tr><td>%d</td><td>当前日期</td><td>"
+"%{d} 或 %{date}</td></tr><tr><td>%e</td><td>文件扩展名（如果省略，将自动添"
+"加）</td><td>%{e} 或 %{ext}</td></tr></table>"
 
 #: rip/k3bcddbpatternwidget.cpp:144
 #, kde-format
@@ -9621,6 +9715,15 @@ msgid ""
 "same characters as the special strings, which means that the X in @X{...} "
 "can be one character out of [atnycgATCd]."
 msgstr ""
+"<p><b>条件包含：</b><p>这些模式使得根据 CDDB 条目的值有选择地包含文本成为可"
+"能。您可以选择仅在某个条目为空或具有特定值时包含或排除文本。示例："
+"<ul><li>@T{TEXT} 如果指定了专辑标题，则包含 TEXT<li>!T{TEXT} 如果未指定专辑标"
+"题，则包含 TEXT<li>@C='Soundtrack'{TEXT} 如果 CD 的扩展信息名为 Soundtrack，"
+"则包含 TEXT<li>!C='Soundtrack'{TEXT} 如果 CD 的扩展信息是除 Soundtrack 之外的"
+"任何内容，则包含 TEXT<li>还可以在文本和条件中包含特殊字符串，例如 !"
+"a='%A'{%a} 仅在音轨艺术家与专辑艺术家不同时才包含音轨艺术家信息。</ul><p>条件"
+"包含使用与特殊字符串相同的字符，这意味着 @X{...} 中的 X 可以是 [atnycgATCd] "
+"中的一个字符。"
 
 #: rip/k3bmassaudioencodingjob.cpp:177
 #, kde-format
@@ -9874,6 +9977,10 @@ msgid ""
 "information for files and segments.</p><p>The filename is the same as the "
 "video CD name, with a .xml extension. The default is VIDEOCD.xml.</p>"
 msgstr ""
+"<p>此选项会创建一个包含所有视频 CD 信息的 XML 描述文件。</p><p>该文件将始终包"
+"含所有信息。</p><p>示例：如果您仅提取序列，描述文件也将包含文件和片段的信息。"
+"</p><p>文件名与视频 CD 名称相同，并带有 .xml 扩展名。默认值为 VIDEOCD.xml。</"
+"p>"
 
 #: rip/k3bvideocdrippingdialog.cpp:164
 #, kde-format
@@ -9941,7 +10048,7 @@ msgstr "查看普通数据文件"
 #, kde-format
 msgid ""
 "Please select the audio streams you want to include in every ripped title"
-msgstr ""
+msgstr "请选择您想要包含在每个抓取标题中的音频流"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab1)
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:45
@@ -9994,6 +10101,8 @@ msgid ""
 "<p>No Audio Quality settings available for <em>AC3 pass-through</em>. The "
 "audio stream from the Video DVD is used without any changes.</p>"
 msgstr ""
+"<p>无可用于 <em>AC3 转接模式</em> 的音频质量设置。从视频 DVD 的音频流没有任何"
+"改变。"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:320
@@ -10049,6 +10158,11 @@ msgid ""
 "bitrate and a lower quality.\n"
 "<p>2-pass encoding results in a doubled encoding time."
 msgstr ""
+"<p>如果选中此选项，K3b 将使用两遍编码（two-pass encoding）来编码视频标题。第"
+"一遍用于收集有关视频的信息，以便在第二遍中改善比特的分配。最终生成的视频将使"
+"用可变比特率，从而具有更高的质量。\n"
+"<p>如果未选中此选项，K3b 将创建具有恒定比特率和较低质量的视频文件。\n"
+"<p>两遍编码会导致编码时间翻倍。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkTwoPassEncoding)
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:471
@@ -10081,6 +10195,11 @@ msgid ""
 "<p>Although this method is very reliable there may be problems if the source "
 "material is exceptionally short or dark."
 msgstr ""
+"<p>大多数视频 DVD 都是以信箱格式（letterboxed format）编码的。<em>信箱格式</"
+"em>是指在视频的顶部和底部（有时也在两侧）使用黑边，以强制将其调整为视频 DVD "
+"标准支持的宽高比之一。\n"
+"<p>如果选中此选项，K3b 将自动检测并从生成的视频中移除这些黑边。\n"
+"<p>虽然此方法非常可靠，但如果源素材特别短或特别暗，可能会出现一些问题。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_checkAutoClipping)
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:492
@@ -10124,7 +10243,7 @@ msgstr "Alt+4"
 #: rip/videodvd/base_k3bvideodvdrippingwidget.ui:522
 #, kde-format
 msgid "Low s&cheduling priority for the video transcoding process"
-msgstr ""
+msgstr "视频转码过程的低排程优先级"
 
 #: rip/videodvd/k3bvideodvdaudiomodel.cpp:149
 #: rip/videodvd/k3bvideodvdtitlemodel.cpp:214
