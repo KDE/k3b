@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: k3b\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:56+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -9377,7 +9377,7 @@ msgstr "Sējuma nosaukums:"
 #: projects/kostore/KoStore.cpp:196
 #, kde-format
 msgid "The directory mode is not supported for remote locations."
-msgstr "Mapju režīms attālinātām vietām nav atbalstīts."
+msgstr "Mapju režīms attālām vietām nav atbalstīts."
 
 #: projects/kostore/KoStore.cpp:197
 #, kde-format
