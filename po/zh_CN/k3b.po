@@ -8586,7 +8586,7 @@ msgstr "文件系统"
 #, kde-format
 msgctxt "Video CD Track Resolution"
 msgid "Resolution"
-msgstr "解析度"
+msgstr "分辨率"
 
 #: projects/k3bvcdprojectmodel.cpp:236
 #, kde-format
